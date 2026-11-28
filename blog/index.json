@@ -1,5 +1,426 @@
 [
  {
+  "id": "2026-11-28-rezumat",
+  "data": "2026-11-28",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 28 noiembrie: 2 câștigate, 3 pierdute, 1 nevalidate",
+  "intro": "Pariul zilei câștigat · Challenge 1.40 pierdut · Cotă 2 câștigat · Cotă 5 pierdut · Cotă 10 pierdut · Weekend în așteptare",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Challenge 1.40: Hamburger – Bayern Munchen Hamburger–Bayern Munchen 0-0 (Peste 2.5)",
+     "Cotă 5: Academico Viseu – Alverca Academico Viseu–Alverca 1-2 (1X); PSV Eindhoven – Go Ahead Eagles PSV Eindhoven–Go Ahead Eagles 4-0 (Go Ahead Eagles peste 0.5 goluri); Mainz – Union Berlin Mainz–Union Berlin 2-1 (Union Berlin peste 0.5 goluri); Rosenborg – Molde Rosenborg–Molde 2-1 (Peste 9.5 cornere)",
+     "Cotă 10: Le Mans – Lille Le Mans–Lille 2-1 (Le Mans peste 0.5 goluri); Derby County – Watford Derby County–Watford 0-0 (X2); Lommel – Zulte Waregem Lommel–Zulte Waregem 0-1 (1X); Birmingham City – Bolton Wanderers Birmingham City–Bolton Wanderers 2-4 (Bolton Wanderers peste 0.5 goluri); St. Mirren – Kilmarnock St. Mirren–Kilmarnock 1-4 (X2)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 17. 1 bilete nevalidate încă."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "9 bilete câștigate din 32 validate (28%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 1.78,
+    "sansa": 67.1,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Queens Park Rangers – Sheffield United",
+      "liga": "Championship",
+      "selectie": "X2",
+      "cota": 1.78,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Queens Park Rangers dă 1,8 și primește 1,4 goluri pe meci; Sheffield United dă 1,8 și primește 1,1.",
+       "Diferența de goluri pe meci: Queens Park Rangers 0,4, Sheffield United 0,7.",
+       "Meciuri directe analizate: 5.",
+       "Queens Park Rangers – Sheffield United: piață 0.528, formă 0.65, H2H 1 → p 0.671; absențe neverificate."
+      ],
+      "p": 67,
+      "pm": 53,
+      "pf": 65,
+      "ph": 100,
+      "val": 11,
+      "rezultat": "Queens Park Rangers–Sheffield United 1-1"
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.39,
+    "sansa": 75.3,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "16:30",
+      "meci": "Hamburger – Bayern Munchen",
+      "liga": "Bundesliga",
+      "selectie": "Peste 2.5",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Hamburger dă 1,4 și primește 1,6 goluri pe meci; Bayern Munchen dă 2,8 și primește 1,4.",
+       "Meciurile Hamburger au în medie 3,0 goluri, cele ale Bayern Munchen 4,2.",
+       "Meciuri directe analizate: 3.",
+       "Hamburger – Bayern Munchen: piață 0.683, formă 0.7, H2H 1 → p 0.753; absențe neverificate."
+      ],
+      "p": 75,
+      "pm": 68,
+      "pf": 70,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "Hamburger–Bayern Munchen 0-0"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.86,
+    "sansa": 56.8,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Le Havre – Strasbourg",
+      "liga": "Ligue 1",
+      "selectie": "Strasbourg peste 0.5 goluri",
+      "cota": 1.2,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Le Havre dă 1,5 și primește 2,4 goluri pe meci; Strasbourg dă 1,8 și primește 1,9.",
+       "Strasbourg marchează 1,8 pe meci, iar Le Havre primește 2,4.",
+       "Meciuri directe analizate: 5.",
+       "Le Havre – Strasbourg: piață 0.776, formă 0.85, H2H 1 → p 0.85; absențe neverificate."
+      ],
+      "p": 85,
+      "pm": 78,
+      "pf": 85,
+      "ph": 100,
+      "val": 2,
+      "rezultat": "Le Havre–Strasbourg 1-3"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Westerlo – RAAL La Louviere",
+      "liga": "Pro League",
+      "selectie": "Peste 1.5",
+      "cota": 1.23,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Westerlo dă 2,5 și primește 1,9 goluri pe meci; RAAL La Louviere dă 1,7 și primește 1,9.",
+       "Meciurile Westerlo au în medie 4,4 goluri, cele ale RAAL La Louviere 3,6.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Westerlo – RAAL La Louviere: piață 0.769, formă 0.9 → p 0.835; absențe neverificate."
+      ],
+      "p": 84,
+      "pm": 77,
+      "pf": 90,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Westerlo–RAAL La Louviere 0-2"
+     },
+     {
+      "ora": "18:00",
+      "meci": "Gaziantep – Amedspor",
+      "liga": "Süper Lig",
+      "selectie": "Peste 1.5",
+      "cota": 1.26,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Gaziantep dă 1,0 și primește 1,7 goluri pe meci; Amedspor dă 2,5 și primește 1,5.",
+       "Meciurile Gaziantep au în medie 2,7 goluri, cele ale Amedspor 4,0.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Gaziantep – Amedspor: piață 0.751, formă 0.85 → p 0.8; absențe neverificate."
+      ],
+      "p": 80,
+      "pm": 75,
+      "pf": 85,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Gaziantep–Amedspor 1-2"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.51,
+    "sansa": 26.3,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "20:00",
+      "meci": "Academico Viseu – Alverca",
+      "liga": "Liga Portugal",
+      "selectie": "1X",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Academico Viseu dă 1,1 și primește 1,0 goluri pe meci; Alverca dă 1,2 și primește 1,1.",
+       "Diferența de goluri pe meci: Academico Viseu 0,1, Alverca 0,1.",
+       "Meciuri directe analizate: 3.",
+       "Academico Viseu – Alverca: piață 0.663, formă 0.65, H2H 1 → p 0.725; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 66,
+      "pf": 65,
+      "ph": 100,
+      "val": 2,
+      "rezultat": "Academico Viseu–Alverca 1-2"
+     },
+     {
+      "ora": "19:45",
+      "meci": "PSV Eindhoven – Go Ahead Eagles",
+      "liga": "Eredivisie",
+      "selectie": "Go Ahead Eagles peste 0.5 goluri",
+      "cota": 1.49,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): PSV Eindhoven dă 2,3 și primește 1,4 goluri pe meci; Go Ahead Eagles dă 1,8 și primește 1,9.",
+       "Go Ahead Eagles marchează 1,8 pe meci, iar PSV Eindhoven primește 1,4.",
+       "Meciuri directe analizate: 5.",
+       "PSV Eindhoven – Go Ahead Eagles: piață 0.624, formă 0.75, H2H 1 → p 0.72; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 62,
+      "pf": 75,
+      "ph": 100,
+      "val": 5,
+      "rezultat": "PSV Eindhoven–Go Ahead Eagles 4-0"
+     },
+     {
+      "ora": "16:30",
+      "meci": "Mainz – Union Berlin",
+      "liga": "Bundesliga",
+      "selectie": "Union Berlin peste 0.5 goluri",
+      "cota": 1.47,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Mainz dă 1,7 și primește 2,4 goluri pe meci; Union Berlin dă 0,5 și primește 2,3.",
+       "Union Berlin marchează 0,5 pe meci, iar Mainz primește 2,4.",
+       "Meciuri directe analizate: 5.",
+       "Mainz – Union Berlin: piață 0.632, formă 0.65, H2H 1 → p 0.711; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 63,
+      "pf": 65,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "Mainz–Union Berlin 2-1"
+     },
+     {
+      "ora": "19:00",
+      "meci": "Rosenborg – Molde",
+      "liga": "Eliteserien",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.45,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 12,3 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Rosenborg – Molde: piață 0.635, formă 0.783 → p 0.709; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 64,
+      "pf": 78,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Rosenborg–Molde 2-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.38,
+    "sansa": 14,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Le Mans – Lille",
+      "liga": "Ligue 1",
+      "selectie": "Le Mans peste 0.5 goluri",
+      "cota": 1.49,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Le Mans dă 1,4 și primește 1,8 goluri pe meci; Lille dă 1,0 și primește 1,2.",
+       "Le Mans marchează 1,4 pe meci, iar Lille primește 1,2.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Le Mans – Lille: piață 0.622, formă 0.75 → p 0.686; absențe neverificate."
+      ],
+      "p": 69,
+      "pm": 62,
+      "pf": 75,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Le Mans–Lille 2-1"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Derby County – Watford",
+      "liga": "Championship",
+      "selectie": "X2",
+      "cota": 1.59,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Derby County dă 0,8 și primește 2,2 goluri pe meci; Watford dă 0,6 și primește 1,9.",
+       "Diferența de goluri pe meci: Derby County -1,4, Watford -1,3.",
+       "Meciuri directe analizate: 5.",
+       "Derby County – Watford: piață 0.594, formă 0.6, H2H 1 → p 0.678; absențe neverificate."
+      ],
+      "p": 68,
+      "pm": 59,
+      "pf": 60,
+      "ph": 100,
+      "val": 5,
+      "rezultat": "Derby County–Watford 0-0"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Lommel – Zulte Waregem",
+      "liga": "Pro League",
+      "selectie": "1X",
+      "cota": 1.62,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lommel dă 1,3 și primește 1,7 goluri pe meci; Zulte Waregem dă 1,2 și primește 2,1.",
+       "Diferența de goluri pe meci: Lommel -0,4, Zulte Waregem -0,9.",
+       "Meciuri directe analizate: 5.",
+       "Lommel – Zulte Waregem: piață 0.581, formă 0.7, H2H 0.8 → p 0.672; absențe neverificate."
+      ],
+      "p": 67,
+      "pm": 58,
+      "pf": 70,
+      "ph": 80,
+      "val": 5,
+      "rezultat": "Lommel–Zulte Waregem 0-1"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Birmingham City – Bolton Wanderers",
+      "liga": "Championship",
+      "selectie": "Bolton Wanderers peste 0.5 goluri",
+      "cota": 1.5,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Birmingham City dă 2,0 și primește 0,6 goluri pe meci; Bolton Wanderers dă 1,5 și primește 2,1.",
+       "Bolton Wanderers marchează 1,5 pe meci, iar Birmingham City primește 0,6.",
+       "Meciuri directe analizate: 4.",
+       "Birmingham City – Bolton Wanderers: piață 0.62, formă 0.7, H2H 0.75 → p 0.67; absențe neverificate."
+      ],
+      "p": 67,
+      "pm": 62,
+      "pf": 70,
+      "ph": 75,
+      "val": 0,
+      "rezultat": "Birmingham City–Bolton Wanderers 2-4"
+     },
+     {
+      "ora": "17:00",
+      "meci": "St. Mirren – Kilmarnock",
+      "liga": "Premiership (Scoția)",
+      "selectie": "X2",
+      "cota": 1.63,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): St. Mirren dă 0,6 și primește 2,3 goluri pe meci; Kilmarnock dă 1,2 și primește 2,0.",
+       "Diferența de goluri pe meci: St. Mirren -1,7, Kilmarnock -0,8.",
+       "Meciuri directe analizate: 5.",
+       "St. Mirren – Kilmarnock: piață 0.576, formă 0.7, H2H 0.8 → p 0.67; absențe neverificate."
+      ],
+      "p": 67,
+      "pm": 58,
+      "pf": 70,
+      "ph": 80,
+      "val": 6,
+      "rezultat": "St. Mirren–Kilmarnock 1-4"
+     }
+    ]
+   },
+   {
+    "tip": "Weekend",
+    "cota": 31.11,
+    "sansa": 5.6,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "19:00",
+      "meci": "Torino – Lazio",
+      "selectie": "Lazio câștigă",
+      "cota": 2.15,
+      "linii": [
+       "Torino – Lazio – Lazio câștigă: piață fără marjă 44,5%, formă 70% (Lazio 4V 1E în ultimele 5 în deplasare, 14-5 la goluri în ultimele 5; Torino doar 2V în 5 acasă), H2H 40% (2V 2E 1Î în ultimele 5, 2-0 Torino în martie); p estimat 52%; Zaccagni lipsește (scăzut); cotă estimată."
+      ]
+     },
+     {
+      "ora": "14:00",
+      "meci": "Everton – Liverpool",
+      "liga": "Premier League",
+      "selectie": "Liverpool câștigă",
+      "cota": 1.77,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Everton dă 1,1 și primește 1,2 goluri pe meci; Liverpool dă 2,7 și primește 1,3.",
+       "Diferența de goluri pe meci: Everton -0,1, Liverpool 1,4.",
+       "Meciuri directe analizate: 5.",
+       "Everton – Liverpool – Liverpool câștigă: piață fără marjă 54%, formă 75% (Liverpool 4/4 victorii în deplasare în Premier League și 10-1 la goluri în ultimele 3 meciuri; Everton doar 2V în 4 acasă, 0-4 la Brentford), H2H insuficient verificat (greutate mutată pe formă); p estimat 61%; Gakpo și Ekitiké lipsesc, Gravenberch incert (scăzut), Tarkowski suspendat la Everton."
+      ],
+      "p": 53,
+      "pm": 53,
+      "pf": 50,
+      "ph": 60,
+      "val": -3
+     },
+     {
+      "ora": "18:30",
+      "meci": "Arsenal – Manchester City",
+      "liga": "Premier League",
+      "selectie": "Arsenal câștigă",
+      "cota": 1.95,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Arsenal dă 1,6 și primește 0,7 goluri pe meci; Manchester City dă 2,0 și primește 2,0.",
+       "Diferența de goluri pe meci: Arsenal 0,9, Manchester City 0,0.",
+       "Meciuri directe analizate: 5.",
+       "Arsenal – Manchester City – Arsenal câștigă: piață fără marjă 48%, formă 70% (Arsenal 5/5 victorii acasă în ligă, doar 2 goluri primite la Emirates; City 1V în ultimele 7 și niciun meci fără gol primit în 10), H2H 67% (ultimele 3 la Emirates: 2V 1E); p estimat 56%; Saka și Zubimendi lipsesc, Raya incert (scăzut)."
+      ],
+      "p": 47,
+      "pm": 47,
+      "pf": 50,
+      "ph": 40,
+      "val": -4
+     },
+     {
+      "ora": "20:30",
+      "meci": "Borussia Dortmund – Bayer Leverkusen",
+      "liga": "Bundesliga",
+      "selectie": "Dortmund câștigă",
+      "cota": 2.15,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Borussia Dortmund dă 1,4 și primește 0,9 goluri pe meci; Bayer Leverkusen dă 2,3 și primește 1,2.",
+       "Diferența de goluri pe meci: Borussia Dortmund 0,5, Bayer Leverkusen 1,1.",
+       "Meciuri directe analizate: 5.",
+       "Borussia Dortmund – Bayer Leverkusen – Dortmund câștigă: piață fără marjă 44,5%, formă 70% (Dortmund 4V 1E în 5 acasă în Bundesliga, cea mai bună defensivă cu 7 goluri primite; Leverkusen doar 2V în 5 deplasări), H2H insuficient verificat (greutate mutată pe formă); p estimat 54%; Can și Konstantelias lipsesc (lungă durată), Guirassy revine (scăzut); cotă estimată."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Como – Juventus",
+      "liga": "Serie A",
+      "selectie": "Como câștigă",
+      "cota": 1.95,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Como dă 2,7 și primește 0,9 goluri pe meci; Juventus dă 2,0 și primește 1,2.",
+       "Diferența de goluri pe meci: Como 1,8, Juventus 0,8.",
+       "Meciuri directe analizate: 4.",
+       "Como – Juventus – Como câștigă: piață fără marjă 48%, formă 80% (Como 4V 1E în 5 acasă și 4V 1Î în ultimele 5 cu 8-3 la goluri; Juventus 1V 2E 2Î în 5 deplasări), H2H insuficient verificat (greutate mutată pe formă); p estimat 58%; absențe neverificate (scăzut); cotă estimată."
+      ],
+      "p": 49,
+      "pm": 47,
+      "pf": 50,
+      "ph": 50,
+      "val": -2
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-11-28-bilete",
   "data": "2026-11-28",
   "tip": "bilete",
