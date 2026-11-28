@@ -153,5 +153,20 @@
   "status": "pierdut",
   "rezultat": "Venezia–Bologna 3-3 · Rizespor–Kasımpasa 0-0 · Petrolul Ploiesti–FC Arges 0-1 · Maritimo–CD Nacional 3-2",
   "at": "2026-11-27T21:46:03.643Z"
+ },
+ "2026-11-28-challenge": {
+  "status": "pierdut",
+  "rezultat": "Hamburger–Bayern Munchen 0-0",
+  "at": "2026-11-28T20:41:45.601Z"
+ },
+ "2026-11-28-pariu": {
+  "status": "câștigat",
+  "rezultat": "Queens Park Rangers–Sheffield United 1-1",
+  "at": "2026-11-28T20:41:46.466Z"
+ },
+ "2026-11-28-cota5": {
+  "status": "pierdut",
+  "rezultat": "Academico Viseu–Alverca 1-2 · PSV Eindhoven–Go Ahead Eagles 4-0 · Mainz–Union Berlin 2-1 · Rosenborg–Molde 2-1 (13 cornere)",
+  "at": "2026-11-28T20:41:47.372Z"
  }
 }
