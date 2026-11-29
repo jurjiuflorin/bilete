@@ -1,0 +1,215 @@
+{
+ "data": "2026-11-29",
+ "salvat": "2026-11-29T10:24:06.327Z",
+ "n": 60,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14858621,
+    "meci": "Sion – Young Boys",
+    "when": "2026-11-29T15:30:00.000Z",
+    "liga": "Super League (Elveția)",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.39,
+    "p": 0.741,
+    "why": "Sion dă 2,2 și primește 1,3 goluri pe meci; Young Boys dă 3,1 și primește 1,9."
+   },
+   {
+    "id": 14764533,
+    "meci": "Otelul Galati – UTA Arad",
+    "when": "2026-11-29T13:00:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.37,
+    "p": 0.739,
+    "why": "Otelul Galati dă 1,2 și primește 1,6 goluri pe meci; UTA Arad dă 1,1 și primește 1,6."
+   },
+   {
+    "id": 14858620,
+    "meci": "Thun – St. Gallen",
+    "when": "2026-11-29T15:30:00.000Z",
+    "liga": "Super League (Elveția)",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.43,
+    "p": 0.734,
+    "why": "Thun dă 2,1 și primește 2,9 goluri pe meci; St. Gallen dă 1,9 și primește 1,7."
+   },
+   {
+    "id": 14764591,
+    "meci": "Feyenoord Rotterdam – Ajax Amsterdam",
+    "when": "2026-11-29T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.41,
+    "p": 0.714,
+    "why": "Feyenoord Rotterdam dă 2,9 și primește 1,5 goluri pe meci; Ajax Amsterdam dă 2,7 și primește 1,2."
+   },
+   {
+    "id": 14780648,
+    "meci": "Valencia – Osasuna",
+    "when": "2026-11-29T13:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.41,
+    "p": 0.71,
+    "why": "Valencia dă 0,7 și primește 1,5 goluri pe meci; Osasuna dă 1 și primește 1,8."
+   }
+  ],
+  "gg": [
+   {
+    "id": 14858620,
+    "meci": "Thun – St. Gallen",
+    "when": "2026-11-29T15:30:00.000Z",
+    "liga": "Super League (Elveția)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.38,
+    "p": 0.733,
+    "why": "Thun marchează 2,1 și primește 2,9 pe meci; St. Gallen marchează 1,9 și primește 1,7."
+   },
+   {
+    "id": 14764591,
+    "meci": "Feyenoord Rotterdam – Ajax Amsterdam",
+    "when": "2026-11-29T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.38,
+    "p": 0.714,
+    "why": "Feyenoord Rotterdam marchează 2,9 și primește 1,5 pe meci; Ajax Amsterdam marchează 2,7 și primește 1,2."
+   },
+   {
+    "id": 14764588,
+    "meci": "ADO Den Haag – Utrecht",
+    "when": "2026-11-29T11:15:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.43,
+    "p": 0.699,
+    "why": "ADO Den Haag marchează 1,2 și primește 2,2 pe meci; Utrecht marchează 1,8 și primește 2,8."
+   },
+   {
+    "id": 14858619,
+    "meci": "Luzern – Lugano",
+    "when": "2026-11-29T13:00:00.000Z",
+    "liga": "Super League (Elveția)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.39,
+    "p": 0.684,
+    "why": "Luzern marchează 1,6 și primește 2 pe meci; Lugano marchează 2,7 și primește 1,1."
+   },
+   {
+    "id": 15839596,
+    "meci": "Hearts – Celtic",
+    "when": "2026-11-29T15:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.45,
+    "p": 0.683,
+    "why": "Hearts marchează 2,6 și primește 1,7 pe meci; Celtic marchează 2,3 și primește 0,8."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 14764569,
+    "meci": "Standard Liege – Club Brugge",
+    "when": "2026-11-29T17:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.39,
+    "p": 0.808,
+    "why": "Media cornerelor: Standard Liege 5,7, Club Brugge 8,3, adică 14 pe meci."
+   },
+   {
+    "id": 14780593,
+    "meci": "Porto – Sporting Lisabona",
+    "when": "2026-11-29T20:30:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.43,
+    "p": 0.791,
+    "why": "Media cornerelor: Porto 6,8, Sporting Lisabona 5,5, adică 12,3 pe meci."
+   },
+   {
+    "id": 15839596,
+    "meci": "Hearts – Celtic",
+    "when": "2026-11-29T15:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.5,
+    "p": 0.786,
+    "why": "Media cornerelor: Hearts 6,4, Celtic 9, adică 15,4 pe meci."
+   },
+   {
+    "id": 14764512,
+    "meci": "Como – Juventus",
+    "when": "2026-11-29T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.57,
+    "p": 0.777,
+    "why": "Media cornerelor: Como 6,3, Juventus 8,3, adică 14,6 pe meci."
+   },
+   {
+    "id": 15532975,
+    "meci": "RB Salzburg – LASK Linz",
+    "when": "2026-11-29T16:00:00.000Z",
+    "liga": "Bundesliga (Austria)",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.51,
+    "p": 0.776,
+    "why": "Media cornerelor: RB Salzburg 6,8, LASK Linz 6,9, adică 13,7 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 14780590,
+    "meci": "Gil Vicente – Estoril Praia",
+    "when": "2026-11-29T18:00:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.37,
+    "p": 0.749,
+    "why": "Gil Vicente dă 0,9 și primește 0,7 goluri pe meci; Estoril Praia dă 0,5 și primește 1,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14764637,
+    "meci": "Olympique Lyon – Monaco",
+    "when": "2026-11-29T19:45:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.43,
+    "p": 0.719,
+    "why": "Olympique Lyon dă 1,5 și primește 0,8 goluri pe meci; Monaco dă 1,3 și primește 1,1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14764512,
+    "meci": "Como – Juventus",
+    "when": "2026-11-29T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.37,
+    "p": 0.718,
+    "why": "Como dă 1,7 și primește 0,8 goluri pe meci; Juventus dă 1,6 și primește 1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14764574,
+    "meci": "Royale Union SG – Gent",
+    "when": "2026-11-29T18:15:00.000Z",
+    "liga": "Pro League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.38,
+    "p": 0.713,
+    "why": "Royale Union SG dă 2,6 și primește 0,6 goluri pe meci; Gent dă 1,7 și primește 0,6. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14780586,
+    "meci": "Halmstads – Mjallby",
+    "when": "2026-11-29T14:00:00.000Z",
+    "liga": "Allsvenskan",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.37,
+    "p": 0.707,
+    "why": "Halmstads dă 0,8 și primește 1,8 goluri pe meci; Mjallby dă 1,1 și primește 1,5. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
