@@ -1,5 +1,340 @@
 [
  {
+  "id": "2026-11-29-rezumat",
+  "data": "2026-11-29",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 29 noiembrie: 2 câștigate, 3 pierdute",
+  "intro": "Pariul zilei pierdut · Challenge 1.40 câștigat · Cotă 2 câștigat · Cotă 5 pierdut · Cotă 10 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Pariul zilei: SV Ried – TSV Hartberg SV Ried–TSV Hartberg 0-0 (TSV Hartberg peste 1.5 goluri)",
+     "Cotă 5: FC Copenhaga – Midtjylland FC Copenhaga–Midtjylland 0-0 (Midtjylland peste 0.5 goluri); Luzern – Lugano Luzern–Lugano 2-2 (X2); Otelul Galati – UTA Arad Otelul Galati–UTA Arad 1-0 (X2)",
+     "Cotă 10: SV Ried – TSV Hartberg SV Ried–TSV Hartberg 0-0 (X2); Toulouse – Rennes Toulouse–Rennes 3-2 (1X); Sion – Young Boys Sion–Young Boys 0-1 (Peste 8.5 cornere); Antwerp – Anderlecht Antwerp–Anderlecht 0-1 (Peste 8.5 cornere); Everton – Liverpool Everton–Liverpool 1-1 (Everton peste 0.5 goluri); Zwolle – AZ Alkmaar Zwolle–AZ Alkmaar 1-1 (Peste 2.5)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 14."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "9 bilete câștigate din 33 validate (27%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 2.12,
+    "sansa": 57.4,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "15:30",
+      "meci": "SV Ried – TSV Hartberg",
+      "liga": "Bundesliga (Austria)",
+      "selectie": "TSV Hartberg peste 1.5 goluri",
+      "cota": 2.12,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): SV Ried dă 2,4 și primește 2,0 goluri pe meci; TSV Hartberg dă 2,1 și primește 1,0.",
+       "TSV Hartberg marchează 2,1 pe meci, iar SV Ried primește 2,0.",
+       "Meciuri directe analizate: 5.",
+       "TSV Hartberg peste 1.5 goluri: piață fără marjă 0.435, formă 0.5, H2H 1 → p 0.574; absențe neverificate."
+      ],
+      "p": 57,
+      "pm": 44,
+      "pf": 50,
+      "ph": 100,
+      "val": 10,
+      "rezultat": "SV Ried–TSV Hartberg 0-0"
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.35,
+    "sansa": 77.6,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "13:30",
+      "meci": "Udinese – Fiorentina",
+      "liga": "Serie A",
+      "selectie": "Udinese peste 0.5 goluri",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Udinese dă 0,9 și primește 2,2 goluri pe meci; Fiorentina dă 1,9 și primește 1,9.",
+       "Udinese marchează 0,9 pe meci, iar Fiorentina primește 1,9.",
+       "Meciuri directe analizate: 5.",
+       "Udinese peste 0.5 goluri: piață fără marjă 0.69, formă 0.75, H2H 1 → p 0.776; absențe neverificate."
+      ],
+      "p": 78,
+      "pm": 69,
+      "pf": 75,
+      "ph": 100,
+      "val": 4,
+      "rezultat": "Udinese–Fiorentina 1-0"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.86,
+    "sansa": 63.1,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "16:05",
+      "meci": "Fulham – Bournemouth",
+      "liga": "Premier League",
+      "selectie": "Bournemouth peste 0.5 goluri",
+      "cota": 1.25,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Fulham dă 1,0 și primește 0,9 goluri pe meci; Bournemouth dă 2,5 și primește 0,3.",
+       "Bournemouth marchează 2,5 pe meci, iar Fulham primește 0,9.",
+       "Meciuri directe analizate: 5.",
+       "Bournemouth peste 0.5 goluri: piață fără marjă 0.742, formă 0.85, H2H 1 → p 0.837; absențe neverificate."
+      ],
+      "p": 84,
+      "pm": 74,
+      "pf": 85,
+      "ph": 100,
+      "val": 4,
+      "rezultat": "Fulham–Bournemouth 1-2"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Hearts – Celtic",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 2.5",
+      "cota": 1.49,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Hearts dă 2,0 și primește 2,5 goluri pe meci; Celtic dă 2,3 și primește 1,6.",
+       "Meciurile Hearts au în medie 4,5 goluri, cele ale Celtic 3,9.",
+       "Meciuri directe analizate: 5.",
+       "Peste 2.5: piață fără marjă 0.636, formă 0.75, H2H 1 → p 0.754; absențe neverificate."
+      ],
+      "p": 75,
+      "pm": 64,
+      "pf": 75,
+      "ph": 100,
+      "val": 8,
+      "rezultat": "Hearts–Celtic 3-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.53,
+    "sansa": 27,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "FC Copenhaga – Midtjylland",
+      "liga": "Superliga (Danemarca)",
+      "selectie": "Midtjylland peste 0.5 goluri",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): FC Copenhaga dă 1,5 și primește 1,2 goluri pe meci; Midtjylland dă 1,8 și primește 1,6.",
+       "Midtjylland marchează 1,8 pe meci, iar FC Copenhaga primește 1,2.",
+       "Meciuri directe analizate: 5.",
+       "Midtjylland peste 0.5 goluri: piață fără marjă 0.671, formă 0.75, H2H 1 → p 0.769; absențe neverificate."
+      ],
+      "p": 77,
+      "pm": 67,
+      "pf": 75,
+      "ph": 100,
+      "val": 4,
+      "rezultat": "FC Copenhaga–Midtjylland 0-0"
+     },
+     {
+      "ora": "22:30",
+      "meci": "Porto – Sporting Lisabona",
+      "liga": "Liga Portugal",
+      "selectie": "Sporting Lisabona peste 0.5 goluri",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Porto dă 1,8 și primește 0,8 goluri pe meci; Sporting Lisabona dă 2,0 și primește 0,9.",
+       "Sporting Lisabona marchează 2,0 pe meci, iar Porto primește 0,8.",
+       "Meciuri directe analizate: 5.",
+       "Sporting Lisabona peste 0.5 goluri: piață fără marjă 0.653, formă 0.8, H2H 0.8 → p 0.741; absențe neverificate."
+      ],
+      "p": 74,
+      "pm": 65,
+      "pf": 80,
+      "ph": 80,
+      "val": 4
+     },
+     {
+      "ora": "15:00",
+      "meci": "Luzern – Lugano",
+      "liga": "Super League (Elveția)",
+      "selectie": "X2",
+      "cota": 1.5,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Luzern dă 1,9 și primește 2,2 goluri pe meci; Lugano dă 2,6 și primește 1,5.",
+       "Diferența de goluri pe meci: Luzern -0,3, Lugano 1,1.",
+       "Meciuri directe analizate: 5.",
+       "X2: piață fără marjă 0.617, formă 0.75, H2H 0.8 → p 0.707; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 62,
+      "pf": 75,
+      "ph": 80,
+      "val": 4,
+      "rezultat": "Luzern–Lugano 2-2"
+     },
+     {
+      "ora": "15:00",
+      "meci": "Otelul Galati – UTA Arad",
+      "liga": "SuperLiga",
+      "selectie": "X2",
+      "cota": 1.54,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Otelul Galati dă 1,1 și primește 1,9 goluri pe meci; UTA Arad dă 1,0 și primește 1,7.",
+       "Diferența de goluri pe meci: Otelul Galati -0,8, UTA Arad -0,7.",
+       "Meciuri directe analizate: 5.",
+       "X2: piață fără marjă 0.624, formă 0.75, H2H 0.6 → p 0.67; absențe neverificate."
+      ],
+      "p": 67,
+      "pm": 62,
+      "pf": 75,
+      "ph": 60,
+      "val": 2,
+      "rezultat": "Otelul Galati–UTA Arad 1-0"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.12,
+    "sansa": 11.5,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "15:30",
+      "meci": "SV Ried – TSV Hartberg",
+      "liga": "Bundesliga (Austria)",
+      "selectie": "X2",
+      "cota": 1.56,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): SV Ried dă 2,4 și primește 2,0 goluri pe meci; TSV Hartberg dă 2,1 și primește 1,0.",
+       "Diferența de goluri pe meci: SV Ried 0,4, TSV Hartberg 1,1.",
+       "Meciuri directe analizate: 5.",
+       "X2: piață fără marjă 0.593, formă 0.7, H2H 1 → p 0.717; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 59,
+      "pf": 70,
+      "ph": 100,
+      "val": 8,
+      "rezultat": "SV Ried–TSV Hartberg 0-0"
+     },
+     {
+      "ora": "18:15",
+      "meci": "Toulouse – Rennes",
+      "liga": "Ligue 1",
+      "selectie": "1X",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Toulouse dă 1,6 și primește 1,4 goluri pe meci; Rennes dă 1,9 și primește 1,9.",
+       "Diferența de goluri pe meci: Toulouse 0,2, Rennes 0,0.",
+       "Meciuri directe analizate: 5.",
+       "1X: piață fără marjă 0.679, formă 0.7, H2H 0.8 → p 0.712; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 68,
+      "pf": 70,
+      "ph": 80,
+      "val": -1,
+      "rezultat": "Toulouse–Rennes 3-2"
+     },
+     {
+      "ora": "17:30",
+      "meci": "Sion – Young Boys",
+      "liga": "Super League (Elveția)",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.41,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 8.5 cornere: piață fără marjă 0.654, formă 0.759 → p 0.707; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 65,
+      "pf": 76,
+      "ph": null,
+      "val": 0,
+      "rezultat": "Sion–Young Boys 0-1"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Antwerp – Anderlecht",
+      "liga": "Pro League",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.43,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,7 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 8.5 cornere: piață fără marjă 0.643, formă 0.74 → p 0.691; absențe neverificate."
+      ],
+      "p": 69,
+      "pm": 64,
+      "pf": 74,
+      "ph": null,
+      "val": -1,
+      "rezultat": "Antwerp–Anderlecht 0-1"
+     },
+     {
+      "ora": "14:00",
+      "meci": "Everton – Liverpool",
+      "liga": "Premier League",
+      "selectie": "Everton peste 0.5 goluri",
+      "cota": 1.41,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Everton dă 1,1 și primește 1,2 goluri pe meci; Liverpool dă 2,7 și primește 1,3.",
+       "Everton marchează 1,1 pe meci, iar Liverpool primește 1,3.",
+       "Meciuri directe analizate: 5.",
+       "Everton peste 0.5 goluri: piață fără marjă 0.659, formă 0.65, H2H 0.8 → p 0.683; absențe neverificate."
+      ],
+      "p": 68,
+      "pm": 66,
+      "pf": 65,
+      "ph": 80,
+      "val": -3,
+      "rezultat": "Everton–Liverpool 1-1"
+     },
+     {
+      "ora": "17:45",
+      "meci": "Zwolle – AZ Alkmaar",
+      "liga": "Eredivisie",
+      "selectie": "Peste 2.5",
+      "cota": 1.48,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zwolle dă 1,3 și primește 1,9 goluri pe meci; AZ Alkmaar dă 2,2 și primește 1,6.",
+       "Meciurile Zwolle au în medie 3,2 goluri, cele ale AZ Alkmaar 3,8.",
+       "Meciuri directe analizate: 5.",
+       "Peste 2.5: piață fără marjă 0.639, formă 0.65, H2H 0.8 → p 0.676; absențe neverificate."
+      ],
+      "p": 68,
+      "pm": 64,
+      "pf": 65,
+      "ph": 80,
+      "val": 0,
+      "rezultat": "Zwolle–AZ Alkmaar 1-1"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-11-28-rezumat",
   "data": "2026-11-28",
   "tip": "rezumat",
