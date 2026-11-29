@@ -4646,5 +4646,115 @@
    15839176
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-11-29-challenge",
+  "data": "2026-11-29",
+  "tip": "Challenge 1.40",
+  "cota": 1.35,
+  "sansa": 0.776,
+  "status": "în așteptare",
+  "cod": "991R-KNI7HB",
+  "selectii": "13:30 Udinese – Fiorentina: Udinese peste 0.5 goluri (1.35)",
+  "rezultat": "",
+  "motive": [
+   "Udinese peste 0.5 goluri: piață fără marjă 0.69, formă 0.75, H2H 1 → p 0.776; absențe neverificate."
+  ],
+  "ids": [
+   14764519
+  ],
+  "sport": "fotbal",
+  "ciclu": 8,
+  "pas": 1
+ },
+ {
+  "id": "2026-11-29-cota2",
+  "data": "2026-11-29",
+  "tip": "Cotă 2",
+  "cota": 1.86,
+  "sansa": 0.6311,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "16:05 Fulham – Bournemouth: Bournemouth peste 0.5 goluri (1.25) · 17:00 Hearts – Celtic: Peste 2.5 (1.49)",
+  "rezultat": "",
+  "motive": [
+   "Bournemouth peste 0.5 goluri: piață fără marjă 0.742, formă 0.85, H2H 1 → p 0.837; absențe neverificate.",
+   "Peste 2.5: piață fără marjă 0.636, formă 0.75, H2H 1 → p 0.754; absențe neverificate."
+  ],
+  "ids": [
+   14764549,
+   15839596
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-11-29-pariu",
+  "data": "2026-11-29",
+  "tip": "Pariul zilei",
+  "cota": 2.12,
+  "sansa": 0.574,
+  "status": "în așteptare",
+  "cod": "9919-WW0DL6",
+  "selectii": "15:30 SV Ried – TSV Hartberg: TSV Hartberg peste 1.5 goluri (2.12)",
+  "rezultat": "",
+  "motive": [
+   "TSV Hartberg peste 1.5 goluri: piață fără marjă 0.435, formă 0.5, H2H 1 → p 0.574; absențe neverificate."
+  ],
+  "ids": [
+   15850405
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-11-29-cota5",
+  "data": "2026-11-29",
+  "tip": "Cotă 5",
+  "cota": 4.53,
+  "sansa": 0.2699,
+  "status": "în așteptare",
+  "cod": "9913-WLB2TW",
+  "selectii": "17:00 FC Copenhaga – Midtjylland: Midtjylland peste 0.5 goluri (1.38) · 22:30 Porto – Sporting Lisabona: Sporting Lisabona peste 0.5 goluri (1.42) · 15:00 Luzern – Lugano: X2 (1.5) · 15:00 Otelul Galati – UTA Arad: X2 (1.54)",
+  "rezultat": "",
+  "motive": [
+   "Midtjylland peste 0.5 goluri: piață fără marjă 0.671, formă 0.75, H2H 1 → p 0.769; absențe neverificate.",
+   "Sporting Lisabona peste 0.5 goluri: piață fără marjă 0.653, formă 0.8, H2H 0.8 → p 0.741; absențe neverificate.",
+   "X2: piață fără marjă 0.617, formă 0.75, H2H 0.8 → p 0.707; absențe neverificate.",
+   "X2: piață fără marjă 0.624, formă 0.75, H2H 0.6 → p 0.67; absențe neverificate."
+  ],
+  "ids": [
+   15755227,
+   14780593,
+   14858619,
+   14764533
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-11-29-cota10",
+  "data": "2026-11-29",
+  "tip": "Cotă 10",
+  "cota": 9.12,
+  "sansa": 0.1152,
+  "status": "în așteptare",
+  "cod": "9900-NHELOK",
+  "selectii": "15:30 SV Ried – TSV Hartberg: X2 (1.56) · 18:15 Toulouse – Rennes: 1X (1.39) · 17:30 Sion – Young Boys: Peste 8.5 cornere (1.41) · 17:00 Antwerp – Anderlecht: Peste 8.5 cornere (1.43) · 14:00 Everton – Liverpool: Everton peste 0.5 goluri (1.41) · 17:45 Zwolle – AZ Alkmaar: Peste 2.5 (1.48)",
+  "rezultat": "",
+  "motive": [
+   "X2: piață fără marjă 0.593, formă 0.7, H2H 1 → p 0.717; absențe neverificate.",
+   "1X: piață fără marjă 0.679, formă 0.7, H2H 0.8 → p 0.712; absențe neverificate.",
+   "Peste 8.5 cornere: piață fără marjă 0.654, formă 0.759 → p 0.707; absențe neverificate.",
+   "Peste 8.5 cornere: piață fără marjă 0.643, formă 0.74 → p 0.691; absențe neverificate.",
+   "Everton peste 0.5 goluri: piață fără marjă 0.659, formă 0.65, H2H 0.8 → p 0.683; absențe neverificate.",
+   "Peste 2.5: piață fără marjă 0.639, formă 0.65, H2H 0.8 → p 0.676; absențe neverificate."
+  ],
+  "ids": [
+   15850405,
+   14764640,
+   14858621,
+   14764573,
+   14764548,
+   14764594
+  ],
+  "sport": "fotbal"
  }
 ]
