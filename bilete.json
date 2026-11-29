@@ -4653,10 +4653,10 @@
   "tip": "Challenge 1.40",
   "cota": 1.35,
   "sansa": 0.776,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "991R-KNI7HB",
   "selectii": "13:30 Udinese – Fiorentina: Udinese peste 0.5 goluri (1.35)",
-  "rezultat": "",
+  "rezultat": "Udinese–Fiorentina 1-0",
   "motive": [
    "Udinese peste 0.5 goluri: piață fără marjă 0.69, formă 0.75, H2H 1 → p 0.776; absențe neverificate."
   ],
@@ -4673,10 +4673,10 @@
   "tip": "Cotă 2",
   "cota": 1.86,
   "sansa": 0.6311,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "",
   "selectii": "16:05 Fulham – Bournemouth: Bournemouth peste 0.5 goluri (1.25) · 17:00 Hearts – Celtic: Peste 2.5 (1.49)",
-  "rezultat": "",
+  "rezultat": "Fulham–Bournemouth 1-2 · Hearts–Celtic 3-1",
   "motive": [
    "Bournemouth peste 0.5 goluri: piață fără marjă 0.742, formă 0.85, H2H 1 → p 0.837; absențe neverificate.",
    "Peste 2.5: piață fără marjă 0.636, formă 0.75, H2H 1 → p 0.754; absențe neverificate."
@@ -4693,10 +4693,10 @@
   "tip": "Pariul zilei",
   "cota": 2.12,
   "sansa": 0.574,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "9919-WW0DL6",
   "selectii": "15:30 SV Ried – TSV Hartberg: TSV Hartberg peste 1.5 goluri (2.12)",
-  "rezultat": "",
+  "rezultat": "SV Ried–TSV Hartberg 0-0",
   "motive": [
    "TSV Hartberg peste 1.5 goluri: piață fără marjă 0.435, formă 0.5, H2H 1 → p 0.574; absențe neverificate."
   ],
@@ -4711,10 +4711,10 @@
   "tip": "Cotă 5",
   "cota": 4.53,
   "sansa": 0.2699,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "9913-WLB2TW",
   "selectii": "17:00 FC Copenhaga – Midtjylland: Midtjylland peste 0.5 goluri (1.38) · 22:30 Porto – Sporting Lisabona: Sporting Lisabona peste 0.5 goluri (1.42) · 15:00 Luzern – Lugano: X2 (1.5) · 15:00 Otelul Galati – UTA Arad: X2 (1.54)",
-  "rezultat": "",
+  "rezultat": "FC Copenhaga–Midtjylland 0-0 · Luzern–Lugano 2-2 · Otelul Galati–UTA Arad 1-0",
   "motive": [
    "Midtjylland peste 0.5 goluri: piață fără marjă 0.671, formă 0.75, H2H 1 → p 0.769; absențe neverificate.",
    "Sporting Lisabona peste 0.5 goluri: piață fără marjă 0.653, formă 0.8, H2H 0.8 → p 0.741; absențe neverificate.",
@@ -4735,10 +4735,10 @@
   "tip": "Cotă 10",
   "cota": 9.12,
   "sansa": 0.1152,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "9900-NHELOK",
   "selectii": "15:30 SV Ried – TSV Hartberg: X2 (1.56) · 18:15 Toulouse – Rennes: 1X (1.39) · 17:30 Sion – Young Boys: Peste 8.5 cornere (1.41) · 17:00 Antwerp – Anderlecht: Peste 8.5 cornere (1.43) · 14:00 Everton – Liverpool: Everton peste 0.5 goluri (1.41) · 17:45 Zwolle – AZ Alkmaar: Peste 2.5 (1.48)",
-  "rezultat": "",
+  "rezultat": "SV Ried–TSV Hartberg 0-0 · Toulouse–Rennes 3-2 · Sion–Young Boys 0-1 (10 cornere) · Antwerp–Anderlecht 0-1 (9 cornere) · Everton–Liverpool 1-1 · Zwolle–AZ Alkmaar 1-1",
   "motive": [
    "X2: piață fără marjă 0.593, formă 0.7, H2H 1 → p 0.717; absențe neverificate.",
    "1X: piață fără marjă 0.679, formă 0.7, H2H 0.8 → p 0.712; absențe neverificate.",
