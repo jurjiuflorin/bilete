@@ -168,5 +168,30 @@
   "status": "pierdut",
   "rezultat": "Academico Viseu–Alverca 1-2 · PSV Eindhoven–Go Ahead Eagles 4-0 · Mainz–Union Berlin 2-1 · Rosenborg–Molde 2-1 (13 cornere)",
   "at": "2026-11-28T20:41:47.372Z"
+ },
+ "2026-11-29-challenge": {
+  "status": "câștigat",
+  "rezultat": "Udinese–Fiorentina 1-0",
+  "at": "2026-11-29T18:25:54.089Z"
+ },
+ "2026-11-29-cota2": {
+  "status": "câștigat",
+  "rezultat": "Fulham–Bournemouth 1-2 · Hearts–Celtic 3-1",
+  "at": "2026-11-29T18:25:54.360Z"
+ },
+ "2026-11-29-pariu": {
+  "status": "pierdut",
+  "rezultat": "SV Ried–TSV Hartberg 0-0",
+  "at": "2026-11-29T18:25:54.563Z"
+ },
+ "2026-11-29-cota5": {
+  "status": "pierdut",
+  "rezultat": "FC Copenhaga–Midtjylland 0-0 · Luzern–Lugano 2-2 · Otelul Galati–UTA Arad 1-0",
+  "at": "2026-11-29T18:25:54.963Z"
+ },
+ "2026-11-29-cota10": {
+  "status": "pierdut",
+  "rezultat": "SV Ried–TSV Hartberg 0-0 · Toulouse–Rennes 3-2 · Sion–Young Boys 0-1 (10 cornere) · Antwerp–Anderlecht 0-1 (9 cornere) · Everton–Liverpool 1-1 · Zwolle–AZ Alkmaar 1-1",
+  "at": "2026-11-29T18:25:55.507Z"
  }
 }
