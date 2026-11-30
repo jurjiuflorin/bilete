@@ -4793,10 +4793,10 @@
   "tip": "Mega 20+",
   "cota": 817.91,
   "sansa": 0.0004,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "990G-KK8Z28",
   "selectii": "30.11 22:15 Benfica – Famalicao: Peste 2.5 goluri (1.46) · 30.11 22:15 Casa Pia – Braga: Braga (1.48) · 02.12 21:30 Liverpool – Sunderland: Liverpool peste 1.5 goluri (1.37) · 02.12 21:30 Chelsea – Crystal Palace: Chelsea peste 1.5 goluri (1.48) · 03.12 02:30 Flamengo – Chapecoense: Flamengo peste 2.5 goluri (1.38) · 04.12 21:30 Bayern – Paderborn: Bayern peste 2.5 goluri (1.53) · 04.12 21:45 Toulouse – PSG: Peste 2.5 goluri (1.45) · 04.12 22:15 Sporting – Maritimo: Peste 2.5 goluri (1.47) · 05.12 16:00 Monza – Como: Como (1.44) · 05.12 17:00 Leeds – Ipswich: Leeds (1.54) · 05.12 19:00 Frosinone – Inter: Inter (1.53) · 05.12 21:45 Lens – Le Havre: Lens (1.39) · 05.12 21:45 Napoli – Lecce: Napoli peste 1.5 goluri (1.40) · 05.12 21:45 Monaco – Angers: Peste 2.5 goluri (1.50) · 05.12 22:00 Barcelona – Celta Vigo: Barcelona peste 2.5 goluri (1.39) · 06.12 15:30 Ajax – Utrecht: Peste 2.5 goluri (1.35) · 06.12 19:00 Juventus – Udinese: Juventus (1.44) · 06.12 21:45 AC Milan – Parma: Peste 2.5 goluri (1.55)",
-  "rezultat": "",
+  "rezultat": "Benfica–Famalicao 4-0 · Casa Pia–Braga 1-1",
   "motive": [
    "Benfica – Famalicao – Peste 2.5 goluri: Benfica e favorită clară (1.18, ~85% câștig), piața dă 65% pentru 3+ goluri; formă și H2H neverificate. Probabilitate estimată 65%.",
    "Casa Pia – Braga – Braga: Braga e favorită la 1.48 în fața unei gazde cotate 6.70; formă și H2H neverificate. Probabilitate estimată 63%.",
@@ -4848,7 +4848,7 @@
   "status": "în așteptare",
   "cod": "990B-KK5RMY",
   "selectii": "30.11 22:15 Benfica – Famalicao: Peste 2.5 goluri (1.46) · 02.12 21:30 Liverpool – Sunderland: Liverpool peste 1.5 goluri (1.37) · 03.12 02:30 Flamengo – Chapecoense: Flamengo peste 2.5 goluri (1.38) · 04.12 21:45 Toulouse – PSG: Peste 2.5 goluri (1.45) · 05.12 21:45 Lens – Le Havre: Lens (1.39) · 06.12 15:30 Ajax – Utrecht: Peste 2.5 goluri (1.35)",
-  "rezultat": "",
+  "rezultat": "Benfica–Famalicao 4-0",
   "motive": [
    "Benfica – Famalicao – Peste 2.5 goluri: Benfica e favorită clară (1.18, ~85% câștig), piața dă 65% pentru 3+ goluri; formă și H2H neverificate. Probabilitate estimată 65%.",
    "Liverpool – Sunderland – Liverpool peste 1.5 goluri: Liverpool 6V-4E-2Î (loc 4), 3-0 la Brugge dar 1-1 cu Everton; Sunderland 2V-3E-7Î (loc 18), 0-2 cu Tottenham; Liverpool are 73% în feed; piață 68%. Probabilitate estimată 67%.",
@@ -4873,10 +4873,10 @@
   "tip": "Challenge 1.40",
   "cota": 1.38,
   "sansa": 0.654,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "990R-KWHCQV",
   "selectii": "22:15 Casa Pia – Braga: Peste 7.5 cornere (1.38)",
-  "rezultat": "",
+  "rezultat": "Casa Pia–Braga 1-1 (14 cornere)",
   "motive": [
    "Peste 7.5 cornere: piață fără marjă 66.7%, formă 64%, medie estimată 8.7 cornere; p = 65.4%. Absențe neverificate."
   ],
@@ -4893,10 +4893,10 @@
   "tip": "Cotă 5",
   "cota": 5.37,
   "sansa": 0.2024,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "991Z-KNM09A",
   "selectii": "18:00 Goztepe – Trabzonspor: Peste 8.5 cornere (1.52) · 19:30 Lecce – Atalanta: Peste 2.5 goluri (1.51) · 20:00 Universitatea Craiova – Dinamo București: Dinamo peste 0.5 goluri (1.53) · 21:45 Cagliari – AC Milan: Cagliari peste 0.5 goluri (1.53)",
-  "rezultat": "",
+  "rezultat": "Goztepe–Trabzonspor 0-1 (15 cornere) · Lecce–Atalanta 1-2 · Universitatea Craiova–Dinamo București 3-1 · Cagliari–AC Milan 0-1",
   "motive": [
    "Peste 8.5 cornere: piață 60.7%, formă 73.1%, medie estimată 10.6 cornere; p = 66.9%.",
    "Peste 2.5 goluri: piață 62.5%, formă 70%, H2H 60%; p = 65.0%.",
