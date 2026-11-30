@@ -1,0 +1,215 @@
+{
+ "data": "2026-11-30",
+ "salvat": "2026-11-30T10:24:09.012Z",
+ "n": 10,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14764515,
+    "meci": "Lecce – Atalanta",
+    "when": "2026-11-30T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.51,
+    "p": 0.654,
+    "why": "Lecce dă 1 și primește 2,1 goluri pe meci; Atalanta dă 1,8 și primește 2."
+   },
+   {
+    "id": 14780642,
+    "meci": "Espanyol – Getafe",
+    "when": "2026-11-30T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.44,
+    "p": 0.653,
+    "why": "Espanyol dă 1,1 și primește 1,1 goluri pe meci; Getafe dă 0,6 și primește 1,6."
+   },
+   {
+    "id": 14780604,
+    "meci": "Besiktas – Galatasaray",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.61,
+    "p": 0.635,
+    "why": "Besiktas dă 2,3 și primește 1,2 goluri pe meci; Galatasaray dă 2,4 și primește 1,3."
+   },
+   {
+    "id": 14780609,
+    "meci": "Lillestrom – HamKam",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "Eliteserien",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.47,
+    "p": 0.626,
+    "why": "Lillestrom dă 1,5 și primește 1,3 goluri pe meci; HamKam dă 1,4 și primește 2."
+   },
+   {
+    "id": 14780594,
+    "meci": "Benfica – Famalicao",
+    "when": "2026-11-30T20:15:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.45,
+    "p": 0.608,
+    "why": "Benfica dă 2,7 și primește 0,9 goluri pe meci; Famalicao dă 1,4 și primește 1,3."
+   }
+  ],
+  "gg": [
+   {
+    "id": 14764515,
+    "meci": "Lecce – Atalanta",
+    "when": "2026-11-30T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "GG (ambele marchează)",
+    "od": 1.49,
+    "p": 0.659,
+    "why": "Lecce marchează 1 și primește 2,1 pe meci; Atalanta marchează 1,8 și primește 2."
+   },
+   {
+    "id": 14780604,
+    "meci": "Besiktas – Galatasaray",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "GG (ambele marchează)",
+    "od": 1.5,
+    "p": 0.657,
+    "why": "Besiktas marchează 2,3 și primește 1,2 pe meci; Galatasaray marchează 2,4 și primește 1,3."
+   },
+   {
+    "id": 14780601,
+    "meci": "Goztepe – Trabzonspor",
+    "when": "2026-11-30T16:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "GG (ambele marchează)",
+    "od": 1.55,
+    "p": 0.62,
+    "why": "Goztepe marchează 1,9 și primește 1,6 pe meci; Trabzonspor marchează 2,3 și primește 0,7."
+   },
+   {
+    "id": 15770199,
+    "meci": "Odense BK – Nordsjalland",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "Superliga (Danemarca)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.45,
+    "p": 0.619,
+    "why": "Odense BK marchează 1,2 și primește 1,3 pe meci; Nordsjalland marchează 2,1 și primește 1,2."
+   },
+   {
+    "id": 14780609,
+    "meci": "Lillestrom – HamKam",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "Eliteserien",
+    "sel": "GG (ambele marchează)",
+    "od": 1.54,
+    "p": 0.613,
+    "why": "Lillestrom marchează 1,5 și primește 1,3 pe meci; HamKam marchează 1,4 și primește 2."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 14780604,
+    "meci": "Besiktas – Galatasaray",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.5,
+    "p": 0.775,
+    "why": "Media cornerelor: Besiktas 6,2, Galatasaray 7,3, adică 13,5 pe meci."
+   },
+   {
+    "id": 14780594,
+    "meci": "Benfica – Famalicao",
+    "when": "2026-11-30T20:15:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.48,
+    "p": 0.764,
+    "why": "Media cornerelor: Benfica 7,5, Famalicao 5,3, adică 12,8 pe meci."
+   },
+   {
+    "id": 14764534,
+    "meci": "Universitatea Craiova – Dinamo Bucuresti",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.49,
+    "p": 0.742,
+    "why": "Media cornerelor: Universitatea Craiova 4,6, Dinamo Bucuresti 6,3, adică 10,9 pe meci."
+   },
+   {
+    "id": 15770199,
+    "meci": "Odense BK – Nordsjalland",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "Superliga (Danemarca)",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.44,
+    "p": 0.728,
+    "why": "Media cornerelor: Odense BK 5,8, Nordsjalland 5,6, adică 11,4 pe meci."
+   },
+   {
+    "id": 14780601,
+    "meci": "Goztepe – Trabzonspor",
+    "when": "2026-11-30T16:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.52,
+    "p": 0.676,
+    "why": "Media cornerelor: Goztepe 5,1, Trabzonspor 5,5, adică 10,6 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 14780601,
+    "meci": "Goztepe – Trabzonspor",
+    "when": "2026-11-30T16:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.51,
+    "p": 0.611,
+    "why": "Goztepe dă 1,9 și primește 1,6 goluri pe meci; Trabzonspor dă 2,3 și primește 0,7. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14780642,
+    "meci": "Espanyol – Getafe",
+    "when": "2026-11-30T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Sub 2.5 goluri",
+    "od": 1.57,
+    "p": 0.608,
+    "why": "Espanyol dă 1,1 și primește 1,1 goluri pe meci; Getafe dă 0,6 și primește 1,6. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14780594,
+    "meci": "Benfica – Famalicao",
+    "when": "2026-11-30T20:15:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.7,
+    "p": 0.607,
+    "why": "Benfica dă 2,7 și primește 0,9 goluri pe meci; Famalicao dă 1,4 și primește 1,3. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15770199,
+    "meci": "Odense BK – Nordsjalland",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "Superliga (Danemarca)",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.7,
+    "p": 0.607,
+    "why": "Odense BK dă 1,2 și primește 1,3 goluri pe meci; Nordsjalland dă 2,1 și primește 1,2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14780609,
+    "meci": "Lillestrom – HamKam",
+    "when": "2026-11-30T18:00:00.000Z",
+    "liga": "Eliteserien",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.62,
+    "p": 0.598,
+    "why": "Lillestrom dă 1,5 și primește 1,3 goluri pe meci; HamKam dă 1,4 și primește 2. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
