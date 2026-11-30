@@ -1,5 +1,331 @@
 [
  {
+  "id": "2026-11-30-bilete",
+  "data": "2026-11-30",
+  "tip": "bilete",
+  "titlu": "Biletele zilei de 30 noiembrie: 3 bilete, 31 evenimente analizate",
+  "intro": "Cotă 100+ 132,45 · Mega 20+ 817,91 · Săptămânal 7 zile 7,51",
+  "sectiuni": [
+   {
+    "h": "Cum citești analiza",
+    "p": [
+     "Pentru fiecare eveniment vezi trei numere: ce spune piața (cota fără marja casei), ce spune forma pe ultimele 10 meciuri ale ambelor echipe și ce spun meciurile directe (H2H). Estimarea finală e 40% piață, 40% formă și 20% H2H, iar „valoarea” e diferența dintre estimare și probabilitatea din cotă. Cotă 2 are prioritate la alegere, iar meciurile se repetă cât mai puțin între bilete."
+    ]
+   },
+   {
+    "h": "Ce trebuie verificat",
+    "p": [
+     "Absențele nu sunt verificate. Estimările sunt statistice, nu garanții, iar cotele se pot mișca până la meci. Pune doar o miză mică."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Cotă 100+",
+    "cota": 132.45,
+    "sansa": 0.6,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "21:30",
+      "meci": "Liverpool – Sunderland",
+      "selectie": "Peste 3.5 goluri",
+      "cota": 2.35,
+      "linii": [
+       "Liverpool – Sunderland – Peste 3.5 goluri: Liverpool 3-0 la Brugge dar 1-1 cu Everton, Sunderland 2V-7Î (loc 18) a primit 2 de la Tottenham; piață 40% pentru 4+ goluri. Probabilitate estimată 40%."
+      ]
+     },
+     {
+      "ora": "21:30",
+      "meci": "Chelsea – Crystal Palace",
+      "selectie": "Peste 3.5 goluri",
+      "cota": 2.25,
+      "linii": [
+       "Chelsea – Crystal Palace – Peste 3.5 goluri: Chelsea 2-3 la Forest, Palace 2-3 cu Hull (a primit 3, 2V-9Î); ambele echipe au meciuri cu 5 goluri recent; piață 42%. Probabilitate estimată 42%."
+      ]
+     },
+     {
+      "ora": "16:00",
+      "meci": "Monza – Como",
+      "selectie": "Peste 3.5 goluri",
+      "cota": 2.2,
+      "linii": [
+       "Monza – Como – Peste 3.5 goluri: Como 3-0 cu Juventus, Monza a primit 4 de la Roma (3V-9Î); piață 43% pentru 4+ goluri. Probabilitate estimată 43%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Lens – Le Havre",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.53,
+      "linii": [
+       "Lens – Le Havre – Peste 2.5 goluri: Lens 5-2 la Angers, Le Havre 0V-10Î cu 1-3 la Strasbourg; piață 62%, formă +2. Probabilitate estimată 64%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Monaco – Angers",
+      "selectie": "Monaco peste 2.5 goluri",
+      "cota": 2,
+      "linii": [
+       "Monaco – Angers – Monaco peste 2.5 goluri: Monaco 3-1 la Lyon, Angers a primit 5 de la Lens (2V-8Î); piață 47%, formă +2. Probabilitate estimată 49%."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "Barcelona – Celta Vigo",
+      "selectie": "Peste 3.5 goluri",
+      "cota": 1.57,
+      "linii": [
+       "Barcelona – Celta Vigo – Peste 3.5 goluri: Barcelona 5-1 la Deportivo și 4-1 la Sabah (13V-1Î), Celta 2V-7E-5Î; piață 60%, formă +3. Probabilitate estimată 63%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "AC Milan – Parma",
+      "selectie": "Peste 3.5 goluri",
+      "cota": 2.37,
+      "linii": [
+       "AC Milan – Parma – Peste 3.5 goluri: Milan 79% în feed, Parma 0-3 la Frosinone (2V-9Î); piață 40% pentru 4+ goluri. Probabilitate estimată 40%."
+      ]
+     }
+    ]
+   },
+   {
+    "tip": "Mega 20+",
+    "cota": 817.91,
+    "sansa": 0,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "22:15",
+      "meci": "Benfica – Famalicao",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.46,
+      "linii": [
+       "Benfica – Famalicao – Peste 2.5 goluri: Benfica e favorită clară (1.18, ~85% câștig), piața dă 65% pentru 3+ goluri; formă și H2H neverificate. Probabilitate estimată 65%."
+      ]
+     },
+     {
+      "ora": "22:15",
+      "meci": "Casa Pia – Braga",
+      "selectie": "Braga",
+      "cota": 1.48,
+      "linii": [
+       "Casa Pia – Braga – Braga: Braga e favorită la 1.48 în fața unei gazde cotate 6.70; formă și H2H neverificate. Probabilitate estimată 63%."
+      ]
+     },
+     {
+      "ora": "21:30",
+      "meci": "Liverpool – Sunderland",
+      "selectie": "Liverpool peste 1.5 goluri",
+      "cota": 1.37,
+      "linii": [
+       "Liverpool – Sunderland – Liverpool peste 1.5 goluri: Liverpool 6V-4E-2Î (loc 4), 3-0 la Brugge dar 1-1 cu Everton; Sunderland 2V-3E-7Î (loc 18), 0-2 cu Tottenham; Liverpool are 73% în feed; piață 68%. Probabilitate estimată 67%."
+      ]
+     },
+     {
+      "ora": "21:30",
+      "meci": "Chelsea – Crystal Palace",
+      "selectie": "Chelsea peste 1.5 goluri",
+      "cota": 1.48,
+      "linii": [
+       "Chelsea – Crystal Palace – Chelsea peste 1.5 goluri: Chelsea 5V-1E-6Î (loc 11), 2-3 la Forest (a marcat 2); Palace 2V-1E-9Î (loc 20), 2-3 cu Hull; Chelsea 61% în feed; piață 63%, ajustat -2. Probabilitate estimată 61%."
+      ]
+     },
+     {
+      "ora": "02:30",
+      "meci": "Flamengo – Chapecoense",
+      "selectie": "Flamengo peste 2.5 goluri",
+      "cota": 1.38,
+      "linii": [
+       "Flamengo – Chapecoense – Flamengo peste 2.5 goluri: Flamengo e cotată 1.08 (~88% câștig) acasă, piața dă 67% pentru 3+ goluri echipă; formă și H2H neverificate. Probabilitate estimată 67%."
+      ]
+     },
+     {
+      "ora": "21:30",
+      "meci": "Bayern – Paderborn",
+      "selectie": "Bayern peste 2.5 goluri",
+      "cota": 1.53,
+      "linii": [
+       "Bayern – Paderborn – Bayern peste 2.5 goluri: Bayern 6V-5E-0Î (loc 2) dar 0-0 la Hamburg; Paderborn 8-1 cu Schalke (loc 11); Bayern 81% în feed; piață 61%, ajustat -2. Probabilitate estimată 59%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Toulouse – PSG",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.45,
+      "linii": [
+       "Toulouse – PSG – Peste 2.5 goluri: PSG 9V-2E-1Î (loc 1), 2-0 cu Lorient și 2-2 cu Roma; Toulouse 3-2 cu Rennes (4V-5E-3Î); piață 65%, formă +2. Probabilitate estimată 67%."
+      ]
+     },
+     {
+      "ora": "22:15",
+      "meci": "Sporting – Maritimo",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.47,
+      "linii": [
+       "Sporting – Maritimo – Peste 2.5 goluri: Sporting e cotat 1.21 (~80% câștig), 2-2 cu Man United în CL; piață 64%; formă locală neverificată. Probabilitate estimată 64%."
+      ]
+     },
+     {
+      "ora": "16:00",
+      "meci": "Monza – Como",
+      "selectie": "Como",
+      "cota": 1.44,
+      "linii": [
+       "Monza – Como – Como: Como 9V-2E-2Î (loc 4), 3-0 cu Juventus; Monza 3V-1E-9Î (loc 14), 0-4 cu Roma; piață 66%, formă +1. Probabilitate estimată 67%."
+      ]
+     },
+     {
+      "ora": "17:00",
+      "meci": "Leeds – Ipswich",
+      "selectie": "Leeds",
+      "cota": 1.54,
+      "linii": [
+       "Leeds – Ipswich – Leeds: Leeds 5V-5E-2Î (loc 7), 3-0 cu Coventry; Ipswich 3V-3E-6Î (loc 15), 2-2 cu Villa; piață 62%. Probabilitate estimată 62%."
+      ]
+     },
+     {
+      "ora": "19:00",
+      "meci": "Frosinone – Inter",
+      "selectie": "Inter",
+      "cota": 1.53,
+      "linii": [
+       "Frosinone – Inter – Inter: Inter 10V-2E-1Î (loc 3), 4-0 cu Genoa; Frosinone 7V-2E-4Î (loc 6), 3-0 cu Parma, dar în deplasare Inter e cotată 1.53; piață 62%. Probabilitate estimată 62%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Lens – Le Havre",
+      "selectie": "Lens",
+      "cota": 1.39,
+      "linii": [
+       "Lens – Le Havre – Lens: Le Havre 0V-2E-10Î (loc 18, 2 puncte), 1-3 cu Strasbourg; Lens 5V-2E-5Î (loc 9), 5-2 la Angers; piață 68%, formă +2. Probabilitate estimată 70%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Napoli – Lecce",
+      "selectie": "Napoli peste 1.5 goluri",
+      "cota": 1.4,
+      "linii": [
+       "Napoli – Lecce – Napoli peste 1.5 goluri: Napoli 5V-4E-4Î (loc 8), 0-0 la Sassuolo; Lecce 3V-1E-8Î (loc 15); Napoli 71% în feed; piață 66%, ajustat -3. Probabilitate estimată 63%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Monaco – Angers",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.5,
+      "linii": [
+       "Monaco – Angers – Peste 2.5 goluri: Monaco 3-1 la Lyon (5V-5E-2Î), Angers 2V-2E-8Î (loc 17) a primit 5 de la Lens; piață 63%, formă +2. Probabilitate estimată 65%."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "Barcelona – Celta Vigo",
+      "selectie": "Barcelona peste 2.5 goluri",
+      "cota": 1.39,
+      "linii": [
+       "Barcelona – Celta Vigo – Barcelona peste 2.5 goluri: Barcelona 13V-0E-1Î (loc 1), 5-1 la Deportivo și 4-1 la Sabah; Celta 2V-7E-5Î (loc 15); Barcelona 88% în feed; piață 67%; atenție la rotație după meciul cu Atletico. Probabilitate estimată 67%."
+      ]
+     },
+     {
+      "ora": "15:30",
+      "meci": "Ajax – Utrecht",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.35,
+      "linii": [
+       "Ajax – Utrecht – Peste 2.5 goluri: Ajax e cotat 1.31 (~76% câștig), piața dă 69% pentru 3+ goluri; formă și H2H neverificate. Probabilitate estimată 69%."
+      ]
+     },
+     {
+      "ora": "19:00",
+      "meci": "Juventus – Udinese",
+      "selectie": "Juventus",
+      "cota": 1.44,
+      "linii": [
+       "Juventus – Udinese – Juventus: Juventus 6V-3E-4Î (loc 7) dar 0-3 la Como; Udinese 2V-3E-8Î (loc 17), 1-0 cu Fiorentina; piață 66%, ajustat -3. Probabilitate estimată 63%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "AC Milan – Parma",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.55,
+      "linii": [
+       "AC Milan – Parma – Peste 2.5 goluri: Milan 8V-3E-1Î (loc 5), Parma 2V-2E-9Î (loc 19), 0-3 la Frosinone; Milan 79% în feed; piață 61%. Probabilitate estimată 61%."
+      ]
+     }
+    ]
+   },
+   {
+    "tip": "Săptămânal 7 zile",
+    "cota": 7.51,
+    "sansa": 9.4,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "22:15",
+      "meci": "Benfica – Famalicao",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.46,
+      "linii": [
+       "Benfica – Famalicao – Peste 2.5 goluri: Benfica e favorită clară (1.18, ~85% câștig), piața dă 65% pentru 3+ goluri; formă și H2H neverificate. Probabilitate estimată 65%."
+      ]
+     },
+     {
+      "ora": "21:30",
+      "meci": "Liverpool – Sunderland",
+      "selectie": "Liverpool peste 1.5 goluri",
+      "cota": 1.37,
+      "linii": [
+       "Liverpool – Sunderland – Liverpool peste 1.5 goluri: Liverpool 6V-4E-2Î (loc 4), 3-0 la Brugge dar 1-1 cu Everton; Sunderland 2V-3E-7Î (loc 18), 0-2 cu Tottenham; Liverpool are 73% în feed; piață 68%. Probabilitate estimată 67%."
+      ]
+     },
+     {
+      "ora": "02:30",
+      "meci": "Flamengo – Chapecoense",
+      "selectie": "Flamengo peste 2.5 goluri",
+      "cota": 1.38,
+      "linii": [
+       "Flamengo – Chapecoense – Flamengo peste 2.5 goluri: Flamengo e cotată 1.08 (~88% câștig) acasă, piața dă 67% pentru 3+ goluri echipă; formă și H2H neverificate. Probabilitate estimată 67%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Toulouse – PSG",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.45,
+      "linii": [
+       "Toulouse – PSG – Peste 2.5 goluri: PSG 9V-2E-1Î (loc 1), 2-0 cu Lorient și 2-2 cu Roma; Toulouse 3-2 cu Rennes (4V-5E-3Î); piață 65%, formă +2. Probabilitate estimată 67%."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Lens – Le Havre",
+      "selectie": "Lens",
+      "cota": 1.39,
+      "linii": [
+       "Lens – Le Havre – Lens: Le Havre 0V-2E-10Î (loc 18, 2 puncte), 1-3 cu Strasbourg; Lens 5V-2E-5Î (loc 9), 5-2 la Angers; piață 68%, formă +2. Probabilitate estimată 70%."
+      ]
+     },
+     {
+      "ora": "15:30",
+      "meci": "Ajax – Utrecht",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.35,
+      "linii": [
+       "Ajax – Utrecht – Peste 2.5 goluri: Ajax e cotat 1.31 (~76% câștig), piața dă 69% pentru 3+ goluri; formă și H2H neverificate. Probabilitate estimată 69%."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-11-29-rezumat",
   "data": "2026-11-29",
   "tip": "rezumat",
