@@ -4764,7 +4764,7 @@
   "cota": 132.45,
   "sansa": 0.0057,
   "status": "în așteptare",
-  "cod": "",
+  "cod": "990D-KLWZUJ",
   "selectii": "02.12 21:30 Liverpool – Sunderland: Peste 3.5 goluri (2.35) · 02.12 21:30 Chelsea – Crystal Palace: Peste 3.5 goluri (2.25) · 05.12 16:00 Monza – Como: Peste 3.5 goluri (2.20) · 05.12 21:45 Lens – Le Havre: Peste 2.5 goluri (1.53) · 05.12 21:45 Monaco – Angers: Monaco peste 2.5 goluri (2.00) · 05.12 22:00 Barcelona – Celta Vigo: Peste 3.5 goluri (1.57) · 06.12 21:45 AC Milan – Parma: Peste 3.5 goluri (2.37)",
   "rezultat": "",
   "motive": [
@@ -4776,7 +4776,16 @@
    "Barcelona – Celta Vigo – Peste 3.5 goluri: Barcelona 5-1 la Deportivo și 4-1 la Sabah (13V-1Î), Celta 2V-7E-5Î; piață 60%, formă +3. Probabilitate estimată 63%.",
    "AC Milan – Parma – Peste 3.5 goluri: Milan 79% în feed, Parma 0-3 la Frosinone (2V-9Î); piață 40% pentru 4+ goluri. Probabilitate estimată 40%."
   ],
-  "sport": "fotbal"
+  "sport": "fotbal",
+  "ids": [
+   14828560,
+   14828557,
+   14873530,
+   14873596,
+   14873600,
+   14889106,
+   14873529
+  ]
  },
  {
   "id": "2026-11-30-mega",
@@ -4785,7 +4794,7 @@
   "cota": 817.91,
   "sansa": 0.0004,
   "status": "în așteptare",
-  "cod": "",
+  "cod": "990G-KK8Z28",
   "selectii": "30.11 22:15 Benfica – Famalicao: Peste 2.5 goluri (1.46) · 30.11 22:15 Casa Pia – Braga: Braga (1.48) · 02.12 21:30 Liverpool – Sunderland: Liverpool peste 1.5 goluri (1.37) · 02.12 21:30 Chelsea – Crystal Palace: Chelsea peste 1.5 goluri (1.48) · 03.12 02:30 Flamengo – Chapecoense: Flamengo peste 2.5 goluri (1.38) · 04.12 21:30 Bayern – Paderborn: Bayern peste 2.5 goluri (1.53) · 04.12 21:45 Toulouse – PSG: Peste 2.5 goluri (1.45) · 04.12 22:15 Sporting – Maritimo: Peste 2.5 goluri (1.47) · 05.12 16:00 Monza – Como: Como (1.44) · 05.12 17:00 Leeds – Ipswich: Leeds (1.54) · 05.12 19:00 Frosinone – Inter: Inter (1.53) · 05.12 21:45 Lens – Le Havre: Lens (1.39) · 05.12 21:45 Napoli – Lecce: Napoli peste 1.5 goluri (1.40) · 05.12 21:45 Monaco – Angers: Peste 2.5 goluri (1.50) · 05.12 22:00 Barcelona – Celta Vigo: Barcelona peste 2.5 goluri (1.39) · 06.12 15:30 Ajax – Utrecht: Peste 2.5 goluri (1.35) · 06.12 19:00 Juventus – Udinese: Juventus (1.44) · 06.12 21:45 AC Milan – Parma: Peste 2.5 goluri (1.55)",
   "rezultat": "",
   "motive": [
@@ -4808,7 +4817,27 @@
    "Juventus – Udinese – Juventus: Juventus 6V-3E-4Î (loc 7) dar 0-3 la Como; Udinese 2V-3E-8Î (loc 17), 1-0 cu Fiorentina; piață 66%, ajustat -3. Probabilitate estimată 63%.",
    "AC Milan – Parma – Peste 2.5 goluri: Milan 8V-3E-1Î (loc 5), Parma 2V-2E-9Î (loc 19), 0-3 la Frosinone; Milan 79% în feed; piață 61%. Probabilitate estimată 61%."
   ],
-  "sport": "fotbal"
+  "sport": "fotbal",
+  "ids": [
+   14780594,
+   14780589,
+   14828560,
+   14828557,
+   14828543,
+   14873501,
+   14873608,
+   14889061,
+   14873530,
+   14873555,
+   14873525,
+   14873596,
+   14873531,
+   14873600,
+   14889106,
+   14873583,
+   14873527,
+   14873529
+  ]
  },
  {
   "id": "2026-11-30-7zile",
@@ -4817,7 +4846,7 @@
   "cota": 7.51,
   "sansa": 0.0944,
   "status": "în așteptare",
-  "cod": "",
+  "cod": "990B-KK5RMY",
   "selectii": "30.11 22:15 Benfica – Famalicao: Peste 2.5 goluri (1.46) · 02.12 21:30 Liverpool – Sunderland: Liverpool peste 1.5 goluri (1.37) · 03.12 02:30 Flamengo – Chapecoense: Flamengo peste 2.5 goluri (1.38) · 04.12 21:45 Toulouse – PSG: Peste 2.5 goluri (1.45) · 05.12 21:45 Lens – Le Havre: Lens (1.39) · 06.12 15:30 Ajax – Utrecht: Peste 2.5 goluri (1.35)",
   "rezultat": "",
   "motive": [
@@ -4828,6 +4857,14 @@
    "Lens – Le Havre – Lens: Le Havre 0V-2E-10Î (loc 18, 2 puncte), 1-3 cu Strasbourg; Lens 5V-2E-5Î (loc 9), 5-2 la Angers; piață 68%, formă +2. Probabilitate estimată 70%.",
    "Ajax – Utrecht – Peste 2.5 goluri: Ajax e cotat 1.31 (~76% câștig), piața dă 69% pentru 3+ goluri; formă și H2H neverificate. Probabilitate estimată 69%."
   ],
-  "sport": "fotbal"
+  "sport": "fotbal",
+  "ids": [
+   14780594,
+   14828560,
+   14828543,
+   14873608,
+   14873596,
+   14873583
+  ]
  }
 ]
