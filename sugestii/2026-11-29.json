@@ -12,7 +12,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.39,
     "p": 0.741,
-    "why": "Sion dă 2,2 și primește 1,3 goluri pe meci; Young Boys dă 3,1 și primește 1,9."
+    "why": "Sion dă 2,2 și primește 1,3 goluri pe meci; Young Boys dă 3,1 și primește 1,9.",
+    "rez": "lost",
+    "scor": "0-1"
    },
    {
     "id": 14764533,
@@ -22,7 +24,9 @@
     "sel": "Peste 1.5 goluri",
     "od": 1.37,
     "p": 0.739,
-    "why": "Otelul Galati dă 1,2 și primește 1,6 goluri pe meci; UTA Arad dă 1,1 și primește 1,6."
+    "why": "Otelul Galati dă 1,2 și primește 1,6 goluri pe meci; UTA Arad dă 1,1 și primește 1,6.",
+    "rez": "lost",
+    "scor": "1-0"
    },
    {
     "id": 14858620,
@@ -32,7 +36,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.43,
     "p": 0.734,
-    "why": "Thun dă 2,1 și primește 2,9 goluri pe meci; St. Gallen dă 1,9 și primește 1,7."
+    "why": "Thun dă 2,1 și primește 2,9 goluri pe meci; St. Gallen dă 1,9 și primește 1,7.",
+    "rez": "lost",
+    "scor": "2-0"
    },
    {
     "id": 14764591,
@@ -42,7 +48,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.41,
     "p": 0.714,
-    "why": "Feyenoord Rotterdam dă 2,9 și primește 1,5 goluri pe meci; Ajax Amsterdam dă 2,7 și primește 1,2."
+    "why": "Feyenoord Rotterdam dă 2,9 și primește 1,5 goluri pe meci; Ajax Amsterdam dă 2,7 și primește 1,2.",
+    "rez": "lost",
+    "scor": "1-1"
    },
    {
     "id": 14780648,
@@ -52,7 +60,9 @@
     "sel": "Peste 1.5 goluri",
     "od": 1.41,
     "p": 0.71,
-    "why": "Valencia dă 0,7 și primește 1,5 goluri pe meci; Osasuna dă 1 și primește 1,8."
+    "why": "Valencia dă 0,7 și primește 1,5 goluri pe meci; Osasuna dă 1 și primește 1,8.",
+    "rez": "won",
+    "scor": "1-1"
    }
   ],
   "gg": [
@@ -64,7 +74,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.38,
     "p": 0.733,
-    "why": "Thun marchează 2,1 și primește 2,9 pe meci; St. Gallen marchează 1,9 și primește 1,7."
+    "why": "Thun marchează 2,1 și primește 2,9 pe meci; St. Gallen marchează 1,9 și primește 1,7.",
+    "rez": "lost",
+    "scor": "2-0"
    },
    {
     "id": 14764591,
@@ -74,7 +86,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.38,
     "p": 0.714,
-    "why": "Feyenoord Rotterdam marchează 2,9 și primește 1,5 pe meci; Ajax Amsterdam marchează 2,7 și primește 1,2."
+    "why": "Feyenoord Rotterdam marchează 2,9 și primește 1,5 pe meci; Ajax Amsterdam marchează 2,7 și primește 1,2.",
+    "rez": "won",
+    "scor": "1-1"
    },
    {
     "id": 14764588,
@@ -84,7 +98,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.43,
     "p": 0.699,
-    "why": "ADO Den Haag marchează 1,2 și primește 2,2 pe meci; Utrecht marchează 1,8 și primește 2,8."
+    "why": "ADO Den Haag marchează 1,2 și primește 2,2 pe meci; Utrecht marchează 1,8 și primește 2,8.",
+    "rez": "won",
+    "scor": "3-4"
    },
    {
     "id": 14858619,
@@ -94,7 +110,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.39,
     "p": 0.684,
-    "why": "Luzern marchează 1,6 și primește 2 pe meci; Lugano marchează 2,7 și primește 1,1."
+    "why": "Luzern marchează 1,6 și primește 2 pe meci; Lugano marchează 2,7 și primește 1,1.",
+    "rez": "won",
+    "scor": "2-2"
    },
    {
     "id": 15839596,
@@ -104,7 +122,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.45,
     "p": 0.683,
-    "why": "Hearts marchează 2,6 și primește 1,7 pe meci; Celtic marchează 2,3 și primește 0,8."
+    "why": "Hearts marchează 2,6 și primește 1,7 pe meci; Celtic marchează 2,3 și primește 0,8.",
+    "rez": "won",
+    "scor": "3-1"
    }
   ],
   "cornere": [
@@ -116,7 +136,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.39,
     "p": 0.808,
-    "why": "Media cornerelor: Standard Liege 5,7, Club Brugge 8,3, adică 14 pe meci."
+    "why": "Media cornerelor: Standard Liege 5,7, Club Brugge 8,3, adică 14 pe meci.",
+    "rez": "won",
+    "scor": "3-1",
+    "total": 14
    },
    {
     "id": 14780593,
@@ -126,7 +149,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.43,
     "p": 0.791,
-    "why": "Media cornerelor: Porto 6,8, Sporting Lisabona 5,5, adică 12,3 pe meci."
+    "why": "Media cornerelor: Porto 6,8, Sporting Lisabona 5,5, adică 12,3 pe meci.",
+    "rez": "lost",
+    "scor": "2-0",
+    "total": 6
    },
    {
     "id": 15839596,
@@ -136,7 +162,10 @@
     "sel": "Peste 9.5 cornere",
     "od": 1.5,
     "p": 0.786,
-    "why": "Media cornerelor: Hearts 6,4, Celtic 9, adică 15,4 pe meci."
+    "why": "Media cornerelor: Hearts 6,4, Celtic 9, adică 15,4 pe meci.",
+    "rez": "lost",
+    "scor": "3-1",
+    "total": 7
    },
    {
     "id": 14764512,
@@ -146,7 +175,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.57,
     "p": 0.777,
-    "why": "Media cornerelor: Como 6,3, Juventus 8,3, adică 14,6 pe meci."
+    "why": "Media cornerelor: Como 6,3, Juventus 8,3, adică 14,6 pe meci.",
+    "rez": "won",
+    "scor": "3-0",
+    "total": 14
    },
    {
     "id": 15532975,
@@ -156,7 +188,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.51,
     "p": 0.776,
-    "why": "Media cornerelor: RB Salzburg 6,8, LASK Linz 6,9, adică 13,7 pe meci."
+    "why": "Media cornerelor: RB Salzburg 6,8, LASK Linz 6,9, adică 13,7 pe meci.",
+    "rez": "won",
+    "scor": "1-1",
+    "total": 17
    }
   ],
   "sub": [
@@ -168,7 +203,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.37,
     "p": 0.749,
-    "why": "Gil Vicente dă 0,9 și primește 0,7 goluri pe meci; Estoril Praia dă 0,5 și primește 1,9. Se urmărește doar pentru statistică."
+    "why": "Gil Vicente dă 0,9 și primește 0,7 goluri pe meci; Estoril Praia dă 0,5 și primește 1,9. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "4-1"
    },
    {
     "id": 14764637,
@@ -178,7 +215,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.43,
     "p": 0.719,
-    "why": "Olympique Lyon dă 1,5 și primește 0,8 goluri pe meci; Monaco dă 1,3 și primește 1,1. Se urmărește doar pentru statistică."
+    "why": "Olympique Lyon dă 1,5 și primește 0,8 goluri pe meci; Monaco dă 1,3 și primește 1,1. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "1-3"
    },
    {
     "id": 14764512,
@@ -188,7 +227,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.37,
     "p": 0.718,
-    "why": "Como dă 1,7 și primește 0,8 goluri pe meci; Juventus dă 1,6 și primește 1. Se urmărește doar pentru statistică."
+    "why": "Como dă 1,7 și primește 0,8 goluri pe meci; Juventus dă 1,6 și primește 1. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "3-0"
    },
    {
     "id": 14764574,
@@ -198,7 +239,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.38,
     "p": 0.713,
-    "why": "Royale Union SG dă 2,6 și primește 0,6 goluri pe meci; Gent dă 1,7 și primește 0,6. Se urmărește doar pentru statistică."
+    "why": "Royale Union SG dă 2,6 și primește 0,6 goluri pe meci; Gent dă 1,7 și primește 0,6. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "3-1"
    },
    {
     "id": 14780586,
@@ -208,7 +251,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.37,
     "p": 0.707,
-    "why": "Halmstads dă 0,8 și primește 1,8 goluri pe meci; Mjallby dă 1,1 și primește 1,5. Se urmărește doar pentru statistică."
+    "why": "Halmstads dă 0,8 și primește 1,8 goluri pe meci; Mjallby dă 1,1 și primește 1,5. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "2-1"
    }
   ]
  }
