@@ -4866,5 +4866,49 @@
    14873596,
    14873583
   ]
+ },
+ {
+  "id": "2026-11-30-challenge",
+  "data": "2026-11-30",
+  "tip": "Challenge 1.40",
+  "cota": 1.38,
+  "sansa": 0.654,
+  "status": "în așteptare",
+  "cod": "990R-KWHCQV",
+  "selectii": "22:15 Casa Pia – Braga: Peste 7.5 cornere (1.38)",
+  "rezultat": "",
+  "motive": [
+   "Peste 7.5 cornere: piață fără marjă 66.7%, formă 64%, medie estimată 8.7 cornere; p = 65.4%. Absențe neverificate."
+  ],
+  "ids": [
+   14780589
+  ],
+  "sport": "fotbal",
+  "ciclu": 8,
+  "pas": 2
+ },
+ {
+  "id": "2026-11-30-cota5",
+  "data": "2026-11-30",
+  "tip": "Cotă 5",
+  "cota": 5.37,
+  "sansa": 0.2024,
+  "status": "în așteptare",
+  "cod": "991Z-KNM09A",
+  "selectii": "18:00 Goztepe – Trabzonspor: Peste 8.5 cornere (1.52) · 19:30 Lecce – Atalanta: Peste 2.5 goluri (1.51) · 20:00 Universitatea Craiova – Dinamo București: Dinamo peste 0.5 goluri (1.53) · 21:45 Cagliari – AC Milan: Cagliari peste 0.5 goluri (1.53)",
+  "rezultat": "",
+  "motive": [
+   "Peste 8.5 cornere: piață 60.7%, formă 73.1%, medie estimată 10.6 cornere; p = 66.9%.",
+   "Peste 2.5 goluri: piață 62.5%, formă 70%, H2H 60%; p = 65.0%.",
+   "Dinamo marchează: piață 60.6%, formă 75%, H2H 60%; p = 66.2%.",
+   "Cagliari marchează: piață 60.8%, formă 75%, H2H 80%; p = 70.3%. Absențe neverificate la toate meciurile."
+  ],
+  "ids": [
+   14780601,
+   14764515,
+   14764534,
+   14764511
+  ],
+  "sport": "fotbal"
  }
 ]
