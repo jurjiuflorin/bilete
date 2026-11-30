@@ -193,5 +193,15 @@
   "status": "pierdut",
   "rezultat": "SV Ried–TSV Hartberg 0-0 · Toulouse–Rennes 3-2 · Sion–Young Boys 0-1 (10 cornere) · Antwerp–Anderlecht 0-1 (9 cornere) · Everton–Liverpool 1-1 · Zwolle–AZ Alkmaar 1-1",
   "at": "2026-11-29T18:25:55.507Z"
+ },
+ "2026-11-30-challenge": {
+  "status": "câștigat",
+  "rezultat": "Casa Pia–Braga 1-1 (14 cornere)",
+  "at": "2026-11-30T22:48:17.387Z"
+ },
+ "2026-11-30-cota5": {
+  "status": "pierdut",
+  "rezultat": "Goztepe–Trabzonspor 0-1 (15 cornere) · Lecce–Atalanta 1-2 · Universitatea Craiova–Dinamo București 3-1 · Cagliari–AC Milan 0-1",
+  "at": "2026-11-30T22:48:18.087Z"
  }
 }
