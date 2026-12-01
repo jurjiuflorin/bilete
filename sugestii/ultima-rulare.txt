@@ -1,3 +1,7 @@
-exista deja sugestii/2026-11-30.json
-exista deja candidati/2026-11-30.json
-index 33 zile
+evenimente 1678 meciuri azi 1
+scris sugestii/2026-12-01.json { goluri: 1, gg: 1, cornere: 1, sub: 1 }
+evenimente 1903 meciuri 16
+candidati 117 din 16 meciuri
+scris candidati/2026-12-01.json plan {} variante { challenge: 0, cota2: 0, pariu: 0, cota5: 0, cota10: 0 } 0
+judecat 2026-11-30.json
+index 34 zile
