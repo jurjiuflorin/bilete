@@ -1,96 +1,66 @@
 {
- "data": "2026-11-30",
- "actualizat": "2026-11-30T06:13:49Z",
+ "data": "2026-12-01",
+ "actualizat": "2026-12-01T06:14:59Z",
  "meciuri": [
   {
-   "data": "2026-11-30",
-   "ora": "22:00",
-   "liga": "LaLiga",
-   "gazde": "Espanyol",
-   "oaspeti": "Getafe",
+   "data": "2026-12-01",
+   "ora": "19:00",
+   "liga": "DFB-Pokal",
+   "gazde": "Stuttgart",
+   "oaspeti": "Dynamo Dresden",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din Sky Sports, ora convertită în ora României"
+   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
   },
   {
-   "data": "2026-11-30",
-   "ora": "19:30",
-   "liga": "Serie A",
-   "gazde": "Lecce",
-   "oaspeti": "Atalanta",
+   "data": "2026-12-01",
+   "ora": "19:00",
+   "liga": "DFB-Pokal",
+   "gazde": "Holstein Kiel",
+   "oaspeti": "FC Koln",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din Sky Sports, ora convertită în ora României"
+   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
   },
   {
-   "data": "2026-11-30",
+   "data": "2026-12-01",
    "ora": "21:45",
-   "liga": "Serie A",
-   "gazde": "Cagliari",
-   "oaspeti": "AC Milan",
+   "liga": "DFB-Pokal",
+   "gazde": "Bayern Munchen",
+   "oaspeti": "Hertha Berlin",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din Sky Sports, ora convertită în ora României"
+   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
   },
   {
-   "data": "2026-11-30",
-   "ora": "22:15",
-   "liga": "Liga Portugal",
-   "gazde": "Benfica",
-   "oaspeti": "Famalicao",
+   "data": "2026-12-01",
+   "ora": "21:45",
+   "liga": "DFB-Pokal",
+   "gazde": "Monchengladbach",
+   "oaspeti": "Darmstadt",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din Sky Sports, ora convertită în ora României"
+   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
   },
   {
-   "data": "2026-11-30",
-   "ora": "22:15",
-   "liga": "Liga Portugal",
-   "gazde": "Casa Pia",
-   "oaspeti": "Braga",
+   "data": "2026-12-01",
+   "ora": "22:00",
+   "liga": "Premier League",
+   "gazde": "Coventry",
+   "oaspeti": "Ipswich",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din Sky Sports, ora convertită în ora României"
+   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
   },
   {
-   "data": "2026-11-30",
-   "ora": "20:00",
-   "liga": "Denmark Superliga",
-   "gazde": "OB Odense",
-   "oaspeti": "Nordsjaelland",
+   "data": "2026-12-01",
+   "ora": "22:00",
+   "liga": "Coppa Italia",
+   "gazde": "Inter",
+   "oaspeti": "Genoa",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din Sky Sports, ora convertită în ora României"
-  },
-  {
-   "data": "2026-11-30",
-   "ora": "20:00",
-   "liga": "Norway Eliteserien",
-   "gazde": "Lillestrom",
-   "oaspeti": "HamKam",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din Sky Sports, ora convertită în ora României"
-  },
-  {
-   "data": "2026-11-30",
-   "ora": "18:00",
-   "liga": "Turkey Süper Lig",
-   "gazde": "Goztepe",
-   "oaspeti": "Trabzonspor",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din Sky Sports, ora convertită în ora României"
-  },
-  {
-   "data": "2026-11-30",
-   "ora": "20:00",
-   "liga": "Turkey Süper Lig",
-   "gazde": "Besiktas",
-   "oaspeti": "Galatasaray",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din Sky Sports, ora convertită în ora României"
+   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
   }
  ]
 }
