@@ -12,7 +12,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.73,
     "p": 0.585,
-    "why": "Coventry City dă 1,1 și primește 2 goluri pe meci; Ipswich dă 1,4 și primește 2."
+    "why": "Coventry City dă 1,1 și primește 2 goluri pe meci; Ipswich dă 1,4 și primește 2.",
+    "rez": "lost",
+    "scor": "2-0"
    }
   ],
   "gg": [
@@ -24,7 +26,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.58,
     "p": 0.619,
-    "why": "Coventry City marchează 1,1 și primește 2 pe meci; Ipswich marchează 1,4 și primește 2."
+    "why": "Coventry City marchează 1,1 și primește 2 pe meci; Ipswich marchează 1,4 și primește 2.",
+    "rez": "lost",
+    "scor": "2-0"
    }
   ],
   "cornere": [
@@ -36,7 +40,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.4,
     "p": 0.523,
-    "why": "Media cornerelor: Coventry City 3,6, Ipswich 3,2, adică 6,8 pe meci."
+    "why": "Media cornerelor: Coventry City 3,6, Ipswich 3,2, adică 6,8 pe meci.",
+    "rez": "won",
+    "scor": "2-0",
+    "total": 11
    }
   ],
   "sub": [
@@ -48,7 +55,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.46,
     "p": 0.622,
-    "why": "Coventry City dă 1,1 și primește 2 goluri pe meci; Ipswich dă 1,4 și primește 2. Se urmărește doar pentru statistică."
+    "why": "Coventry City dă 1,1 și primește 2 goluri pe meci; Ipswich dă 1,4 și primește 2. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "2-0"
    }
   ]
  }
