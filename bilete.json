@@ -4763,10 +4763,10 @@
   "tip": "Cotă 100+",
   "cota": 132.45,
   "sansa": 0.0057,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "990D-KLWZUJ",
   "selectii": "02.12 21:30 Liverpool – Sunderland: Peste 3.5 goluri (2.35) · 02.12 21:30 Chelsea – Crystal Palace: Peste 3.5 goluri (2.25) · 05.12 16:00 Monza – Como: Peste 3.5 goluri (2.20) · 05.12 21:45 Lens – Le Havre: Peste 2.5 goluri (1.53) · 05.12 21:45 Monaco – Angers: Monaco peste 2.5 goluri (2.00) · 05.12 22:00 Barcelona – Celta Vigo: Peste 3.5 goluri (1.57) · 06.12 21:45 AC Milan – Parma: Peste 3.5 goluri (2.37)",
-  "rezultat": "",
+  "rezultat": "Liverpool–Sunderland 2-1 · Chelsea–Crystal Palace 2-1",
   "motive": [
    "Liverpool – Sunderland – Peste 3.5 goluri: Liverpool 3-0 la Brugge dar 1-1 cu Everton, Sunderland 2V-7Î (loc 18) a primit 2 de la Tottenham; piață 40% pentru 4+ goluri. Probabilitate estimată 40%.",
    "Chelsea – Crystal Palace – Peste 3.5 goluri: Chelsea 2-3 la Forest, Palace 2-3 cu Hull (a primit 3, 2V-9Î); ambele echipe au meciuri cu 5 goluri recent; piață 42%. Probabilitate estimată 42%.",
@@ -4848,7 +4848,7 @@
   "status": "în așteptare",
   "cod": "990B-KK5RMY",
   "selectii": "30.11 22:15 Benfica – Famalicao: Peste 2.5 goluri (1.46) · 02.12 21:30 Liverpool – Sunderland: Liverpool peste 1.5 goluri (1.37) · 03.12 02:30 Flamengo – Chapecoense: Flamengo peste 2.5 goluri (1.38) · 04.12 21:45 Toulouse – PSG: Peste 2.5 goluri (1.45) · 05.12 21:45 Lens – Le Havre: Lens (1.39) · 06.12 15:30 Ajax – Utrecht: Peste 2.5 goluri (1.35)",
-  "rezultat": "Benfica–Famalicao 4-0",
+  "rezultat": "Benfica–Famalicao 4-0 · Liverpool–Sunderland 2-1",
   "motive": [
    "Benfica – Famalicao – Peste 2.5 goluri: Benfica e favorită clară (1.18, ~85% câștig), piața dă 65% pentru 3+ goluri; formă și H2H neverificate. Probabilitate estimată 65%.",
    "Liverpool – Sunderland – Liverpool peste 1.5 goluri: Liverpool 6V-4E-2Î (loc 4), 3-0 la Brugge dar 1-1 cu Everton; Sunderland 2V-3E-7Î (loc 18), 0-2 cu Tottenham; Liverpool are 73% în feed; piață 68%. Probabilitate estimată 67%.",
@@ -4917,10 +4917,10 @@
   "tip": "Challenge 1.40",
   "cota": 1.4,
   "sansa": 0.788,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "",
   "selectii": "21:45 Falkirk – Motherwell: 1X (1.40)",
-  "rezultat": "",
+  "rezultat": "Falkirk–Motherwell 1-1",
   "motive": [
    "Falkirk – Motherwell, 1X: piață 67% (fără marjă), formă 80% din ultimele 10, H2H 100% (5 meciuri); Falkirk acasă 2.0 goluri marcate/meci, Motherwell în deplasare 1.8 primite. Absențe neverificate."
   ],
@@ -4937,10 +4937,10 @@
   "tip": "Cotă 2",
   "cota": 1.85,
   "sansa": 0.5441,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "",
   "selectii": "21:45 Hearts – Aberdeen: Aberdeen peste 0.5 goluri (1.47) · 22:15 Brentford – Arsenal: Peste 1.5 goluri (1.26)",
-  "rezultat": "",
+  "rezultat": "Hearts–Aberdeen 4-1 · Brentford–Arsenal 1-1",
   "motive": [
    "Aberdeen marchează: piață 63%, formă 70%, H2H 60%; Aberdeen 1.7 goluri/meci, Hearts primește 2.5 acasă. Absențe neverificate.",
    "Peste 1.5 în Brentford – Arsenal: piață 75%, formă 85%, H2H 100%; Brentford 2.1 goluri marcate acasă, Arsenal 1.5 marcate/meci. Absențe neverificate."
@@ -4957,10 +4957,10 @@
   "tip": "Pariul zilei",
   "cota": 1.4,
   "sansa": 0.788,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "",
   "selectii": "21:45 Falkirk – Motherwell: 1X (1.40)",
-  "rezultat": "",
+  "rezultat": "Falkirk–Motherwell 1-1",
   "motive": [
    "Falkirk – Motherwell, 1X: piață 67% (fără marjă), formă 80% din ultimele 10, H2H 100% (5 meciuri); Falkirk acasă 2.0 goluri marcate/meci, Motherwell în deplasare 1.8 primite. Absențe neverificate."
   ],
@@ -4975,10 +4975,10 @@
   "tip": "Cotă 5",
   "cota": 4.71,
   "sansa": 0.2202,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "",
   "selectii": "21:30 Chelsea – Crystal Palace: Crystal Palace peste 0.5 goluri (1.39) · 21:45 St. Johnstone – St. Mirren: St. Mirren peste 0.5 goluri (1.35) · 21:45 Kilmarnock – Hibernian: Peste 9.5 cornere (1.53) · 21:30 Manchester City – Leeds United: Peste 2.5 goluri (1.64)",
-  "rezultat": "",
+  "rezultat": "Chelsea–Crystal Palace 2-1 · St. Johnstone–St. Mirren 1-4 · Kilmarnock–Hibernian 1-2 (9 cornere) · Manchester City–Leeds United 2-0",
   "motive": [
    "Palace marchează: piață 67%, formă 75%, H2H 80%; Chelsea primește 1.7 acasă, Palace 1.1 marcate/meci. Absențe neverificate.",
    "St. Mirren marchează: piață 69%, formă 70%, H2H 80%; St. Johnstone primește 1.6 acasă. Absențe neverificate.",
@@ -4999,10 +4999,10 @@
   "tip": "Cotă 10",
   "cota": 9,
   "sansa": 0.0857,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "",
   "selectii": "20:00 Real Sociedad – Real Madrid: Real Madrid câștigă (1.40) · 21:45 Hearts – Aberdeen: Peste 9.5 cornere (1.52) · 21:30 Liverpool – Sunderland: Peste 8.5 cornere (1.42) · 22:15 Brentford – Arsenal: Brentford peste 0.5 goluri (1.40) · 22:15 Aston Villa – Everton: Everton peste 0.5 goluri (1.40) · 22:15 Bournemouth – Brighton: Peste 8.5 cornere (1.52)",
-  "rezultat": "",
+  "rezultat": "Real Sociedad–Real Madrid 0-4 · Hearts–Aberdeen 4-1 (9 cornere) · Liverpool–Sunderland 2-1 · Brentford–Arsenal 1-1 · Aston Villa–Everton 2-1 · Bournemouth–Brighton 0-0",
   "motive": [
    "Real Madrid câștigă: piață 68%, formă 65%, H2H 80%; Madrid 3.1 goluri marcate în deplasare, Sociedad primește 1.6 acasă. Absențe neverificate.",
    "Peste 9.5 cornere: piață 61%, formă 72%, medie estimată 11.6 cornere. Absențe neverificate.",
