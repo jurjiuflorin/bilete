@@ -1,5 +1,306 @@
 [
  {
+  "id": "2026-12-02-bilete",
+  "data": "2026-12-02",
+  "tip": "bilete",
+  "titlu": "Biletele zilei de 2 decembrie: 5 bilete, 14 evenimente analizate",
+  "intro": "Pariul zilei 1,40 · Challenge 1.40 1,40 · Cotă 2 1,85 · Cotă 5 4,71 · Cotă 10 9,00",
+  "sectiuni": [
+   {
+    "h": "Cum citești analiza",
+    "p": [
+     "Pentru fiecare eveniment vezi trei numere: ce spune piața (cota fără marja casei), ce spune forma pe ultimele 10 meciuri ale ambelor echipe și ce spun meciurile directe (H2H). Estimarea finală e 40% piață, 40% formă și 20% H2H, iar „valoarea” e diferența dintre estimare și probabilitatea din cotă. Cotă 2 are prioritate la alegere, iar meciurile se repetă cât mai puțin între bilete."
+    ]
+   },
+   {
+    "h": "Ce trebuie verificat",
+    "p": [
+     "Absențele nu sunt verificate. Estimările sunt statistice, nu garanții, iar cotele se pot mișca până la meci. Pune doar o miză mică."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 1.4,
+    "sansa": 78.8,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Falkirk – Motherwell",
+      "liga": "Premiership (Scoția)",
+      "selectie": "1X",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Falkirk dă 2,0 și primește 1,0 goluri pe meci; Motherwell dă 1,1 și primește 1,8.",
+       "Diferența de goluri pe meci: Falkirk 1,0, Motherwell -0,7.",
+       "Meciuri directe analizate: 5.",
+       "Falkirk – Motherwell, 1X: piață 67% (fără marjă), formă 80% din ultimele 10, H2H 100% (5 meciuri); Falkirk acasă 2.0 goluri marcate/meci, Motherwell în deplasare 1.8 primite. Absențe neverificate."
+      ],
+      "p": 79,
+      "pm": 67,
+      "pf": 80,
+      "ph": 100,
+      "val": 7
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.4,
+    "sansa": 78.8,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Falkirk – Motherwell",
+      "liga": "Premiership (Scoția)",
+      "selectie": "1X",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Falkirk dă 2,0 și primește 1,0 goluri pe meci; Motherwell dă 1,1 și primește 1,8.",
+       "Diferența de goluri pe meci: Falkirk 1,0, Motherwell -0,7.",
+       "Meciuri directe analizate: 5.",
+       "Falkirk – Motherwell, 1X: piață 67% (fără marjă), formă 80% din ultimele 10, H2H 100% (5 meciuri); Falkirk acasă 2.0 goluri marcate/meci, Motherwell în deplasare 1.8 primite. Absențe neverificate."
+      ],
+      "p": 79,
+      "pm": 67,
+      "pf": 80,
+      "ph": 100,
+      "val": 7
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.85,
+    "sansa": 54.4,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Hearts – Aberdeen",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Aberdeen peste 0.5 goluri",
+      "cota": 1.47,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Hearts dă 2,2 și primește 2,5 goluri pe meci; Aberdeen dă 1,7 și primește 1,7.",
+       "Aberdeen marchează 1,7 pe meci, iar Hearts primește 2,5.",
+       "Meciuri directe analizate: 5.",
+       "Aberdeen marchează: piață 63%, formă 70%, H2H 60%; Aberdeen 1.7 goluri/meci, Hearts primește 2.5 acasă. Absențe neverificate."
+      ],
+      "p": 65,
+      "pm": 63,
+      "pf": 70,
+      "ph": 60,
+      "val": -3
+     },
+     {
+      "ora": "22:15",
+      "meci": "Brentford – Arsenal",
+      "liga": "Premier League",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.26,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Brentford dă 2,1 și primește 1,1 goluri pe meci; Arsenal dă 1,5 și primește 0,9.",
+       "Meciurile Brentford au în medie 3,2 goluri, cele ale Arsenal 2,4.",
+       "Meciuri directe analizate: 5.",
+       "Peste 1.5 în Brentford – Arsenal: piață 75%, formă 85%, H2H 100%; Brentford 2.1 goluri marcate acasă, Arsenal 1.5 marcate/meci. Absențe neverificate."
+      ]
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.71,
+    "sansa": 22,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "21:30",
+      "meci": "Chelsea – Crystal Palace",
+      "liga": "Premier League",
+      "selectie": "Crystal Palace peste 0.5 goluri",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Chelsea dă 1,5 și primește 1,7 goluri pe meci; Crystal Palace dă 1,1 și primește 2,2.",
+       "Crystal Palace marchează 1,1 pe meci, iar Chelsea primește 1,7.",
+       "Meciuri directe analizate: 5.",
+       "Palace marchează: piață 67%, formă 75%, H2H 80%; Chelsea primește 1.7 acasă, Palace 1.1 marcate/meci. Absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 67,
+      "pf": 75,
+      "ph": 80,
+      "val": 0
+     },
+     {
+      "ora": "21:45",
+      "meci": "St. Johnstone – St. Mirren",
+      "liga": "Premiership (Scoția)",
+      "selectie": "St. Mirren peste 0.5 goluri",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): St. Johnstone dă 1,7 și primește 1,6 goluri pe meci; St. Mirren dă 0,6 și primește 2,5.",
+       "St. Mirren marchează 0,6 pe meci, iar St. Johnstone primește 1,6.",
+       "Meciuri directe analizate: 5.",
+       "St. Mirren marchează: piață 69%, formă 70%, H2H 80%; St. Johnstone primește 1.6 acasă. Absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 69,
+      "pf": 70,
+      "ph": 80,
+      "val": -2
+     },
+     {
+      "ora": "21:45",
+      "meci": "Kilmarnock – Hibernian",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.53,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,5 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 9.5 cornere: piață 60%, formă 71%, medie estimată 11.5 cornere; Kilmarnock primește 2.0 goluri acasă. Absențe neverificate."
+      ],
+      "p": 66,
+      "pm": 60,
+      "pf": 71,
+      "ph": null,
+      "val": 0
+     },
+     {
+      "ora": "21:30",
+      "meci": "Manchester City – Leeds United",
+      "liga": "Premier League",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.64,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Manchester City dă 2,0 și primește 1,8 goluri pe meci; Leeds United dă 1,7 și primește 1,3.",
+       "Meciurile Manchester City au în medie 3,8 goluri, cele ale Leeds United 3,0.",
+       "Meciuri directe analizate: 5.",
+       "Peste 2.5 City – Leeds: piață 58%, formă 65%, H2H 80%; City 2.0 marcate / 1.8 primite acasă, Leeds 1.7 marcate/meci. Absențe neverificate."
+      ]
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9,
+    "sansa": 8.6,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "20:00",
+      "meci": "Real Sociedad – Real Madrid",
+      "liga": "LaLiga",
+      "selectie": "Real Madrid câștigă",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Real Sociedad dă 2,2 și primește 1,6 goluri pe meci; Real Madrid dă 3,1 și primește 1,2.",
+       "Diferența de goluri pe meci: Real Sociedad 0,6, Real Madrid 1,9.",
+       "Meciuri directe analizate: 5.",
+       "Real Madrid câștigă: piață 68%, formă 65%, H2H 80%; Madrid 3.1 goluri marcate în deplasare, Sociedad primește 1.6 acasă. Absențe neverificate."
+      ],
+      "p": 69,
+      "pm": 68,
+      "pf": 65,
+      "ph": 80,
+      "val": -2
+     },
+     {
+      "ora": "21:45",
+      "meci": "Hearts – Aberdeen",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.52,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,6 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 9.5 cornere: piață 61%, formă 72%, medie estimată 11.6 cornere. Absențe neverificate."
+      ],
+      "p": 66,
+      "pm": 61,
+      "pf": 72,
+      "ph": null,
+      "val": 1
+     },
+     {
+      "ora": "21:30",
+      "meci": "Liverpool – Sunderland",
+      "liga": "Premier League",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.42,
+      "linii": [
+       "Meciuri directe analizate: 3.",
+       "Media cornerelor pe meci: 9,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 8.5 cornere: piață 66%, formă 66%, medie estimată 9.9 cornere; Liverpool 2.2 goluri marcate acasă. Absențe neverificate."
+      ],
+      "p": 66,
+      "pm": 66,
+      "pf": 66,
+      "ph": null,
+      "val": -5
+     },
+     {
+      "ora": "22:15",
+      "meci": "Brentford – Arsenal",
+      "liga": "Premier League",
+      "selectie": "Brentford peste 0.5 goluri",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Brentford dă 2,1 și primește 1,1 goluri pe meci; Arsenal dă 1,5 și primește 0,9.",
+       "Brentford marchează 2,1 pe meci, iar Arsenal primește 0,9.",
+       "Meciuri directe analizate: 5.",
+       "Brentford marchează: piață 66%, formă 75%, H2H 80%; Brentford 2.1 goluri marcate acasă. Pick repetat din meciul din Cotă 2 (al 2-lea bilet). Absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 66,
+      "pf": 75,
+      "ph": 80,
+      "val": 1
+     },
+     {
+      "ora": "22:15",
+      "meci": "Aston Villa – Everton",
+      "liga": "Premier League",
+      "selectie": "Everton peste 0.5 goluri",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Aston Villa dă 1,3 și primește 1,6 goluri pe meci; Everton dă 1,2 și primește 1,3.",
+       "Everton marchează 1,2 pe meci, iar Aston Villa primește 1,6.",
+       "Meciuri directe analizate: 5.",
+       "Everton marchează: piață 66%, formă 75%, H2H 40%; Villa primește 1.6 acasă, Everton 1.2 marcate/meci. Absențe neverificate."
+      ],
+      "p": 65,
+      "pm": 66,
+      "pf": 75,
+      "ph": 40,
+      "val": -7
+     },
+     {
+      "ora": "22:15",
+      "meci": "Bournemouth – Brighton",
+      "liga": "Premier League",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.52,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 9,5 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 8.5 cornere: piață 61%, formă 61%, medie estimată 9.5 cornere; Bournemouth 2.4 goluri marcate acasă. Absențe neverificate."
+      ],
+      "p": 61,
+      "pm": 61,
+      "pf": 61,
+      "ph": null,
+      "val": -5
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-11-30-rezumat",
   "data": "2026-11-30",
   "tip": "rezumat",
