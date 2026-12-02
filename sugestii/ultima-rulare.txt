@@ -1,4 +1,3 @@
-prea devreme pentru lista zilei 1
-prea devreme 1
-judecat 2026-12-01.json
+prea devreme pentru lista zilei 5
+prea devreme 5
 index 34 zile
