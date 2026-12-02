@@ -1,66 +1,336 @@
 {
- "data": "2026-12-01",
- "actualizat": "2026-12-01T06:14:59Z",
+ "data": "2026-12-02",
+ "actualizat": "2026-12-02T06:14:24Z",
  "meciuri": [
   {
-   "data": "2026-12-01",
-   "ora": "19:00",
-   "liga": "DFB-Pokal",
-   "gazde": "Stuttgart",
-   "oaspeti": "Dynamo Dresden",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
-  },
-  {
-   "data": "2026-12-01",
-   "ora": "19:00",
-   "liga": "DFB-Pokal",
-   "gazde": "Holstein Kiel",
-   "oaspeti": "FC Koln",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
-  },
-  {
-   "data": "2026-12-01",
-   "ora": "21:45",
-   "liga": "DFB-Pokal",
-   "gazde": "Bayern Munchen",
-   "oaspeti": "Hertha Berlin",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
-  },
-  {
-   "data": "2026-12-01",
-   "ora": "21:45",
-   "liga": "DFB-Pokal",
-   "gazde": "Monchengladbach",
-   "oaspeti": "Darmstadt",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
-  },
-  {
-   "data": "2026-12-01",
-   "ora": "22:00",
+   "data": "2026-12-02",
+   "ora": "21:30",
    "liga": "Premier League",
-   "gazde": "Coventry",
-   "oaspeti": "Ipswich",
+   "gazde": "Chelsea",
+   "oaspeti": "Crystal Palace",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
+   "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-01",
+   "data": "2026-12-02",
+   "ora": "21:30",
+   "liga": "Premier League",
+   "gazde": "Hull City",
+   "oaspeti": "Nottingham Forest",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:30",
+   "liga": "Premier League",
+   "gazde": "Liverpool",
+   "oaspeti": "Sunderland",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:30",
+   "liga": "Premier League",
+   "gazde": "Manchester City",
+   "oaspeti": "Leeds United",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "22:15",
+   "liga": "Premier League",
+   "gazde": "Aston Villa",
+   "oaspeti": "Everton",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "22:15",
+   "liga": "Premier League",
+   "gazde": "Bournemouth",
+   "oaspeti": "Brighton",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "22:15",
+   "liga": "Premier League",
+   "gazde": "Brentford",
+   "oaspeti": "Arsenal",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "22:15",
+   "liga": "Premier League",
+   "gazde": "Newcastle",
+   "oaspeti": "Manchester United",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "20:00",
+   "liga": "LaLiga",
+   "gazde": "Real Sociedad",
+   "oaspeti": "Real Madrid",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "22:30",
+   "liga": "LaLiga",
+   "gazde": "Barcelona",
+   "oaspeti": "Atletico Madrid",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "19:00",
+   "liga": "Bundesliga Cupa",
+   "gazde": "Bayer Leverkusen",
+   "oaspeti": "RB Leipzig",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "19:00",
+   "liga": "Bundesliga Cupa",
+   "gazde": "Kaiserslautern",
+   "oaspeti": "Freiburg",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:45",
+   "liga": "Bundesliga Cupa",
+   "gazde": "Bochum",
+   "oaspeti": "Augsburg",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:45",
+   "liga": "Bundesliga Cupa",
+   "gazde": "Eintracht Frankfurt",
+   "oaspeti": "Borussia Dortmund",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
    "ora": "22:00",
    "liga": "Coppa Italia",
-   "gazde": "Inter",
-   "oaspeti": "Genoa",
+   "gazde": "Como",
+   "oaspeti": "Cremonese",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate (căutările nu au returnat știri utilizabile); program preluat din legalbet.ro, ora României"
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:45",
+   "liga": "Scotland Premiership",
+   "gazde": "Dundee",
+   "oaspeti": "Celtic",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:45",
+   "liga": "Scotland Premiership",
+   "gazde": "Falkirk",
+   "oaspeti": "Motherwell",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:45",
+   "liga": "Scotland Premiership",
+   "gazde": "Hearts",
+   "oaspeti": "Aberdeen",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:45",
+   "liga": "Scotland Premiership",
+   "gazde": "Kilmarnock",
+   "oaspeti": "Hibernian",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:45",
+   "liga": "Scotland Premiership",
+   "gazde": "Rangers",
+   "oaspeti": "Dundee United",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:45",
+   "liga": "Scotland Premiership",
+   "gazde": "St Johnstone",
+   "oaspeti": "St Mirren",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "19:30",
+   "liga": "Copa del Rey",
+   "gazde": "AD Ceuta",
+   "oaspeti": "Cadiz",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "20:00",
+   "liga": "Copa del Rey",
+   "gazde": "Portugalete",
+   "oaspeti": "Deportivo La Coruna",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "20:00",
+   "liga": "Copa del Rey",
+   "gazde": "Sant Andreu",
+   "oaspeti": "Eibar",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:00",
+   "liga": "Copa del Rey",
+   "gazde": "Almeria",
+   "oaspeti": "Granada",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:00",
+   "liga": "Copa del Rey",
+   "gazde": "Cultural Leonesa",
+   "oaspeti": "Castellon",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:00",
+   "liga": "Copa del Rey",
+   "gazde": "Eldense",
+   "oaspeti": "Tenerife",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:00",
+   "liga": "Copa del Rey",
+   "gazde": "Mirandes",
+   "oaspeti": "Leganes",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:00",
+   "liga": "Copa del Rey",
+   "gazde": "Sabadell",
+   "oaspeti": "Sporting Gijon",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "21:00",
+   "liga": "Copa del Rey",
+   "gazde": "Zamora",
+   "oaspeti": "Real Valladolid",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "22:00",
+   "liga": "Copa del Rey",
+   "gazde": "Arosa",
+   "oaspeti": "Celta Vigo",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "22:00",
+   "liga": "Copa del Rey",
+   "gazde": "Rayo Majadahonda",
+   "oaspeti": "Mallorca",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-02",
+   "ora": "22:00",
+   "liga": "Copa del Rey",
+   "gazde": "Sestao",
+   "oaspeti": "Villarreal",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
   }
  ]
 }
