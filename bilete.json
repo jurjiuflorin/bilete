@@ -4910,5 +4910,115 @@
    14764511
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-02-challenge",
+  "data": "2026-12-02",
+  "tip": "Challenge 1.40",
+  "cota": 1.4,
+  "sansa": 0.788,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "21:45 Falkirk – Motherwell: 1X (1.40)",
+  "rezultat": "",
+  "motive": [
+   "Falkirk – Motherwell, 1X: piață 67% (fără marjă), formă 80% din ultimele 10, H2H 100% (5 meciuri); Falkirk acasă 2.0 goluri marcate/meci, Motherwell în deplasare 1.8 primite. Absențe neverificate."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15983623
+  ],
+  "ciclu": 8,
+  "pas": 3
+ },
+ {
+  "id": "2026-12-02-cota2",
+  "data": "2026-12-02",
+  "tip": "Cotă 2",
+  "cota": 1.85,
+  "sansa": 0.5441,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "21:45 Hearts – Aberdeen: Aberdeen peste 0.5 goluri (1.47) · 22:15 Brentford – Arsenal: Peste 1.5 goluri (1.26)",
+  "rezultat": "",
+  "motive": [
+   "Aberdeen marchează: piață 63%, formă 70%, H2H 60%; Aberdeen 1.7 goluri/meci, Hearts primește 2.5 acasă. Absențe neverificate.",
+   "Peste 1.5 în Brentford – Arsenal: piață 75%, formă 85%, H2H 100%; Brentford 2.1 goluri marcate acasă, Arsenal 1.5 marcate/meci. Absențe neverificate."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15983624,
+   14828556
+  ]
+ },
+ {
+  "id": "2026-12-02-pariu",
+  "data": "2026-12-02",
+  "tip": "Pariul zilei",
+  "cota": 1.4,
+  "sansa": 0.788,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "21:45 Falkirk – Motherwell: 1X (1.40)",
+  "rezultat": "",
+  "motive": [
+   "Falkirk – Motherwell, 1X: piață 67% (fără marjă), formă 80% din ultimele 10, H2H 100% (5 meciuri); Falkirk acasă 2.0 goluri marcate/meci, Motherwell în deplasare 1.8 primite. Absențe neverificate."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15983623
+  ]
+ },
+ {
+  "id": "2026-12-02-cota5",
+  "data": "2026-12-02",
+  "tip": "Cotă 5",
+  "cota": 4.71,
+  "sansa": 0.2202,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "21:30 Chelsea – Crystal Palace: Crystal Palace peste 0.5 goluri (1.39) · 21:45 St. Johnstone – St. Mirren: St. Mirren peste 0.5 goluri (1.35) · 21:45 Kilmarnock – Hibernian: Peste 9.5 cornere (1.53) · 21:30 Manchester City – Leeds United: Peste 2.5 goluri (1.64)",
+  "rezultat": "",
+  "motive": [
+   "Palace marchează: piață 67%, formă 75%, H2H 80%; Chelsea primește 1.7 acasă, Palace 1.1 marcate/meci. Absențe neverificate.",
+   "St. Mirren marchează: piață 69%, formă 70%, H2H 80%; St. Johnstone primește 1.6 acasă. Absențe neverificate.",
+   "Peste 9.5 cornere: piață 60%, formă 71%, medie estimată 11.5 cornere; Kilmarnock primește 2.0 goluri acasă. Absențe neverificate.",
+   "Peste 2.5 City – Leeds: piață 58%, formă 65%, H2H 80%; City 2.0 marcate / 1.8 primite acasă, Leeds 1.7 marcate/meci. Absențe neverificate."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   14828557,
+   15983627,
+   15983625,
+   14828561
+  ]
+ },
+ {
+  "id": "2026-12-02-cota10",
+  "data": "2026-12-02",
+  "tip": "Cotă 10",
+  "cota": 9,
+  "sansa": 0.0857,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "20:00 Real Sociedad – Real Madrid: Real Madrid câștigă (1.40) · 21:45 Hearts – Aberdeen: Peste 9.5 cornere (1.52) · 21:30 Liverpool – Sunderland: Peste 8.5 cornere (1.42) · 22:15 Brentford – Arsenal: Brentford peste 0.5 goluri (1.40) · 22:15 Aston Villa – Everton: Everton peste 0.5 goluri (1.40) · 22:15 Bournemouth – Brighton: Peste 8.5 cornere (1.52)",
+  "rezultat": "",
+  "motive": [
+   "Real Madrid câștigă: piață 68%, formă 65%, H2H 80%; Madrid 3.1 goluri marcate în deplasare, Sociedad primește 1.6 acasă. Absențe neverificate.",
+   "Peste 9.5 cornere: piață 61%, formă 72%, medie estimată 11.6 cornere. Absențe neverificate.",
+   "Peste 8.5 cornere: piață 66%, formă 66%, medie estimată 9.9 cornere; Liverpool 2.2 goluri marcate acasă. Absențe neverificate.",
+   "Brentford marchează: piață 66%, formă 75%, H2H 80%; Brentford 2.1 goluri marcate acasă. Pick repetat din meciul din Cotă 2 (al 2-lea bilet). Absențe neverificate.",
+   "Everton marchează: piață 66%, formă 75%, H2H 40%; Villa primește 1.6 acasă, Everton 1.2 marcate/meci. Absențe neverificate.",
+   "Peste 8.5 cornere: piață 61%, formă 61%, medie estimată 9.5 cornere; Bournemouth 2.4 goluri marcate acasă. Absențe neverificate."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15826464,
+   15983624,
+   14828560,
+   14828556,
+   14828554,
+   14828555
+  ]
  }
 ]
