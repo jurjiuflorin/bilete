@@ -1,0 +1,55 @@
+{
+ "data": "2026-12-03",
+ "salvat": "2026-12-03T08:02:52.734Z",
+ "n": 1,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14828563,
+    "meci": "Tottenham – Fulham",
+    "when": "2026-12-03T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.88,
+    "p": 0.466,
+    "why": "Tottenham dă 1,2 și primește 0,9 goluri pe meci; Fulham dă 1 și primește 1,3."
+   }
+  ],
+  "gg": [
+   {
+    "id": 14828563,
+    "meci": "Tottenham – Fulham",
+    "when": "2026-12-03T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.8,
+    "p": 0.5,
+    "why": "Tottenham marchează 1,2 și primește 0,9 pe meci; Fulham marchează 1 și primește 1,3."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 14828563,
+    "meci": "Tottenham – Fulham",
+    "when": "2026-12-03T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.35,
+    "p": 0.802,
+    "why": "Media cornerelor: Tottenham 7,3, Fulham 5,8, adică 13,1 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 14828563,
+    "meci": "Tottenham – Fulham",
+    "when": "2026-12-03T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.35,
+    "p": 0.739,
+    "why": "Tottenham dă 1,2 și primește 0,9 goluri pe meci; Fulham dă 1 și primește 1,3. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}

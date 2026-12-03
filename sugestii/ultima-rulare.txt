@@ -1,4 +1,6 @@
-prea devreme pentru lista zilei 6
-prea devreme 6
-judecat 2026-12-02.json
-index 35 zile
+evenimente 1429 meciuri azi 1
+scris sugestii/2026-12-03.json { goluri: 1, gg: 1, cornere: 1, sub: 1 }
+evenimente 1868 meciuri 11
+candidati 79 din 11 meciuri
+scris candidati/2026-12-03.json plan {} variante { challenge: 0, cota2: 0, pariu: 0, cota5: 0, cota10: 0 } 0
+index 36 zile
