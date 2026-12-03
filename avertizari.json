@@ -1,8 +1,14 @@
 {
- "at": "2026-12-02T09:18:17.074Z",
+ "at": "2026-12-03T11:53:41.945Z",
  "avertizari": {
+  "2026-11-30-cota100": [
+   "selecții fără scor validat: 05.12 16:00 Monza – Como: Peste 3.5 goluri (2.20); 05.12 21:45 Lens – Le Havre: Peste 2.5 goluri (1.5; 05.12 21:45 Monaco – Angers: Monaco peste 2.5 golu; 05.12 22:00 Barcelona – Celta Vigo: Peste 3.5 golu"
+  ],
   "2026-11-30-mega": [
-   "selecții fără scor validat: 02.12 21:30 Liverpool – Sunderland: Liverpool pest; 02.12 21:30 Chelsea – Crystal Palace: Chelsea pest; 03.12 02:30 Flamengo – Chapecoense: Flamengo peste; 04.12 21:30 Bayern – Paderborn: Bayern peste 2.5 g"
+   "selecții fără scor validat: 04.12 21:30 Bayern – Paderborn: Bayern peste 2.5 g; 04.12 21:45 Toulouse – PSG: Peste 2.5 goluri (1.45; 04.12 22:15 Sporting – Maritimo: Peste 2.5 goluri ; 05.12 16:00 Monza – Como: Como (1.44)"
+  ],
+  "2026-11-30-7zile": [
+   "selecții fără scor validat: 04.12 21:45 Toulouse – PSG: Peste 2.5 goluri (1.45; 05.12 21:45 Lens – Le Havre: Lens (1.39); 06.12 15:30 Ajax – Utrecht: Peste 2.5 goluri (1.35"
   ]
  }
 }
