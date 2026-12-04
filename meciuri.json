@@ -1,83 +1,167 @@
 {
- "data": "2026-12-03",
- "actualizat": "2026-12-03T06:14:23Z",
+ "data": "2026-12-04",
+ "actualizat": "2026-12-04T06:13:08Z",
  "meciuri": [
   {
-   "data": "2026-12-03",
-   "ora": "22:00",
-   "liga": "Premier League",
-   "gazde": "Tottenham",
-   "oaspeti": "Fulham",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-03",
-   "ora": "22:00",
-   "liga": "Coppa Italia",
-   "gazde": "Juventus",
-   "oaspeti": "Sassuolo",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-03",
+   "id": 14873533,
+   "data": "2026-12-04",
    "ora": "20:00",
-   "liga": "Cupa Spaniei",
-   "gazde": "Atletico Paso",
-   "oaspeti": "Sevilla",
+   "liga": "Romania SuperLiga",
+   "gazde": "Farul Constanta",
+   "oaspeti": "FCSB",
+   "absenti_gazde": [
+    "Alibec (atacant, fost căpitan) – exclus din lot, indisciplină",
+    "Mai mulți tineri – accidentați (fără nume)"
+   ],
+   "absenti_oaspeti": [],
+   "nota": "Farul are lot subțire, în special la atac; FCSB: nicio absență raportată (sursă 30.11).",
+   "loc_gazde": 8,
+   "loc_oaspeti": 7
+  },
+  {
+   "id": 14873523,
+   "data": "2026-12-04",
+   "ora": "21:45",
+   "liga": "Serie A",
+   "gazde": "Bologna",
+   "oaspeti": "AS Roma",
+   "absenti_gazde": [
+    "Happonen – incert (antrenament separat)",
+    "De Silvestri – incert (antrenament separat)",
+    "El Azzouzi – incert (antrenament separat)",
+    "Enem – incert (antrenament separat)"
+   ],
+   "absenti_oaspeti": [],
+   "nota": "Bologna neînvinsă în ultimele 6 meciuri; Miranda revine în lot; absențele Romei neverificate."
+  },
+  {
+   "id": 14873501,
+   "data": "2026-12-04",
+   "ora": "21:30",
+   "liga": "Bundesliga",
+   "gazde": "Bayern Munchen",
+   "oaspeti": "Paderborn",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-03",
+   "id": 14873608,
+   "data": "2026-12-04",
+   "ora": "21:45",
+   "liga": "Ligue 1",
+   "gazde": "Toulouse",
+   "oaspeti": "PSG",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate (posibile lipsuri la PSG, sursă neconfirmată)"
+  },
+  {
+   "id": 14889103,
+   "data": "2026-12-04",
+   "ora": "22:00",
+   "liga": "LaLiga",
+   "gazde": "Alaves",
+   "oaspeti": "Espanyol",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "id": 14873517,
+   "data": "2026-12-04",
+   "ora": "19:30",
+   "liga": "2. Bundesliga",
+   "gazde": "Arminia Bielefeld",
+   "oaspeti": "Dynamo Dresden",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "id": 14873518,
+   "data": "2026-12-04",
+   "ora": "19:30",
+   "liga": "2. Bundesliga",
+   "gazde": "Energie Cottbus",
+   "oaspeti": "Osnabruck",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "id": 14889071,
+   "data": "2026-12-04",
+   "ora": "19:00",
+   "liga": "Turkey Süper Lig",
+   "gazde": "Galatasaray",
+   "oaspeti": "Rizespor",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "id": 15563682,
+   "data": "2026-12-04",
+   "ora": "21:30",
+   "liga": "Belgium Pro League",
+   "gazde": "Club Brugge",
+   "oaspeti": "SK Beveren",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "id": 15563689,
+   "data": "2026-12-04",
+   "ora": "22:00",
+   "liga": "Belgium Pro League",
+   "gazde": "Royale Union SG",
+   "oaspeti": "Westerlo",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "id": 14889061,
+   "data": "2026-12-04",
+   "ora": "22:15",
+   "liga": "Liga Portugal",
+   "gazde": "Sporting Lisabona",
+   "oaspeti": "Maritimo",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "id": 14873589,
+   "data": "2026-12-04",
+   "ora": "21:00",
+   "liga": "Eredivisie",
+   "gazde": "Telstar",
+   "oaspeti": "Groningen",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "id": 15708773,
+   "data": "2026-12-04",
+   "ora": "20:30",
+   "liga": "Austria Bundesliga",
+   "gazde": "SCR Altach",
+   "oaspeti": "RB Salzburg",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "id": 14889079,
+   "data": "2026-12-04",
    "ora": "20:00",
-   "liga": "Cupa Spaniei",
-   "gazde": "Real Avila",
-   "oaspeti": "Getafe",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-03",
-   "ora": "22:00",
-   "liga": "Cupa Spaniei",
-   "gazde": "Amorebieta",
-   "oaspeti": "Osasuna",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-03",
-   "ora": "22:00",
-   "liga": "Cupa Spaniei",
-   "gazde": "Coria",
-   "oaspeti": "Malaga",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-03",
-   "ora": "22:00",
-   "liga": "Cupa Spaniei",
-   "gazde": "Real Jaen",
-   "oaspeti": "Valencia",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-03",
-   "ora": "22:00",
-   "liga": "Cupa Spaniei",
-   "gazde": "Real Zaragoza",
-   "oaspeti": "Burgos",
+   "liga": "Norway Eliteserien",
+   "gazde": "Molde",
+   "oaspeti": "Viking",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
    "nota": "Absențe neverificate"
