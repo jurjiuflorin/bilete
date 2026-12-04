@@ -45,7 +45,7 @@ function judge(sel, meci, m, inBB) {
   if (s === '1x') return R(H >= A); if (s === 'x2') return R(A >= H); if (s === '12') return R(H !== A);
   if (s === 'gg') return R(H > 0 && A > 0); if (s === 'ng') return R(!(H > 0 && A > 0));
   if ((x = s.match(/^(peste|sub) (\d+(?:\.\d)?)(?: goluri)?$/))) { const L = +x[2]; return R(x[1] === 'peste' ? T > L : T < L); }
-  if ((x = s.match(/^(.+?) peste (\d+(?:\.\d)?) goluri$/))) { const d = side(x[1]); if (!d) return null; const G = d === 'h' ? H : A; return R(G > +x[2]); }
+  if ((x = s.match(/^(.+?) peste (\d+(?:\.\d)?) goluri(?: echipa)?$/))) { const d = side(x[1]); if (!d) return null; const G = d === 'h' ? H : A; return R(G > +x[2]); }
   if ((x = s.match(/(peste|sub) (\d+(?:\.\d)?) cornere/) || s.match(/cornere (peste|sub) (\d+(?:\.\d)?)/))) { if (m.corners == null) return null; return R(x[1] === 'peste' ? m.corners > +x[2] : m.corners < +x[2]); }
   if ((x = s.match(/(peste|sub) (\d+(?:\.\d)?) (?:galbene|cartonase)/))) { if (m.yellow == null) return null; return R(x[1] === 'peste' ? m.yellow > +x[2] : m.yellow < +x[2]); }
   if ((x = s.match(/^(.+?) (?:castiga|victorie)$/))) { const d = side(x[1]); if (!d) return null; const win = d === 'h' ? H > A : A > H; if (!win && !inBB) return null; return R(win); }
