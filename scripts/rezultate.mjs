@@ -32,6 +32,7 @@ async function match(id) {
 function judge(sel, meci, m, inBB) {
   const H = m.h, A = m.a, T = H + A;
   let s = nrm(sel).trim().replace(/^ambele (echipe )?marcheaza( \(gg\))?$/, 'gg');
+  s = s.replace(/^sansa dubla\s+/, '');           // "Șansă dublă X2" = "x2"
   if (/^[12x] \S.*$/.test(s)) s = s[0];            // "2 Manchester City" / "2 (City câștigă)" = "2"
   const [hn, an] = (meci || '').split(' – ').map(t => nrm(t));
   const side = t => { t = nrm(t).trim(); const w = x => x.split(/\s+/).filter(y => y.length > 2); if (hn && (hn.includes(t) || t.includes(hn) || w(t).some(y => hn.includes(y)))) return 'h'; if (an && (an.includes(t) || t.includes(an) || w(t).some(y => an.includes(y)))) return 'a'; return null; };
