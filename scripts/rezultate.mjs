@@ -58,6 +58,7 @@ function judge(sel, meci, m, inBB) {
     const parts = String(sel).replace(/^bet builder:?\s*/i, '').split(/\s*\+\s*/).map(p => judge(p, meci, m, true));
     if (parts.includes('lost')) return 'lost'; if (parts.includes(null)) return null; return 'won';
   }
+  if ((x = s.match(/^([a-z][a-z .'-]{2,})$/)) && !/^(peste|sub|gg|ng|bet builder)/.test(x[1])) { const d = side(x[1]); if (!d) return null; const win = d === 'h' ? H > A : A > H; if (!win && !inBB) return null; return R(win); }   // doar numele echipei = victorie
   return null;
 }
 
