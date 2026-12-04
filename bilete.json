@@ -5027,10 +5027,10 @@
   "tip": "Challenge 1.40",
   "cota": 1.36,
   "sansa": 0.758,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "9918-WW1FZX",
   "selectii": "21:00 Telstar – Groningen: X2 (1.36)",
-  "rezultat": "",
+  "rezultat": "Telstar–Groningen 1-1",
   "motive": [
    "Piață (fără marjă) 69,5%, formă ultimele 10 meciuri 70%, H2H 100% (p 75,8%). Groningen marchează 2,0 pe meci, Telstar primește 2,0. Lipsă la Groningen: Janse, Hernes, Jeng (sursă preview, necesită confirmare); Telstar: Seedorf incert."
   ],
@@ -5047,10 +5047,10 @@
   "tip": "Cotă 2",
   "cota": 1.88,
   "sansa": 0.5685,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "",
   "selectii": "20:00 Farul Constanța – FCSB: Farul peste 0.5 goluri (1.33) · 19:00 Galatasaray – Rizespor: Peste 2.5 goluri (1.41)",
-  "rezultat": "",
+  "rezultat": "Farul Constanța–FCSB 0-2 · Galatasaray–Rizespor 3-2",
   "motive": [
    "Piață 70%, formă 70%, H2H 100% (p 76%). Farul marchează 1,9 pe meci acasă. Absențe neverificate (sursele găsite erau vechi).",
    "Piață 67,1%, formă 70%, H2H 100% (p 74,8%). Galatasaray 2,2 goluri marcate/meci, Rizespor 1,8. Absențe neverificate."
@@ -5067,10 +5067,10 @@
   "tip": "Pariul zilei",
   "cota": 1.53,
   "sansa": 0.723,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "9911-WLQ9KJ",
   "selectii": "22:00 Alaves – Espanyol: Espanyol peste 0.5 goluri (1.53)",
-  "rezultat": "",
+  "rezultat": "Alaves–Espanyol 2-2",
   "motive": [
    "Piață 60,8%, formă 70%, H2H 80% (p 72,3%); cotă 1,53 înseamnă probabilitate implicită 65,4%, deci avantaj ~6,9 puncte. Espanyol marchează 0,8/meci, Alaves primește 1,4. Absențe neverificate."
   ],
@@ -5085,10 +5085,10 @@
   "tip": "Cotă 5",
   "cota": 4.53,
   "sansa": 0.2146,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "990N-KMOFHH",
   "selectii": "21:45 Toulouse – PSG: Peste 7.5 cornere (1.39) · 21:30 Bayern München – Paderborn: Peste 9.5 cornere (1.52) · 22:15 Sporting Lisabona – Maritimo: Peste 7.5 cornere (1.40) · 21:45 Bologna – AS Roma: Bologna peste 0.5 goluri (1.53)",
-  "rezultat": "",
+  "rezultat": "Toulouse–PSG 0-2 (13 cornere) · Bayern München–Paderborn 1-0 (11 cornere) · Sporting Lisabona–Maritimo 3-2 (11 cornere) · Bologna–AS Roma 1-0",
   "motive": [
    "Piață 66,8%, formă 78% (medie 10 cornere/meci) (p 72,4%). PSG domină posesia și Toulouse joacă acasă. Lipsesc la PSG Kvaratskhelia, Doué (ruptură de ligamente), Nuno Mendes; cornerele nu depind direct de ei.",
    "Piață 61,2%, formă 75,8% (medie 12 cornere/meci) (p 68,5%). Bayern marchează 2,5/meci acasă. Absențe neverificate.",
@@ -5109,10 +5109,10 @@
   "tip": "Cotă 10",
   "cota": 12.28,
   "sansa": 0.1004,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "991D-KKHVSB",
   "selectii": "22:00 Sheffield United – West Ham: Peste 8.5 cornere (1.35) · 21:45 Toulouse – PSG: Peste 7.5 cornere (1.39) · 21:30 Bayern München – Paderborn: Peste 9.5 cornere (1.52) · 20:00 Farul Constanța – FCSB: Peste 8.5 cornere (1.52) · 19:00 Galatasaray – Rizespor: Rizespor peste 0.5 goluri (1.44) · 21:00 Telstar – Groningen: Groningen peste 1.5 goluri (1.80)",
-  "rezultat": "",
+  "rezultat": "Sheffield United–West Ham 1-1 (8 cornere) · Toulouse–PSG 0-2 (13 cornere) · Bayern München–Paderborn 1-0 (11 cornere) · Farul Constanța–FCSB 0-2 (6 cornere) · Galatasaray–Rizespor 3-2 · Telstar–Groningen 1-1",
   "motive": [
    "Piață 68%, formă 81,7% (medie 11,6 cornere/meci) (p 74,9%). Ambele echipe atacă (1,8 și 1,7 goluri/meci). Absențe neverificate.",
    "Piață 66,8%, formă 78% (medie 10 cornere/meci) (p 72,4%). PSG domină posesia și Toulouse joacă acasă. Lipsesc la PSG Kvaratskhelia, Doué (ruptură de ligamente), Nuno Mendes; cornerele nu depind direct de ei.",
