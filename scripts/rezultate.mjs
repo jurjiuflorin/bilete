@@ -93,6 +93,13 @@ if (process.argv.includes('--legs')) {
       return o;
     });
   }
+  // păstrează rezultatele deja validate: feed-ul uită meciurile vechi, iar o selecție validată nu trebuie să redevină „nevalidată”
+  let prev = {}; try { prev = JSON.parse(fs.readFileSync('legs.json', 'utf8')); } catch (e) {}
+  for (const [id, arr] of Object.entries(legs)) {
+    const p0 = prev[id]; if (!Array.isArray(p0)) continue;
+    arr.forEach((o, i) => { const q = p0[i]; if (q && q.res && (!o.res || (o.sc == null && q.sc != null))) arr[i] = { ...q, ...(o.res ? o : {}) }; if (q && q.res && o.res && o.sc == null && q.sc != null) { o.sc = q.sc; if (q.cor != null) o.cor = q.cor; } });
+  }
+  for (const [id, p0] of Object.entries(prev)) if (!legs[id] && Array.isArray(p0) && p0.some(x => x && x.res)) legs[id] = p0;
   fs.writeFileSync('legs.json', JSON.stringify(legs));
   const all = Object.values(legs).flat(); console.log('legs:', all.filter(x => x.res).length + '/' + all.length);
   process.exit(0);
