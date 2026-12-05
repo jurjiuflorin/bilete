@@ -1,5 +1,452 @@
 [
  {
+  "id": "2026-12-05-rezumat",
+  "data": "2026-12-05",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 5 decembrie: 2 câștigate, 4 pierdute",
+  "intro": "Pariul zilei pierdut · Challenge 1.40 câștigat · Cotă 2 câștigat · Cotă 5 pierdut · Cotă 10 pierdut · Weekend pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Pariul zilei: Racing Santander – Deportivo de A Coruna Racing Santander–Deportivo de A Coruna 1-2 (Racing Santander câștigă)",
+     "Cotă 5: AZ Alkmaar – PSV Eindhoven AZ Alkmaar–PSV Eindhoven 1-2 (Peste 2.5); Portsmouth – West Bromwich Albion Portsmouth–West Bromwich Albion 0-2 (Portsmouth peste 0.5 goluri); AGF Aarhus – Randers FC AGF Aarhus–Randers FC 2-2 (Randers FC peste 0.5 goluri); Motherwell – Kilmarnock Motherwell–Kilmarnock 0-1 (Peste 2.5)",
+     "Cotă 10: Celtic – St. Johnstone Celtic–St. Johnstone 5-1 (Peste 9.5 cornere); Rayo Vallecano – Levante Rayo Vallecano–Levante 2-1 (Levante peste 0.5 goluri); Augsburg – FC Koln Augsburg–FC Koln 2-0 (GG); Sparta Rotterdam – NEC Nijmegen Sparta Rotterdam–NEC Nijmegen 0-3 (X2); Santa Clara – Porto Santa Clara–Porto 2-2 (Peste 7.5 cornere); Thun – Luzern Thun–Luzern 3-3 (Thun peste 1.5 goluri)",
+     "Weekend: Leverkusen – Gladbach Leverkusen–Gladbach 3-1 (Leverkusen câștigă & peste 2.5 goluri); Frosinone – Inter Frosinone–Inter 4-4 (Inter câștigă); Monaco – Angers Monaco–Angers 2-1 (Monaco câștigă & peste 1.5 goluri); Lens – Le Havre Lens–Le Havre 0-1 (Lens câștigă la 2+ goluri (handicap -1)); Barcelona – Celta Barcelona–Celta 4-1 (Barcelona câștigă la 2+ goluri (handicap -1.5))"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 15."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "11 bilete câștigate din 26 validate (42%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 2.32,
+    "sansa": 56.4,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "15:00",
+      "meci": "Racing Santander – Deportivo de A Coruna",
+      "liga": "LaLiga",
+      "selectie": "Racing Santander câștigă",
+      "cota": 2.32,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Racing Santander dă 1,5 și primește 2,0 goluri pe meci; Deportivo de A Coruna dă 1,4 și primește 1,9.",
+       "Diferența de goluri pe meci: Racing Santander -0,5, Deportivo de A Coruna -0,5.",
+       "Meciuri directe analizate: 5.",
+       "Racing Santander – Deportivo de A Coruna – Racing Santander câștigă: piață fără marjă 41%, formă 50%, H2H 100%; absențe neverificate."
+      ],
+      "p": 56,
+      "pm": 41,
+      "pf": 50,
+      "ph": 100,
+      "val": 13,
+      "rezultat": "Racing Santander–Deportivo de A Coruna 1-2"
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.35,
+    "sansa": 78,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Barcelona – Celta Vigo",
+      "liga": "LaLiga",
+      "selectie": "Peste 2.5",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Barcelona dă 3,3 și primește 1,5 goluri pe meci; Celta Vigo dă 1,1 și primește 1,3.",
+       "Meciurile Barcelona au în medie 4,8 goluri, cele ale Celta Vigo 2,4.",
+       "Meciuri directe analizate: 5.",
+       "Barcelona – Celta Vigo – Peste 2.5: piață fără marjă 70%, formă 85%, H2H 80%; absențe neverificate."
+      ],
+      "p": 78,
+      "pm": 70,
+      "pf": 85,
+      "ph": 80,
+      "val": 4,
+      "rezultat": "Barcelona–Celta Vigo 4-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.86,
+    "sansa": 56.8,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Leeds United – Ipswich",
+      "liga": "Premier League",
+      "selectie": "Peste 1.5",
+      "cota": 1.23,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Leeds United dă 1,4 și primește 0,9 goluri pe meci; Ipswich dă 1,2 și primește 2,0.",
+       "Meciurile Leeds United au în medie 2,3 goluri, cele ale Ipswich 3,2.",
+       "Meciuri directe analizate: 4.",
+       "Leeds United – Ipswich – Peste 1.5: piață fără marjă 77%, formă 80%, H2H 100%; absențe neverificate."
+      ],
+      "p": 83,
+      "pm": 77,
+      "pf": 80,
+      "ph": 100,
+      "val": 2,
+      "rezultat": "Leeds United–Ipswich 2-1"
+     },
+     {
+      "ora": "15:00",
+      "meci": "Amedspor – Alanyaspor",
+      "liga": "Süper Lig",
+      "selectie": "Peste 1.5",
+      "cota": 1.25,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Amedspor dă 2,6 și primește 1,3 goluri pe meci; Alanyaspor dă 1,1 și primește 1,8.",
+       "Meciurile Amedspor au în medie 3,9 goluri, cele ale Alanyaspor 2,9.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Amedspor – Alanyaspor – Peste 1.5: piață fără marjă 76%, formă 90%, H2H n/a; absențe neverificate."
+      ],
+      "p": 83,
+      "pm": 76,
+      "pf": 90,
+      "ph": null,
+      "val": 3,
+      "rezultat": "Amedspor–Alanyaspor 1-1"
+     },
+     {
+      "ora": "19:30",
+      "meci": "Villarreal – Real Sociedad",
+      "liga": "LaLiga",
+      "selectie": "Real Sociedad peste 0.5 goluri",
+      "cota": 1.21,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Villarreal dă 1,9 și primește 1,7 goluri pe meci; Real Sociedad dă 2,1 și primește 1,9.",
+       "Real Sociedad marchează 2,1 pe meci, iar Villarreal primește 1,7.",
+       "Meciuri directe analizate: 5.",
+       "Villarreal – Real Sociedad – Real Sociedad peste 0.5 goluri: piață fără marjă 77%, formă 80%, H2H 100%; absențe neverificate."
+      ],
+      "p": 83,
+      "pm": 77,
+      "pf": 80,
+      "ph": 100,
+      "val": 0,
+      "rezultat": "Villarreal–Real Sociedad 3-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.62,
+    "sansa": 27.3,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "21:00",
+      "meci": "AZ Alkmaar – PSV Eindhoven",
+      "liga": "Eredivisie",
+      "selectie": "Peste 2.5",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): AZ Alkmaar dă 2,3 și primește 1,5 goluri pe meci; PSV Eindhoven dă 2,5 și primește 1,4.",
+       "Meciurile AZ Alkmaar au în medie 3,8 goluri, cele ale PSV Eindhoven 3,9.",
+       "Meciuri directe analizate: 5.",
+       "AZ Alkmaar – PSV Eindhoven – Peste 2.5: piață fără marjă 68%, formă 70%, H2H 100%; absențe neverificate."
+      ],
+      "p": 75,
+      "pm": 68,
+      "pf": 70,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "AZ Alkmaar–PSV Eindhoven 1-2"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Portsmouth – West Bromwich Albion",
+      "liga": "Championship",
+      "selectie": "Portsmouth peste 0.5 goluri",
+      "cota": 1.43,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Portsmouth dă 1,3 și primește 0,9 goluri pe meci; West Bromwich Albion dă 1,9 și primește 1,0.",
+       "Portsmouth marchează 1,3 pe meci, iar West Bromwich Albion primește 1,0.",
+       "Meciuri directe analizate: 4.",
+       "Portsmouth – West Bromwich Albion – Portsmouth peste 0.5 goluri: piață fără marjă 65%, formă 80%, H2H 75%; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 65,
+      "pf": 80,
+      "ph": 75,
+      "val": 3,
+      "rezultat": "Portsmouth–West Bromwich Albion 0-2"
+     },
+     {
+      "ora": "18:00",
+      "meci": "AGF Aarhus – Randers FC",
+      "liga": "Superliga (Danemarca)",
+      "selectie": "Randers FC peste 0.5 goluri",
+      "cota": 1.5,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): AGF Aarhus dă 1,8 și primește 0,9 goluri pe meci; Randers FC dă 0,9 și primește 1,9.",
+       "Randers FC marchează 0,9 pe meci, iar AGF Aarhus primește 0,9.",
+       "Meciuri directe analizate: 5.",
+       "AGF Aarhus – Randers FC – Randers FC peste 0.5 goluri: piață fără marjă 62%, formă 65%, H2H 100%; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 62,
+      "pf": 65,
+      "ph": 100,
+      "val": 4,
+      "rezultat": "AGF Aarhus–Randers FC 2-2"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Motherwell – Kilmarnock",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 2.5",
+      "cota": 1.55,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Motherwell dă 1,2 și primește 1,5 goluri pe meci; Kilmarnock dă 1,5 și primește 2,2.",
+       "Meciurile Motherwell au în medie 2,7 goluri, cele ale Kilmarnock 3,7.",
+       "Meciuri directe analizate: 5.",
+       "Motherwell – Kilmarnock – Peste 2.5: piață fără marjă 61%, formă 65%, H2H 100%; absențe neverificate."
+      ],
+      "p": 70,
+      "pm": 61,
+      "pf": 65,
+      "ph": 100,
+      "val": 6,
+      "rezultat": "Motherwell–Kilmarnock 0-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.14,
+    "sansa": 13.8,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Celtic – St. Johnstone",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.36,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 12,5 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Celtic – St. Johnstone – Peste 9.5 cornere: piață fără marjă 68%, formă 80%, H2H n/a; absențe neverificate."
+      ],
+      "p": 74,
+      "pm": 68,
+      "pf": 80,
+      "ph": null,
+      "val": 0,
+      "rezultat": "Celtic–St. Johnstone 5-1"
+     },
+     {
+      "ora": "17:15",
+      "meci": "Rayo Vallecano – Levante",
+      "liga": "LaLiga",
+      "selectie": "Levante peste 0.5 goluri",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Rayo Vallecano dă 1,3 și primește 1,3 goluri pe meci; Levante dă 1,1 și primește 1,6.",
+       "Levante marchează 1,1 pe meci, iar Rayo Vallecano primește 1,3.",
+       "Meciuri directe analizate: 5.",
+       "Rayo Vallecano – Levante – Levante peste 0.5 goluri: piață fără marjă 67%, formă 75%, H2H 80%; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 67,
+      "pf": 75,
+      "ph": 80,
+      "val": 1,
+      "rezultat": "Rayo Vallecano–Levante 2-1"
+     },
+     {
+      "ora": "16:30",
+      "meci": "Augsburg – FC Koln",
+      "liga": "Bundesliga",
+      "selectie": "GG",
+      "cota": 1.41,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Augsburg dă 2,4 și primește 2,0 goluri pe meci; FC Koln dă 1,9 și primește 1,3.",
+       "Ambele echipe marchează doar dacă atacurile (2,4 și 1,9) trec de apărările adverse (1,3 și 2,0).",
+       "Meciuri directe analizate: 5.",
+       "Augsburg – FC Koln – GG: piață fără marjă 67%, formă 75%, H2H 80%; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 67,
+      "pf": 75,
+      "ph": 80,
+      "val": 2,
+      "rezultat": "Augsburg–FC Koln 2-0"
+     },
+     {
+      "ora": "19:45",
+      "meci": "Sparta Rotterdam – NEC Nijmegen",
+      "liga": "Eredivisie",
+      "selectie": "X2",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Sparta Rotterdam dă 1,7 și primește 2,9 goluri pe meci; NEC Nijmegen dă 1,9 și primește 1,7.",
+       "Diferența de goluri pe meci: Sparta Rotterdam -1,2, NEC Nijmegen 0,2.",
+       "Meciuri directe analizate: 5.",
+       "Sparta Rotterdam – NEC Nijmegen – X2: piață fără marjă 67%, formă 75%, H2H 80%; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 67,
+      "pf": 75,
+      "ph": 80,
+      "val": 2,
+      "rezultat": "Sparta Rotterdam–NEC Nijmegen 0-3"
+     },
+     {
+      "ora": "20:00",
+      "meci": "Santa Clara – Porto",
+      "liga": "Liga Portugal",
+      "selectie": "Peste 7.5 cornere",
+      "cota": 1.43,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,1 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Santa Clara – Porto – Peste 7.5 cornere: piață fără marjă 64%, formă 79%, H2H n/a; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 64,
+      "pf": 79,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Santa Clara–Porto 2-2"
+     },
+     {
+      "ora": "19:00",
+      "meci": "Thun – Luzern",
+      "liga": "Super League (Elveția)",
+      "selectie": "Thun peste 1.5 goluri",
+      "cota": 1.7,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Thun dă 2,0 și primește 2,2 goluri pe meci; Luzern dă 1,7 și primește 1,9.",
+       "Thun marchează 2,0 pe meci, iar Luzern primește 1,9.",
+       "Meciuri directe analizate: 5.",
+       "Thun – Luzern – Thun peste 1.5 goluri: piață fără marjă 55%, formă 65%, H2H 100%; absențe neverificate."
+      ],
+      "p": 68,
+      "pm": 55,
+      "pf": 65,
+      "ph": 100,
+      "val": 9,
+      "rezultat": "Thun–Luzern 3-3"
+     }
+    ]
+   },
+   {
+    "tip": "Weekend",
+    "cota": 16.95,
+    "sansa": 1.6,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "16:30",
+      "meci": "Leverkusen – Gladbach",
+      "liga": "Bundesliga",
+      "selectie": "Leverkusen câștigă & peste 2.5 goluri",
+      "cota": 1.85,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Leverkusen dă 2,2 și primește 1,5 goluri pe meci; Gladbach dă 1,3 și primește 1,5.",
+       "Diferența de goluri pe meci: Leverkusen 0,7, Gladbach -0,2.",
+       "Meciuri directe analizate: 5.",
+       "Leverkusen câștigă 70% din modele (statz 2.7–1.1 goluri), formă ultimele 5: 3V 2Î cu 4-0 Paderborn și 2-1 Dortmund, Gladbach 18. cu 1 victorie în 9 și 25 primite; H2H: neînvinsă în ultimele 12 întâlniri (W9 D3), dar ultimele 2 au fost 1-1."
+      ],
+      "rezultat": "Leverkusen–Gladbach 3-1"
+     },
+     {
+      "ora": "19:00",
+      "meci": "Frosinone – Inter",
+      "liga": "Serie A",
+      "selectie": "Inter câștigă",
+      "cota": 1.5,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Frosinone dă 2,3 și primește 1,7 goluri pe meci; Inter dă 2,2 și primește 0,8.",
+       "Diferența de goluri pe meci: Frosinone 0,6, Inter 1,4.",
+       "Meciuri directe analizate: 4.",
+       "Inter are ~65% la model, formă 3V 1E 1Î (ultimele 5) și Frosinone a primit 11 goluri în 5 meciuri; H2H: 6 meciuri, 6 victorii Inter (0-5 și 2-0 ultimele două)."
+      ],
+      "rezultat": "Frosinone–Inter 4-4"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Monaco – Angers",
+      "liga": "Ligue 1",
+      "selectie": "Monaco câștigă & peste 1.5 goluri",
+      "cota": 1.95,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Monaco dă 1,7 și primește 1,1 goluri pe meci; Angers dă 0,8 și primește 2,5.",
+       "Diferența de goluri pe meci: Monaco 0,6, Angers -1,7.",
+       "Meciuri directe analizate: 5.",
+       "Monaco ~60% la model, acasă 3E 2V în ultimele 5 și a marcat în 7 meciuri la rând, Angers 17. cu 7 meciuri fără victorie și 3 înfrângeri în deplasare; H2H: Monaco a câștigat 4 din ultimele 6 (cu absențe la Monaco, șansa redusă)."
+      ],
+      "rezultat": "Monaco–Angers 2-1"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Lens – Le Havre",
+      "liga": "Ligue 1",
+      "selectie": "Lens câștigă la 2+ goluri (handicap -1)",
+      "cota": 2,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lens dă 1,4 și primește 2,5 goluri pe meci; Le Havre dă 1,5 și primește 2,5.",
+       "Diferența de goluri pe meci: Lens -1,1, Le Havre -1,0.",
+       "Meciuri directe analizate: 5.",
+       "Lens ~73% la model, dar formă doar 2V în ultimele 5 (WDLLW); Le Havre e ultima (0V, 2 puncte), a primit 2+ goluri în 5 meciuri la rând; H2H: Lens 2 victorii din ultimele 3 (1-0, 2-1)."
+      ],
+      "rezultat": "Lens–Le Havre 0-1"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Barcelona – Celta",
+      "liga": "LaLiga",
+      "selectie": "Barcelona câștigă la 2+ goluri (handicap -1.5)",
+      "cota": 1.7,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Barcelona dă 3,3 și primește 1,5 goluri pe meci; Celta dă 1,1 și primește 1,3.",
+       "Diferența de goluri pe meci: Barcelona 1,8, Celta -0,2.",
+       "Meciuri directe analizate: 5.",
+       "Barcelona ~82-88% la model (xG 2.4 vs 0.8), formă 5-1 Deportivo, 2-1 Atlético, 6-1 Alavés; Celta nu a marcat în 3 meciuri la rând; H2H: 3 victorii Barça (1-0, 4-2, 4-3), doar una la 2+ diferență."
+      ],
+      "rezultat": "Barcelona–Celta 4-1"
+     },
+     {
+      "ora": "16:30",
+      "meci": "Schalke – Dortmund",
+      "liga": "Bundesliga",
+      "selectie": "Dortmund câștigă & peste 1.5 goluri",
+      "cota": 1.85,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Schalke dă 0,9 și primește 1,9 goluri pe meci; Dortmund dă 1,7 și primește 1,5.",
+       "Diferența de goluri pe meci: Schalke -1,0, Dortmund 0,2.",
+       "Meciuri directe analizate: 5.",
+       "Dortmund ~64% la model, în deplasare 1.6 goluri marcate/meci, Schalke 17. (LLDLL, 0.4 goluri/meci, 1-8 la Paderborn); H2H: Dortmund 2V 1E în ultimele 3; absențe Guirassy/Sabitzer (incerte) au redus șansa."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-05-bilete",
   "data": "2026-12-05",
   "tip": "bilete",
