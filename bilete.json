@@ -5135,10 +5135,10 @@
   "id": "2026-12-05-weekend",
   "data": "2026-12-05",
   "tip": "Weekend",
-  "cota": 34.04,
+  "cota": 16.95,
   "sansa": 0.0157,
   "status": "în așteptare",
-  "cod": "",
+  "cod": "9901-KWW5GP",
   "selectii": "05.12 16:30 Leverkusen – Gladbach: Leverkusen câștigă & peste 2.5 goluri (1.85) · 05.12 19:00 Frosinone – Inter: Inter câștigă (1.50) · 05.12 21:45 Monaco – Angers: Monaco câștigă & peste 1.5 goluri (1.95) · 05.12 21:45 Lens – Le Havre: Lens câștigă la 2+ goluri (handicap -1) (2.00) · 05.12 22:00 Barcelona – Celta: Barcelona câștigă la 2+ goluri (handicap -1.5) (1.70) · 06.12 16:30 Schalke – Dortmund: Dortmund câștigă & peste 1.5 goluri (1.85)",
   "rezultat": "",
   "motive": [
@@ -5148,6 +5148,14 @@
    "Lens ~73% la model, dar formă doar 2V în ultimele 5 (WDLLW); Le Havre e ultima (0V, 2 puncte), a primit 2+ goluri în 5 meciuri la rând; H2H: Lens 2 victorii din ultimele 3 (1-0, 2-1).",
    "Barcelona ~82-88% la model (xG 2.4 vs 0.8), formă 5-1 Deportivo, 2-1 Atlético, 6-1 Alavés; Celta nu a marcat în 3 meciuri la rând; H2H: 3 victorii Barça (1-0, 4-2, 4-3), doar una la 2+ diferență.",
    "Dortmund ~64% la model, în deplasare 1.6 goluri marcate/meci, Schalke 17. (LLDLL, 0.4 goluri/meci, 1-8 la Paderborn); H2H: Dortmund 2V 1E în ultimele 3; absențe Guirassy/Sabitzer (incerte) au redus șansa."
+  ],
+  "ids": [
+   14873503,
+   14873525,
+   14873600,
+   14873596,
+   14889106,
+   14873508
   ]
  }
 ]
