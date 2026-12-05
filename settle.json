@@ -228,5 +228,20 @@
   "status": "pierdut",
   "rezultat": "Sheffield United–West Ham 1-1 (8 cornere) · Toulouse–PSG 0-2 (13 cornere) · Bayern München–Paderborn 1-0 (11 cornere) · Farul Constanța–FCSB 0-2 (6 cornere) · Galatasaray–Rizespor 3-2 · Telstar–Groningen 1-1",
   "at": "2026-12-04T22:55:49.301Z"
+ },
+ "2026-12-05-cota2": {
+  "status": "câștigat",
+  "rezultat": "Leeds United–Ipswich 2-1 · Amedspor–Alanyaspor 1-1 · Villarreal–Real Sociedad 3-1",
+  "at": "2026-12-05T21:43:36.147Z"
+ },
+ "2026-12-05-cota5": {
+  "status": "pierdut",
+  "rezultat": "AZ Alkmaar–PSV Eindhoven 1-2 · Portsmouth–West Bromwich Albion 0-2 · AGF Aarhus–Randers FC 2-2 · Motherwell–Kilmarnock 0-1",
+  "at": "2026-12-05T21:43:37.163Z"
+ },
+ "2026-12-05-cota10": {
+  "status": "pierdut",
+  "rezultat": "Celtic–St. Johnstone 5-1 (14 cornere) · Rayo Vallecano–Levante 2-1 · Augsburg–FC Koln 2-0 · Sparta Rotterdam–NEC Nijmegen 0-3 · Santa Clara–Porto 2-2 (17 cornere) · Thun–Luzern 3-3",
+  "at": "2026-12-05T21:43:38.565Z"
  }
 }
