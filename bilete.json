@@ -5157,5 +5157,117 @@
    14889106,
    14873508
   ]
+ },
+ {
+  "id": "2026-12-05-challenge",
+  "data": "2026-12-05",
+  "tip": "Challenge 1.40",
+  "cota": 1.35,
+  "sansa": 0.78,
+  "status": "în așteptare",
+  "cod": "9909-KML2QB",
+  "selectii": "22:00 Barcelona – Celta Vigo: Peste 2.5 (1.35)",
+  "rezultat": "",
+  "motive": [
+   "Barcelona – Celta Vigo – Peste 2.5: piață fără marjă 70%, formă 85%, H2H 80%; absențe neverificate."
+  ],
+  "ids": [
+   14889106
+  ],
+  "sport": "fotbal",
+  "ciclu": 8,
+  "pas": 5
+ },
+ {
+  "id": "2026-12-05-cota2",
+  "data": "2026-12-05",
+  "tip": "Cotă 2",
+  "cota": 1.86,
+  "sansa": 0.5683,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "17:00 Leeds United – Ipswich: Peste 1.5 (1.23) · 15:00 Amedspor – Alanyaspor: Peste 1.5 (1.25) · 19:30 Villarreal – Real Sociedad: Real Sociedad peste 0.5 goluri (1.21)",
+  "rezultat": "",
+  "motive": [
+   "Leeds United – Ipswich – Peste 1.5: piață fără marjă 77%, formă 80%, H2H 100%; absențe neverificate.",
+   "Amedspor – Alanyaspor – Peste 1.5: piață fără marjă 76%, formă 90%, H2H n/a; absențe neverificate.",
+   "Villarreal – Real Sociedad – Real Sociedad peste 0.5 goluri: piață fără marjă 77%, formă 80%, H2H 100%; absențe neverificate."
+  ],
+  "ids": [
+   14873555,
+   14889068,
+   14889113
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-05-pariu",
+  "data": "2026-12-05",
+  "tip": "Pariul zilei",
+  "cota": 2.32,
+  "sansa": 0.564,
+  "status": "în așteptare",
+  "cod": "9903-NHDQ00",
+  "selectii": "15:00 Racing Santander – Deportivo de A Coruna: Racing Santander câștigă (2.32)",
+  "rezultat": "",
+  "motive": [
+   "Racing Santander – Deportivo de A Coruna – Racing Santander câștigă: piață fără marjă 41%, formă 50%, H2H 100%; absențe neverificate."
+  ],
+  "ids": [
+   14889110
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-05-cota5",
+  "data": "2026-12-05",
+  "tip": "Cotă 5",
+  "cota": 4.62,
+  "sansa": 0.2725,
+  "status": "în așteptare",
+  "cod": "991M-KKV87H",
+  "selectii": "21:00 AZ Alkmaar – PSV Eindhoven: Peste 2.5 (1.39) · 17:00 Portsmouth – West Bromwich Albion: Portsmouth peste 0.5 goluri (1.43) · 18:00 AGF Aarhus – Randers FC: Randers FC peste 0.5 goluri (1.50) · 17:00 Motherwell – Kilmarnock: Peste 2.5 (1.55)",
+  "rezultat": "",
+  "motive": [
+   "AZ Alkmaar – PSV Eindhoven – Peste 2.5: piață fără marjă 68%, formă 70%, H2H 100%; absențe neverificate.",
+   "Portsmouth – West Bromwich Albion – Portsmouth peste 0.5 goluri: piață fără marjă 65%, formă 80%, H2H 75%; absențe neverificate.",
+   "AGF Aarhus – Randers FC – Randers FC peste 0.5 goluri: piață fără marjă 62%, formă 65%, H2H 100%; absențe neverificate.",
+   "Motherwell – Kilmarnock – Peste 2.5: piață fără marjă 61%, formă 65%, H2H 100%; absențe neverificate."
+  ],
+  "ids": [
+   14873584,
+   14873565,
+   15848151,
+   16030482
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-05-cota10",
+  "data": "2026-12-05",
+  "tip": "Cotă 10",
+  "cota": 9.14,
+  "sansa": 0.1382,
+  "status": "în așteptare",
+  "cod": "9903-NHDQ0G",
+  "selectii": "17:00 Celtic – St. Johnstone: Peste 9.5 cornere (1.36) · 17:15 Rayo Vallecano – Levante: Levante peste 0.5 goluri (1.38) · 16:30 Augsburg – FC Koln: GG (1.41) · 19:45 Sparta Rotterdam – NEC Nijmegen: X2 (1.42) · 20:00 Santa Clara – Porto: Peste 7.5 cornere (1.43) · 19:00 Thun – Luzern: Thun peste 1.5 goluri (1.70)",
+  "rezultat": "",
+  "motive": [
+   "Celtic – St. Johnstone – Peste 9.5 cornere: piață fără marjă 68%, formă 80%, H2H n/a; absențe neverificate.",
+   "Rayo Vallecano – Levante – Levante peste 0.5 goluri: piață fără marjă 67%, formă 75%, H2H 80%; absențe neverificate.",
+   "Augsburg – FC Koln – GG: piață fără marjă 67%, formă 75%, H2H 80%; absențe neverificate.",
+   "Sparta Rotterdam – NEC Nijmegen – X2: piață fără marjă 67%, formă 75%, H2H 80%; absențe neverificate.",
+   "Santa Clara – Porto – Peste 7.5 cornere: piață fără marjă 64%, formă 79%, H2H n/a; absențe neverificate.",
+   "Thun – Luzern – Thun peste 1.5 goluri: piață fără marjă 55%, formă 65%, H2H 100%; absențe neverificate."
+  ],
+  "ids": [
+   16030480,
+   14889111,
+   14873506,
+   14873588,
+   14889060,
+   14873592
+  ],
+  "sport": "fotbal"
  }
 ]
