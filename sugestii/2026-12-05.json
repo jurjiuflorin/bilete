@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-05",
+ "salvat": "2026-12-05T10:24:16.720Z",
+ "n": 59,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14873502,
+    "meci": "RB Leipzig – Mainz",
+    "when": "2026-12-05T14:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.39,
+    "p": 0.736,
+    "why": "RB Leipzig dă 3,1 și primește 1,5 goluri pe meci; Mainz dă 1,9 și primește 2,1."
+   },
+   {
+    "id": 14873590,
+    "meci": "Willem II Tilburg – Feyenoord Rotterdam",
+    "when": "2026-12-05T15:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.4,
+    "p": 0.73,
+    "why": "Willem II Tilburg dă 0,9 și primește 3,1 goluri pe meci; Feyenoord Rotterdam dă 2,8 și primește 1,5."
+   },
+   {
+    "id": 14873588,
+    "meci": "Sparta Rotterdam – NEC Nijmegen",
+    "when": "2026-12-05T17:45:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.37,
+    "p": 0.727,
+    "why": "Sparta Rotterdam dă 1,7 și primește 2,6 goluri pe meci; NEC Nijmegen dă 1,5 și primește 1,9."
+   },
+   {
+    "id": 14873566,
+    "meci": "Stoke City – Queens Park Rangers",
+    "when": "2026-12-05T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.36,
+    "p": 0.711,
+    "why": "Stoke City dă 1,5 și primește 1,1 goluri pe meci; Queens Park Rangers dă 1,5 și primește 1,1."
+   },
+   {
+    "id": 14873565,
+    "meci": "Portsmouth – West Bromwich Albion",
+    "when": "2026-12-05T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.36,
+    "p": 0.708,
+    "why": "Portsmouth dă 1,2 și primește 1,1 goluri pe meci; West Bromwich Albion dă 1,6 și primește 1."
+   }
+  ],
+  "gg": [
+   {
+    "id": 14873588,
+    "meci": "Sparta Rotterdam – NEC Nijmegen",
+    "when": "2026-12-05T17:45:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.35,
+    "p": 0.724,
+    "why": "Sparta Rotterdam marchează 1,7 și primește 2,6 pe meci; NEC Nijmegen marchează 1,5 și primește 1,9."
+   },
+   {
+    "id": 14873525,
+    "meci": "Frosinone – Inter Milano",
+    "when": "2026-12-05T17:00:00.000Z",
+    "liga": "Serie A",
+    "sel": "GG (ambele marchează)",
+    "od": 1.36,
+    "p": 0.708,
+    "why": "Frosinone marchează 2,2 și primește 1,5 pe meci; Inter Milano marchează 2,8 și primește 1,3."
+   },
+   {
+    "id": 14873584,
+    "meci": "AZ Alkmaar – PSV Eindhoven",
+    "when": "2026-12-05T19:00:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.36,
+    "p": 0.706,
+    "why": "AZ Alkmaar marchează 2,1 și primește 1,3 pe meci; PSV Eindhoven marchează 3,4 și primește 1,1."
+   },
+   {
+    "id": 14873594,
+    "meci": "Zurich – Lugano",
+    "when": "2026-12-05T19:30:00.000Z",
+    "liga": "Super League (Elveția)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.43,
+    "p": 0.693,
+    "why": "Zurich marchează 1,9 și primește 2 pe meci; Lugano marchează 2,7 și primește 1,2."
+   },
+   {
+    "id": 14873502,
+    "meci": "RB Leipzig – Mainz",
+    "when": "2026-12-05T14:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.48,
+    "p": 0.69,
+    "why": "RB Leipzig marchează 3,1 și primește 1,5 pe meci; Mainz marchează 1,9 și primește 2,1."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 15629550,
+    "meci": "Rapid Viena – LASK Linz",
+    "when": "2026-12-05T18:30:00.000Z",
+    "liga": "Bundesliga (Austria)",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.36,
+    "p": 0.823,
+    "why": "Media cornerelor: Rapid Viena 6, LASK Linz 7,2, adică 13,2 pe meci."
+   },
+   {
+    "id": 14873567,
+    "meci": "Wolverhampton – Southampton",
+    "when": "2026-12-05T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.39,
+    "p": 0.789,
+    "why": "Media cornerelor: Wolverhampton 7,1, Southampton 5,9, adică 13 pe meci."
+   },
+   {
+    "id": 14873584,
+    "meci": "AZ Alkmaar – PSV Eindhoven",
+    "when": "2026-12-05T19:00:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.51,
+    "p": 0.775,
+    "why": "Media cornerelor: AZ Alkmaar 7,5, PSV Eindhoven 6,1, adică 13,6 pe meci."
+   },
+   {
+    "id": 14873503,
+    "meci": "Bayer Leverkusen – Borussia Monchengladbach",
+    "when": "2026-12-05T14:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.43,
+    "p": 0.767,
+    "why": "Media cornerelor: Bayer Leverkusen 7,1, Borussia Monchengladbach 5,4, adică 12,5 pe meci."
+   },
+   {
+    "id": 14889082,
+    "meci": "Valerenga – Rosenborg",
+    "when": "2026-12-05T17:00:00.000Z",
+    "liga": "Eliteserien",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.35,
+    "p": 0.767,
+    "why": "Media cornerelor: Valerenga 6,4, Rosenborg 6,6, adică 13 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 14889058,
+    "meci": "CD Nacional – Benfica",
+    "when": "2026-12-05T15:30:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.35,
+    "p": 0.749,
+    "why": "CD Nacional dă 1,1 și primește 1,7 goluri pe meci; Benfica dă 2,8 și primește 0,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14889083,
+    "meci": "Aalesund – Bodo/Glimt",
+    "when": "2026-12-05T15:00:00.000Z",
+    "liga": "Eliteserien",
+    "sel": "Sub 5.5 goluri",
+    "od": 1.39,
+    "p": 0.74,
+    "why": "Aalesund dă 1,8 și primește 2,4 goluri pe meci; Bodo/Glimt dă 2,6 și primește 0,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14889060,
+    "meci": "Santa Clara – Porto",
+    "when": "2026-12-05T18:00:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.35,
+    "p": 0.731,
+    "why": "Santa Clara dă 1,5 și primește 0,7 goluri pe meci; Porto dă 2,4 și primește 0,4. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 16030480,
+    "meci": "Celtic – St. Johnstone",
+    "when": "2026-12-05T15:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.4,
+    "p": 0.714,
+    "why": "Celtic dă 2,3 și primește 0,9 goluri pe meci; St. Johnstone dă 1,6 și primește 1,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14889106,
+    "meci": "Barcelona – Celta Vigo",
+    "when": "2026-12-05T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.39,
+    "p": 0.711,
+    "why": "Barcelona dă 3,9 și primește 1,1 goluri pe meci; Celta Vigo dă 0,9 și primește 1. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
