@@ -5269,5 +5269,117 @@
    14873592
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-06-challenge",
+  "data": "2026-12-06",
+  "tip": "Challenge 1.40",
+  "cota": 1.46,
+  "sansa": 0.761,
+  "status": "în așteptare",
+  "cod": "990J-KMQT66",
+  "selectii": "19:30 Getafe – Valencia: X2 (1.46)",
+  "rezultat": "",
+  "motive": [
+   "Getafe – Valencia – X2: piață fără marjă 65%, formă 75%, H2H 100%; absențe neverificate."
+  ],
+  "ids": [
+   14889107
+  ],
+  "sport": "fotbal",
+  "ciclu": 8,
+  "pas": 6
+ },
+ {
+  "id": "2026-12-06-cota2",
+  "data": "2026-12-06",
+  "tip": "Cotă 2",
+  "cota": 1.89,
+  "sansa": 0.5841,
+  "status": "în așteptare",
+  "cod": "990S-KWSR35",
+  "selectii": "17:00 Brondby – Odense BK: Peste 1.5 (1.20) · 18:00 KFUM Oslo – Fredrikstad: Fredrikstad peste 0.5 goluri (1.24) · 20:00 Petrolul Ploiesti – Universitatea Craiova: Peste 1.5 (1.27)",
+  "rezultat": "",
+  "motive": [
+   "Brondby – Odense BK – Peste 1.5: piață fără marjă 79%, formă 90%, H2H 100%; absențe neverificate.",
+   "KFUM Oslo – Fredrikstad – Fredrikstad peste 0.5 goluri: piață fără marjă 75%, formă 85%, H2H 100%; absențe neverificate.",
+   "Petrolul Ploiesti – Universitatea Craiova – Peste 1.5: piață fără marjă 74%, formă 80%, H2H 100%; absențe neverificate."
+  ],
+  "ids": [
+   15862496,
+   14889077,
+   14873539
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-06-pariu",
+  "data": "2026-12-06",
+  "tip": "Pariul zilei",
+  "cota": 2.05,
+  "sansa": 0.585,
+  "status": "în așteptare",
+  "cod": "9902-KL6FUY",
+  "selectii": "16:00 Troyes – Olympique Lyon: Olympique Lyon câștigă (2.05)",
+  "rezultat": "",
+  "motive": [
+   "Troyes – Olympique Lyon – Olympique Lyon câștigă: piață fără marjă 46%, formă 50%, H2H 100%; absențe neverificate."
+  ],
+  "ids": [
+   14873609
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-06-cota5",
+  "data": "2026-12-06",
+  "tip": "Cotă 5",
+  "cota": 4.62,
+  "sansa": 0.255,
+  "status": "în așteptare",
+  "cod": "991W-WWW3IG",
+  "selectii": "17:30 Rio Ave – Casa Pia: Casa Pia peste 0.5 goluri (1.37) · 18:15 Rennes – Brest: GG (1.51) · 19:00 Juventus – Udinese: Juventus câștigă (1.53) · 22:30 Famalicao – Academico Viseu: Academico Viseu peste 0.5 goluri (1.46)",
+  "rezultat": "",
+  "motive": [
+   "Rio Ave – Casa Pia – Casa Pia peste 0.5 goluri: piață fără marjă 68%, formă 70%, H2H 100%; absențe neverificate.",
+   "Rennes – Brest – GG: piață fără marjă 62%, formă 65%, H2H 100%; absențe neverificate.",
+   "Juventus – Udinese – Juventus câștigă: piață fără marjă 62%, formă 60%, H2H 100%; absențe neverificate.",
+   "Famalicao – Academico Viseu – Academico Viseu peste 0.5 goluri: piață fără marjă 64%, formă 70%, H2H 80%; absențe neverificate."
+  ],
+  "ids": [
+   14889059,
+   14873605,
+   14873527,
+   14889057
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-06-cota10",
+  "data": "2026-12-06",
+  "tip": "Cotă 10",
+  "cota": 9.15,
+  "sansa": 0.1358,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "15:00 Osasuna – Elche: Peste 1.5 (1.38) · 15:30 Ajax Amsterdam – Utrecht: Utrecht peste 0.5 goluri (1.43) · 16:00 Everton – Fulham: 1X (1.38) · 16:00 Newcastle – Sunderland: Sunderland peste 0.5 goluri (1.57) · 17:30 Estrela Amadora – Gil Vicente: X2 (1.39) · 17:45 ADO Den Haag – Excelsior: X2 (1.54)",
+  "rezultat": "",
+  "motive": [
+   "Osasuna – Elche – Peste 1.5: piață fără marjă 68%, formă 80%, H2H 80%; absențe neverificate.",
+   "Ajax Amsterdam – Utrecht – Utrecht peste 0.5 goluri: piață fără marjă 65%, formă 75%, H2H 80%; absențe neverificate.",
+   "Everton – Fulham – 1X: piață fără marjă 69%, formă 70%, H2H 100%; absențe neverificate.",
+   "Newcastle – Sunderland – Sunderland peste 0.5 goluri: piață fără marjă 59%, formă 70%, H2H 67%; absențe neverificate.",
+   "Estrela Amadora – Gil Vicente – X2: piață fără marjă 68%, formă 75%, H2H 80%; absențe neverificate.",
+   "ADO Den Haag – Excelsior – X2: piață fără marjă 61%, formă 65%, H2H 100%; absențe neverificate."
+  ],
+  "ids": [
+   14889108,
+   14873583,
+   14873554,
+   14873557,
+   14889054,
+   14873582
+  ],
+  "sport": "fotbal"
  }
 ]
