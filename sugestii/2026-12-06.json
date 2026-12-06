@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-06",
+ "salvat": "2026-12-06T10:24:02.539Z",
+ "n": 46,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14889108,
+    "meci": "Osasuna – Elche",
+    "when": "2026-12-06T13:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.38,
+    "p": 0.735,
+    "why": "Osasuna dă 1 și primește 1,7 goluri pe meci; Elche dă 1,2 și primește 1,7."
+   },
+   {
+    "id": 14873526,
+    "meci": "Genoa – Torino FC",
+    "when": "2026-12-06T11:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.45,
+    "p": 0.694,
+    "why": "Genoa dă 1 și primește 1,5 goluri pe meci; Torino FC dă 1,2 și primește 1,5."
+   },
+   {
+    "id": 14873586,
+    "meci": "Go Ahead Eagles – Twente",
+    "when": "2026-12-06T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.41,
+    "p": 0.692,
+    "why": "Go Ahead Eagles dă 1,7 și primește 2,3 goluri pe meci; Twente dă 2,4 și primește 0,9."
+   },
+   {
+    "id": 15862495,
+    "meci": "Nordsjalland – Lyngby",
+    "when": "2026-12-06T13:00:00.000Z",
+    "liga": "Superliga (Danemarca)",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.36,
+    "p": 0.686,
+    "why": "Nordsjalland dă 2 și primește 1,3 goluri pe meci; Lyngby dă 1,4 și primește 2,2."
+   },
+   {
+    "id": 14873587,
+    "meci": "Heerenveen – Cambuur",
+    "when": "2026-12-06T11:15:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.42,
+    "p": 0.685,
+    "why": "Heerenveen dă 2,1 și primește 1,3 goluri pe meci; Cambuur dă 2,1 și primește 2,2."
+   }
+  ],
+  "gg": [
+   {
+    "id": 14873509,
+    "meci": "Elversberg – Stuttgart",
+    "when": "2026-12-06T16:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.37,
+    "p": 0.683,
+    "why": "Elversberg marchează 1,5 și primește 2,2 pe meci; Stuttgart marchează 1,5 și primește 1,5."
+   },
+   {
+    "id": 14873587,
+    "meci": "Heerenveen – Cambuur",
+    "when": "2026-12-06T11:15:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.45,
+    "p": 0.668,
+    "why": "Heerenveen marchează 2,1 și primește 1,3 pe meci; Cambuur marchează 2,1 și primește 2,2."
+   },
+   {
+    "id": 14873583,
+    "meci": "Ajax Amsterdam – Utrecht",
+    "when": "2026-12-06T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.52,
+    "p": 0.656,
+    "why": "Ajax Amsterdam marchează 2,6 și primește 1,1 pe meci; Utrecht marchează 1,9 și primește 2,9."
+   },
+   {
+    "id": 14873586,
+    "meci": "Go Ahead Eagles – Twente",
+    "when": "2026-12-06T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.5,
+    "p": 0.653,
+    "why": "Go Ahead Eagles marchează 1,7 și primește 2,3 pe meci; Twente marchează 2,4 și primește 0,9."
+   },
+   {
+    "id": 14873605,
+    "meci": "Rennes – Brest",
+    "when": "2026-12-06T16:15:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "GG (ambele marchează)",
+    "od": 1.51,
+    "p": 0.653,
+    "why": "Rennes marchează 2 și primește 2,1 pe meci; Brest marchează 1,7 și primește 1."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 14873586,
+    "meci": "Go Ahead Eagles – Twente",
+    "when": "2026-12-06T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.41,
+    "p": 0.782,
+    "why": "Media cornerelor: Go Ahead Eagles 6, Twente 6,9, adică 12,9 pe meci."
+   },
+   {
+    "id": 14889104,
+    "meci": "Athletic Bilbao – Real Madrid",
+    "when": "2026-12-06T15:15:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.5,
+    "p": 0.767,
+    "why": "Media cornerelor: Athletic Bilbao 5,9, Real Madrid 7,2, adică 13,1 pe meci."
+   },
+   {
+    "id": 14873527,
+    "meci": "Juventus – Udinese",
+    "when": "2026-12-06T17:00:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.42,
+    "p": 0.764,
+    "why": "Media cornerelor: Juventus 7,8, Udinese 4,5, adică 12,3 pe meci."
+   },
+   {
+    "id": 14873559,
+    "meci": "Tottenham – Arsenal",
+    "when": "2026-12-06T16:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.45,
+    "p": 0.76,
+    "why": "Media cornerelor: Tottenham 7,2, Arsenal 5,2, adică 12,4 pe meci."
+   },
+   {
+    "id": 15862495,
+    "meci": "Nordsjalland – Lyngby",
+    "when": "2026-12-06T13:00:00.000Z",
+    "liga": "Superliga (Danemarca)",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.35,
+    "p": 0.756,
+    "why": "Media cornerelor: Nordsjalland 5,7, Lyngby 4,7, adică 10,4 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 14873559,
+    "meci": "Tottenham – Arsenal",
+    "when": "2026-12-06T16:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.36,
+    "p": 0.744,
+    "why": "Tottenham dă 1,2 și primește 0,9 goluri pe meci; Arsenal dă 1,5 și primește 0,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14889080,
+    "meci": "Sarpsborg 08 – Brann",
+    "when": "2026-12-06T13:30:00.000Z",
+    "liga": "Eliteserien",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.37,
+    "p": 0.73,
+    "why": "Sarpsborg 08 dă 1,2 și primește 1,6 goluri pe meci; Brann dă 1,9 și primește 1,7. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14889072,
+    "meci": "Besiktas – Samsunspor",
+    "when": "2026-12-06T13:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.37,
+    "p": 0.719,
+    "why": "Besiktas dă 2,2 și primește 1,2 goluri pe meci; Samsunspor dă 1,2 și primește 2,2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14873609,
+    "meci": "Troyes – Olympique Lyon",
+    "when": "2026-12-06T14:00:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.35,
+    "p": 0.706,
+    "why": "Troyes dă 0,9 și primește 1,8 goluri pe meci; Olympique Lyon dă 1,4 și primește 1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14873509,
+    "meci": "Elversberg – Stuttgart",
+    "when": "2026-12-06T16:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.38,
+    "p": 0.705,
+    "why": "Elversberg dă 1,5 și primește 2,2 goluri pe meci; Stuttgart dă 1,5 și primește 1,5. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
