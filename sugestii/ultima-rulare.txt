@@ -1,18 +1,3 @@
-evenimente 2010 meciuri azi 46
-ERR SyntaxError: Unexpected end of JSON input https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/overview/rosuperbetsport/ro
-ERR SyntaxError: Unexpected end of JSON input https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/overview/rosuperbetsport/ro
-ERR SyntaxError: Unexpected end of JSON input https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/overview/rosuperbetsport/ro
-scris sugestii/2026-12-06.json { goluri: 5, gg: 5, cornere: 5, sub: 5 }
-evenimente 2123 meciuri 54
-ERR SyntaxError: Unexpected end of JSON input https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/overview/rosuperbetsport/ro
-ERR SyntaxError: Unexpected end of JSON input https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/overview/rosuperbetsport/ro
-ERR SyntaxError: Unexpected end of JSON input https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/overview/rosuperbetsport/ro
-candidati 418 din 53 meciuri
-scris candidati/2026-12-06.json plan {
-  challenge: '1.46 / 0.761',
-  cota2: '1.89 / 0.584',
-  pariu: '2.05 / 0.585',
-  cota5: '4.62 / 0.255',
-  cota10: '9.15 / 0.136'
-} variante { challenge: 4, cota2: 3, pariu: 4, cota5: 3, cota10: 3 } 5
+exista deja sugestii/2026-12-06.json
+exista deja candidati/2026-12-06.json
 index 39 zile
