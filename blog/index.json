@@ -1,5 +1,374 @@
 [
  {
+  "id": "2026-12-06-rezumat",
+  "data": "2026-12-06",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 6 decembrie: 3 câștigate, 2 pierdute",
+  "intro": "Pariul zilei câștigat · Challenge 1.40 câștigat · Cotă 2 pierdut · Cotă 5 câștigat · Cotă 10 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Cotă 2: Petrolul Ploiesti – Universitatea Craiova 0-1 (Peste 1.5)",
+     "Cotă 10: Ajax Amsterdam – Utrecht 4-0 (Utrecht peste 0.5 goluri); Estrela Amadora – Gil Vicente 1-0 (X2)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 15. Fără rezultat: 1."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "12 bilete câștigate din 26 validate (46%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 2.05,
+    "sansa": 58.5,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "16:00",
+      "meci": "Troyes – Olympique Lyon",
+      "liga": "Ligue 1",
+      "selectie": "Olympique Lyon câștigă",
+      "cota": 2.05,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Troyes dă 0,9 și primește 1,7 goluri pe meci; Olympique Lyon dă 1,0 și primește 1,4.",
+       "Diferența de goluri pe meci: Troyes -0,8, Olympique Lyon -0,4.",
+       "Meciuri directe analizate: 5.",
+       "Troyes – Olympique Lyon – Olympique Lyon câștigă: piață fără marjă 46%, formă 50%, H2H 100%; absențe neverificate."
+      ],
+      "p": 59,
+      "pm": 46,
+      "pf": 50,
+      "ph": 100,
+      "val": 10,
+      "rezultat": "Troyes–Olympique Lyon 1-2",
+      "ok": true
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.46,
+    "sansa": 76.1,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Getafe – Valencia",
+      "liga": "LaLiga",
+      "selectie": "X2",
+      "cota": 1.46,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Getafe dă 0,8 și primește 2,0 goluri pe meci; Valencia dă 1,6 și primește 1,1.",
+       "Diferența de goluri pe meci: Getafe -1,2, Valencia 0,5.",
+       "Meciuri directe analizate: 5.",
+       "Getafe – Valencia – X2: piață fără marjă 65%, formă 75%, H2H 100%; absențe neverificate."
+      ],
+      "p": 76,
+      "pm": 65,
+      "pf": 75,
+      "ph": 100,
+      "val": 8,
+      "rezultat": "Getafe–Valencia 0-3",
+      "ok": true
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.89,
+    "sansa": 58.4,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Brondby – Odense BK",
+      "liga": "Superliga (Danemarca)",
+      "selectie": "Peste 1.5",
+      "cota": 1.2,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Brondby dă 2,1 și primește 1,2 goluri pe meci; Odense BK dă 1,7 și primește 1,8.",
+       "Meciurile Brondby au în medie 3,3 goluri, cele ale Odense BK 3,5.",
+       "Meciuri directe analizate: 5.",
+       "Brondby – Odense BK – Peste 1.5: piață fără marjă 79%, formă 90%, H2H 100%; absențe neverificate."
+      ],
+      "p": 85,
+      "pm": 79,
+      "pf": 90,
+      "ph": 100,
+      "val": 2,
+      "rezultat": "Brondby–Odense BK 2-2",
+      "ok": true
+     },
+     {
+      "ora": "18:00",
+      "meci": "KFUM Oslo – Fredrikstad",
+      "liga": "Eliteserien",
+      "selectie": "Fredrikstad peste 0.5 goluri",
+      "cota": 1.24,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): KFUM Oslo dă 1,8 și primește 2,3 goluri pe meci; Fredrikstad dă 1,7 și primește 2,0.",
+       "Fredrikstad marchează 1,7 pe meci, iar KFUM Oslo primește 2,3.",
+       "Meciuri directe analizate: 5.",
+       "KFUM Oslo – Fredrikstad – Fredrikstad peste 0.5 goluri: piață fără marjă 75%, formă 85%, H2H 100%; absențe neverificate."
+      ],
+      "p": 84,
+      "pm": 75,
+      "pf": 85,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "KFUM Oslo–Fredrikstad 2-1",
+      "ok": true
+     },
+     {
+      "ora": "20:00",
+      "meci": "Petrolul Ploiesti – Universitatea Craiova",
+      "liga": "SuperLiga",
+      "selectie": "Peste 1.5",
+      "cota": 1.27,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Petrolul Ploiesti dă 1,8 și primește 0,8 goluri pe meci; Universitatea Craiova dă 2,5 și primește 1,0.",
+       "Meciurile Petrolul Ploiesti au în medie 2,6 goluri, cele ale Universitatea Craiova 3,5.",
+       "Meciuri directe analizate: 5.",
+       "Petrolul Ploiesti – Universitatea Craiova – Peste 1.5: piață fără marjă 74%, formă 80%, H2H 100%; absențe neverificate."
+      ],
+      "p": 82,
+      "pm": 74,
+      "pf": 80,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "Petrolul Ploiesti–Universitatea Craiova 0-1",
+      "ok": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.62,
+    "sansa": 25.5,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "17:30",
+      "meci": "Rio Ave – Casa Pia",
+      "liga": "Liga Portugal",
+      "selectie": "Casa Pia peste 0.5 goluri",
+      "cota": 1.37,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Rio Ave dă 0,8 și primește 1,8 goluri pe meci; Casa Pia dă 0,8 și primește 1,1.",
+       "Casa Pia marchează 0,8 pe meci, iar Rio Ave primește 1,8.",
+       "Meciuri directe analizate: 5.",
+       "Rio Ave – Casa Pia – Casa Pia peste 0.5 goluri: piață fără marjă 68%, formă 70%, H2H 100%; absențe neverificate."
+      ],
+      "p": 75,
+      "pm": 68,
+      "pf": 70,
+      "ph": 100,
+      "val": 2,
+      "rezultat": "Rio Ave–Casa Pia 2-2",
+      "ok": true
+     },
+     {
+      "ora": "18:15",
+      "meci": "Rennes – Brest",
+      "liga": "Ligue 1",
+      "selectie": "GG",
+      "cota": 1.51,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Rennes dă 1,7 și primește 2,1 goluri pe meci; Brest dă 1,6 și primește 0,9.",
+       "Ambele echipe marchează doar dacă atacurile (1,7 și 1,6) trec de apărările adverse (0,9 și 2,1).",
+       "Meciuri directe analizate: 5.",
+       "Rennes – Brest – GG: piață fără marjă 62%, formă 65%, H2H 100%; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 62,
+      "pf": 65,
+      "ph": 100,
+      "val": 5,
+      "rezultat": "Rennes–Brest 4-3",
+      "ok": true
+     },
+     {
+      "ora": "19:00",
+      "meci": "Juventus – Udinese",
+      "liga": "Serie A",
+      "selectie": "Juventus câștigă",
+      "cota": 1.53,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Juventus dă 2,0 și primește 1,2 goluri pe meci; Udinese dă 0,7 și primește 1,7.",
+       "Diferența de goluri pe meci: Juventus 0,8, Udinese -1,0.",
+       "Meciuri directe analizate: 5.",
+       "Juventus – Udinese – Juventus câștigă: piață fără marjă 62%, formă 60%, H2H 100%; absențe neverificate."
+      ],
+      "p": 69,
+      "pm": 62,
+      "pf": 60,
+      "ph": 100,
+      "val": 4,
+      "rezultat": "Juventus–Udinese 4-0",
+      "ok": true
+     },
+     {
+      "ora": "22:30",
+      "meci": "Famalicao – Academico Viseu",
+      "liga": "Liga Portugal",
+      "selectie": "Academico Viseu peste 0.5 goluri",
+      "cota": 1.46,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Famalicao dă 1,5 și primește 1,7 goluri pe meci; Academico Viseu dă 1,2 și primește 0,9.",
+       "Academico Viseu marchează 1,2 pe meci, iar Famalicao primește 1,7.",
+       "Meciuri directe analizate: 5.",
+       "Famalicao – Academico Viseu – Academico Viseu peste 0.5 goluri: piață fără marjă 64%, formă 70%, H2H 80%; absențe neverificate."
+      ],
+      "p": 70,
+      "pm": 64,
+      "pf": 70,
+      "ph": 80,
+      "val": 1,
+      "rezultat": "Famalicao–Academico Viseu 3-1",
+      "ok": true
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.15,
+    "sansa": 13.6,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "15:00",
+      "meci": "Osasuna – Elche",
+      "liga": "LaLiga",
+      "selectie": "Peste 1.5",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Osasuna dă 1,8 și primește 1,2 goluri pe meci; Elche dă 1,5 și primește 1,2.",
+       "Meciurile Osasuna au în medie 3,0 goluri, cele ale Elche 2,7.",
+       "Meciuri directe analizate: 5.",
+       "Osasuna – Elche – Peste 1.5: piață fără marjă 68%, formă 80%, H2H 80%; absențe neverificate."
+      ],
+      "p": 75,
+      "pm": 69,
+      "pf": 80,
+      "ph": 80,
+      "val": 3,
+      "rezultat": "Osasuna–Elche 2-0",
+      "ok": true
+     },
+     {
+      "ora": "15:30",
+      "meci": "Ajax Amsterdam – Utrecht",
+      "liga": "Eredivisie",
+      "selectie": "Utrecht peste 0.5 goluri",
+      "cota": 1.43,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Ajax Amsterdam dă 3,1 și primește 0,9 goluri pe meci; Utrecht dă 2,2 și primește 2,3.",
+       "Utrecht marchează 2,2 pe meci, iar Ajax Amsterdam primește 0,9.",
+       "Meciuri directe analizate: 5.",
+       "Ajax Amsterdam – Utrecht – Utrecht peste 0.5 goluri: piață fără marjă 65%, formă 75%, H2H 80%; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 65,
+      "pf": 75,
+      "ph": 80,
+      "val": 1,
+      "rezultat": "Ajax Amsterdam–Utrecht 4-0",
+      "ok": false
+     },
+     {
+      "ora": "16:00",
+      "meci": "Everton – Fulham",
+      "liga": "Premier League",
+      "selectie": "1X",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Everton dă 1,2 și primește 1,5 goluri pe meci; Fulham dă 0,9 și primește 1,0.",
+       "Diferența de goluri pe meci: Everton -0,3, Fulham -0,1.",
+       "Meciuri directe analizate: 5.",
+       "Everton – Fulham – 1X: piață fără marjă 69%, formă 70%, H2H 100%; absențe neverificate."
+      ],
+      "p": 76,
+      "pm": 69,
+      "pf": 70,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "Everton–Fulham 2-2",
+      "ok": true
+     },
+     {
+      "ora": "16:00",
+      "meci": "Newcastle – Sunderland",
+      "liga": "Premier League",
+      "selectie": "Sunderland peste 0.5 goluri",
+      "cota": 1.57,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Newcastle dă 1,2 și primește 1,4 goluri pe meci; Sunderland dă 0,8 și primește 1,3.",
+       "Sunderland marchează 0,8 pe meci, iar Newcastle primește 1,4.",
+       "Meciuri directe analizate: 3.",
+       "Newcastle – Sunderland – Sunderland peste 0.5 goluri: piață fără marjă 59%, formă 70%, H2H 67%; absențe neverificate."
+      ],
+      "p": 65,
+      "pm": 59,
+      "pf": 70,
+      "ph": 67,
+      "val": 1,
+      "rezultat": "Newcastle–Sunderland 0-1",
+      "ok": true
+     },
+     {
+      "ora": "17:30",
+      "meci": "Estrela Amadora – Gil Vicente",
+      "liga": "Liga Portugal",
+      "selectie": "X2",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Estrela Amadora dă 1,2 și primește 1,6 goluri pe meci; Gil Vicente dă 1,6 și primește 1,2.",
+       "Diferența de goluri pe meci: Estrela Amadora -0,4, Gil Vicente 0,4.",
+       "Meciuri directe analizate: 5.",
+       "Estrela Amadora – Gil Vicente – X2: piață fără marjă 68%, formă 75%, H2H 80%; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 68,
+      "pf": 75,
+      "ph": 80,
+      "val": 1,
+      "rezultat": "Estrela Amadora–Gil Vicente 1-0",
+      "ok": false
+     },
+     {
+      "ora": "17:45",
+      "meci": "ADO Den Haag – Excelsior",
+      "liga": "Eredivisie",
+      "selectie": "X2",
+      "cota": 1.54,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): ADO Den Haag dă 1,4 și primește 1,9 goluri pe meci; Excelsior dă 1,1 și primește 2,5.",
+       "Diferența de goluri pe meci: ADO Den Haag -0,5, Excelsior -1,4.",
+       "Meciuri directe analizate: 5.",
+       "ADO Den Haag – Excelsior – X2: piață fără marjă 61%, formă 65%, H2H 100%; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 61,
+      "pf": 65,
+      "ph": 100,
+      "val": 6
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-05-rezumat",
   "data": "2026-12-05",
   "tip": "rezumat",
