@@ -243,5 +243,20 @@
   "status": "pierdut",
   "rezultat": "Celtic–St. Johnstone 5-1 (14 cornere) · Rayo Vallecano–Levante 2-1 · Augsburg–FC Koln 2-0 · Sparta Rotterdam–NEC Nijmegen 0-3 · Santa Clara–Porto 2-2 (17 cornere) · Thun–Luzern 3-3",
   "at": "2026-12-05T21:43:38.565Z"
+ },
+ "2026-12-06-challenge": {
+  "status": "câștigat",
+  "rezultat": "Getafe–Valencia 0-3",
+  "at": "2026-12-06T19:26:18.844Z"
+ },
+ "2026-12-06-pariu": {
+  "status": "câștigat",
+  "rezultat": "Troyes–Olympique Lyon 1-2",
+  "at": "2026-12-06T19:26:19.526Z"
+ },
+ "2026-12-06-cota10": {
+  "status": "pierdut",
+  "rezultat": "Osasuna–Elche 2-0 · Ajax Amsterdam–Utrecht 4-0 · Everton–Fulham 2-2 · Newcastle–Sunderland 0-1 · Estrela Amadora–Gil Vicente 1-0",
+  "at": "2026-12-06T19:26:20.757Z"
  }
 }
