@@ -5467,5 +5467,89 @@
    15005952,
    15005954
   ]
+ },
+ {
+  "id": "2026-12-07-challenge",
+  "data": "2026-12-07",
+  "tip": "Challenge 1.40",
+  "cota": 1.45,
+  "sansa": 0.717,
+  "status": "în așteptare",
+  "cod": "990T-NHMQMG",
+  "selectii": "21:45 Fiorentina – Cagliari: Cagliari peste 0.5 goluri (1.45)",
+  "rezultat": "",
+  "motive": [
+   "Fiorentina – Cagliari – Cagliari peste 0.5 goluri: piață fără marjă 64%, formă 75%, H2H 80%; absențe neverificate."
+  ],
+  "ids": [
+   14873524
+  ],
+  "sport": "fotbal",
+  "ciclu": 8,
+  "pas": 7
+ },
+ {
+  "id": "2026-12-07-cota2",
+  "data": "2026-12-07",
+  "tip": "Cotă 2",
+  "cota": 1.94,
+  "sansa": 0.5424,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "19:00 Kasımpasa – Goztepe: Peste 1.5 (1.27) · 22:00 Sevilla – Malaga: Peste 1.5 (1.25) · 22:15 Alverca – Moreirense: Alverca peste 0.5 goluri (1.22)",
+  "rezultat": "",
+  "motive": [
+   "Kasımpasa – Goztepe – Peste 1.5: piață fără marjă 74%, formă 85%, H2H 100%; absențe neverificate.",
+   "Sevilla – Malaga – Peste 1.5: piață fără marjă 76%, formă 85%; absențe neverificate.",
+   "Alverca – Moreirense – Alverca peste 0.5 goluri: piață fără marjă 76%, formă 85%; absențe neverificate."
+  ],
+  "ids": [
+   14889066,
+   14889112,
+   14889053
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-07-pariu",
+  "data": "2026-12-07",
+  "tip": "Pariul zilei",
+  "cota": 2.37,
+  "sansa": 0.556,
+  "status": "în așteptare",
+  "cod": "990C-KLYQEE",
+  "selectii": "19:00 Kasımpasa – Goztepe: Goztepe peste 1.5 goluri (2.37)",
+  "rezultat": "",
+  "motive": [
+   "Kasımpasa – Goztepe – Goztepe peste 1.5 goluri: piață fără marjă 39%, formă 50%, H2H 100%; absențe neverificate."
+  ],
+  "ids": [
+   14889066
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-07-cota5",
+  "data": "2026-12-07",
+  "tip": "Cotă 5",
+  "cota": 4.74,
+  "sansa": 0.1865,
+  "status": "în așteptare",
+  "cod": "991O-KK8BCX",
+  "selectii": "17:00 Sepsi Sfantu Gheorghe – Corvinul Hunedoara: Sepsi Sfantu Gheorghe peste 0.5 goluri (1.41) · 19:00 Kasımpasa – Goztepe: Peste 7.5 cornere (1.41) · 20:00 Dinamo Bucuresti – Otelul Galati: Peste 8.5 cornere (1.52) · 22:15 Alverca – Moreirense: Moreirense peste 0.5 goluri (1.57)",
+  "rezultat": "",
+  "motive": [
+   "Sepsi Sfantu Gheorghe – Corvinul Hunedoara – Sepsi Sfantu Gheorghe peste 0.5 goluri: piață fără marjă 66%, formă 65%, H2H 60%; absențe neverificate.",
+   "Kasımpasa – Goztepe – Peste 7.5 cornere: piață fără marjă 65%, formă 72%; absențe neverificate.",
+   "Dinamo Bucuresti – Otelul Galati – Peste 8.5 cornere: piață fără marjă 61%, formă 75%; absențe neverificate.",
+   "Alverca – Moreirense – Moreirense peste 0.5 goluri: piață fără marjă 59%, formă 65%; absențe neverificate."
+  ],
+  "ids": [
+   14873534,
+   14889066,
+   14873538,
+   14889053
+  ],
+  "sport": "fotbal"
  }
 ]
