@@ -161,15 +161,21 @@ $('#mine').addEventListener('click', e => { const ask = e.target.closest('.g-ask
 
 // ---- lista meciurilor vulnerabile ----
 const sc = x => `${x.ft[0]}-${x.ft[1]} <span>(${x.ht[0]}-${x.ht[1]})</span>`;
+let vAll = !!LS.get('gen_vall', false);
 function renderVul() {
-  const V = M().filter(m => m.vulnerable && new Date(m.kickoff) > Date.now()).sort((a, b) => new Date(a.kickoff) - new Date(b.kickoff));
+  const up = M().filter(m => new Date(m.kickoff) > Date.now()).sort((a, b) => new Date(a.kickoff) - new Date(b.kickoff));
+  const nv = up.filter(m => m.vulnerable).length;
+  const V = vAll ? up : up.filter(m => m.vulnerable);
   $('#vcnt').textContent = V.length ? `(${V.length})` : '';
-  $('#vul').innerHTML = V.length ? V.map(m => `<div class="g-vm"><div class="g-vm-h"><b>${esc(m.home)} – ${esc(m.away)}</b><span>${hhmm(m.kickoff)} · ${esc(m.league)}</span></div>
-    <div class="g-sg">${m.markets.filter(x => x.signal).map(x => `<span>${esc(typeLabel(x.type))}${x.odds ? ` @${x.odds.toFixed(2)}` : ''}<em>${x.sampleSize ? `${x.hitHome}/${x.sampleSize} · ${x.hitAway}/${x.sampleSize}` : x.percentage + '%'}</em></span>`).join('')}</div>
+  $('#vmode').innerHTML = `<button type="button" data-a="0" aria-pressed="${!vAll}">Vulnerabile <small>· ${nv}</small></button><button type="button" data-a="1" aria-pressed="${vAll}">Toate meciurile analizate <small>· ${up.length}</small></button>`;
+  const chips = m => { const L = m.markets.filter(x => vAll && !m.vulnerable ? (x.sampleSize ? x.hitHome + x.hitAway >= 6 : x.percentage >= 60) : x.signal); return L.length ? L.map(x => `<span>${esc(typeLabel(x.type))}${x.odds ? ` @${x.odds.toFixed(2)}` : ''}<em>${x.sampleSize ? `${x.hitHome}/${x.sampleSize} · ${x.hitAway}/${x.sampleSize}` : x.percentage + '%'}</em></span>`).join('') : '<span>Fără semnal puternic<em>statistică informativă</em></span>'; };
+  $('#vul').innerHTML = V.length ? V.map(m => `<div class="g-vm"><div class="g-vm-h"><b>${esc(m.home)} – ${esc(m.away)}</b><span>${hhmm(m.kickoff)} · ${esc(m.league)}${m.noOdds ? ' · fără cote Superbet' : ''}${vAll && !m.vulnerable ? ' · nevulnerabil' : ''}</span></div>
+    <div class="g-sg">${chips(m)}</div>
     <div class="g-lf"><div><b>${esc(m.home)}, ultimele 5</b>${m.last5.home.map(x => `<p>${x.home ? 'acasă' : 'depl.'} vs ${esc(x.opp)} · ${sc(x)}</p>`).join('')}</div>
     <div><b>${esc(m.away)}, ultimele 5</b>${m.last5.away.map(x => `<p>${x.home ? 'acasă' : 'depl.'} vs ${esc(x.opp)} · ${sc(x)}</p>`).join('')}</div></div></div>`).join('')
-    : '<div class="g-msg">Niciun meci vulnerabil neînceput acum. Verifică mai târziu sau mâine dimineață.</div>';
+    : '<div class="g-msg">Niciun meci neînceput acum pentru filtrele alese. Verifică mai târziu sau mâine dimineață.</div>';
 }
+$('#vmode').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; vAll = b.dataset.a === '1'; LS.set('gen_vall', vAll); renderVul(); });
 
 // ---- rubrica „Bilete generator (test)” ----
 const STAT = { won: 'CÂȘTIGAT', lost: 'PIERDUT', void: 'ANULAT' };

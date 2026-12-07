@@ -72,7 +72,7 @@ const price = (mk, name, o) => { const m = (mk || []).find(x => x.name === name)
 const analyze = async m => {
   const [st, bb] = await Promise.all([getJ(SA + m.id), getJ(BB + m.id)]);
   const t1 = st.team1 && st.team1.id, t2 = st.team2 && st.team2.id; if (!t1 || !t2) return null;
-  const mk = bb.markets || []; if (!mk.length) return null;
+  const mk = bb.markets || []; const noOdds = !mk.length;   // fără cote Superbet: păstrăm totuși statisticile (informativ)
   const hh = await getJ(SAH + 'team1-id=' + t1 + '&team2-id=' + t2);
   const homeLast = lastFinished(hh.team1_events, t1, 5), awayLast = lastFinished(hh.team2_events, t2, 5);
   const odds = {
@@ -86,7 +86,7 @@ const analyze = async m => {
   const a = analyzeMatch({ matchId: m.id, kickoff: m.when.toISOString(), league: m.league, home: m.home, away: m.away, homeLast, awayLast, odds, corners }, { types: [...Object.keys(odds), ...CORNER_LINES.map(cornerType)] });
   if (!a) return null;
   const lite = L => L.map(x => ({ opp: x.opp, home: x.home, ft: x.ft, ht: x.ht }));
-  return { ...a, last5: { home: lite(homeLast), away: lite(awayLast) } };
+  return { ...a, ...(noOdds ? { noOdds: true } : {}), last5: { home: lite(homeLast), away: lite(awayLast) } };
 };
 const res = await pool(list, 3, analyze);
 // a doua trecere, mai lent, doar pentru meciurile la care cotele nu s-au putut citi (limitare de ritm din partea serverului)
