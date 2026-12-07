@@ -9,7 +9,7 @@ const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('
 const MODE_INFO = { c2: 'Cotă 2 · sigur', custom: '2–30 meciuri', '5x': 'Cel mai sigur', '10x': 'Risc mic', '25x': 'Risc mediu', '50x': 'Risc mare' };
 let cLegs = +LS.get('gen_legs', 8) || 8, cTarget = LS.get('gen_ct', ''), cStrat = LS.get('gen_cs', 'lowest');
 let DATA = { matches: [] }, SCORES = {}, mode = LS.get('gen_mode', '5x'), types = new Set(LS.get('gen_types', DEFAULT_TYPES)), ticket = null;
-let minO = LS.get('gen_minO', ''), maxO = LS.get('gen_maxO', ''), leagues = new Set(LS.get('gen_leagues', [])), TEST = { days: {} }, CODES = {}, REQS = [], kmin = +LS.get('gen_k', 4);
+let days = new Set(LS.get('gen_days', [])), minO = LS.get('gen_minO', ''), maxO = LS.get('gen_maxO', ''), leagues = new Set(LS.get('gen_leagues', [])), TEST = { days: {} }, CODES = {}, REQS = [], kmin = +LS.get('gen_k', 4);
 
 function sub() {
   const n = M().filter(m => m.vulnerable && new Date(m.kickoff) > Date.now()).length;
@@ -23,7 +23,7 @@ async function load() {
   try { CODES = await (await fetch('generator/coduri.json' + bust, { cache: 'no-store' })).json(); } catch (e) { CODES = {}; }
   try { const r = await (await fetch(`https://api.github.com/repos/jurjiuflorin/bilete/issues?labels=cod&state=open&per_page=30&t=${Date.now()}`)).json(); REQS = (Array.isArray(r) ? r : []).filter(i => !i.pull_request && i.user && i.user.login === 'jurjiuflorin').map(i => { const m = /```json\s*([\s\S]*?)```/.exec(i.body || ''); let d = {}; try { d = JSON.parse(m[1]); } catch (e) {} return { n: i.number, url: i.html_url, id: String(d.id || (/bilet (\d+)/.exec(i.title) || [])[1] || ''), mode: d.mode, total: d.total, n_sel: (d.sel || []).length, at: i.created_at }; }); } catch (e) { REQS = []; }
   try { TEST = await (await fetch('generator/bilete.json' + bust, { cache: 'no-store' })).json(); } catch (e) { TEST = { days: {} }, kmin = +LS.get('gen_k', 4); }
-  renderK(); renderVul(); renderMine(); renderLeagues(); renderTypes(); renderTest();
+  renderDays(); renderK(); renderVul(); renderMine(); renderLeagues(); renderTypes(); renderTest();
 }
 
 // ---- moduri + filtre ----
@@ -50,24 +50,34 @@ function renderModes() {
 function allTypes() { return [...Object.keys(MARKETS).filter(t => !MARKETS[t].optional), ...CORNER_LINES.map(cornerType), ...Object.keys(MARKETS).filter(t => MARKETS[t].optional)]; }
 function renderTypes() {
   $('#types').innerHTML = allTypes().map(t => `<button type="button" data-t="${t}" aria-pressed="${types.has(t)}">${esc(typeLabel(t))}${MARKETS[t] && MARKETS[t].optional ? ' (nerecomandat)' : ''}</button>`).join('');
-  const def = types.size === DEFAULT_TYPES.length && DEFAULT_TYPES.every(t => types.has(t)) && !minO && !maxO && !leagues.size && kmin === 4;
-  $('#adv-sum').textContent = def ? 'Piețe implicite, toate ligile' : kmin !== 4 && !leagues.size ? 'Semnal ' + kmin + ' din 5' : leagues.size ? 'Ligi: ' + leagues.size + ' selectate' : 'Filtre personalizate';
+  const def = types.size === DEFAULT_TYPES.length && DEFAULT_TYPES.every(t => types.has(t)) && !minO && !maxO && !leagues.size && kmin === 4 && !days.size;
+  $('#adv-sum').textContent = def ? 'Piețe implicite, toate ligile' : days.size && !leagues.size ? days.size + ' zile selectate' : kmin !== 4 && !leagues.size ? 'Semnal ' + kmin + ' din 5' : leagues.size ? 'Ligi: ' + leagues.size + ' selectate' : 'Filtre personalizate';
 }
 $('#modes').addEventListener('click', e => { const b = e.target.closest('.g-mode'); if (!b) return; mode = b.dataset.m; LS.set('gen_mode', mode); renderModes(); });
 $('#types').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const t = b.dataset.t; types.has(t) ? types.delete(t) : types.add(t); LS.set('gen_types', [...types]); renderTypes(); });
 $('#minO').value = minO; $('#maxO').value = maxO;
 $('#minO').addEventListener('input', e => { minO = e.target.value; LS.set('gen_minO', minO); renderTypes(); });
 $('#maxO').addEventListener('input', e => { maxO = e.target.value; LS.set('gen_maxO', maxO); renderTypes(); });
-$('#reset').addEventListener('click', () => { kmin = 4; LS.set('gen_k', 4); renderK(); renderVul(); sub(); leagues = new Set(); LS.set('gen_leagues', []); renderLeagues(); types = new Set(DEFAULT_TYPES); minO = maxO = ''; $('#minO').value = $('#maxO').value = ''; LS.set('gen_types', [...types]); LS.set('gen_minO', ''); LS.set('gen_maxO', ''); renderTypes(); });
+$('#reset').addEventListener('click', () => { days = new Set(); LS.set('gen_days', []); renderDays(); kmin = 4; LS.set('gen_k', 4); renderK(); renderVul(); sub(); leagues = new Set(); LS.set('gen_leagues', []); renderLeagues(); types = new Set(DEFAULT_TYPES); minO = maxO = ''; $('#minO').value = $('#maxO').value = ''; LS.set('gen_types', [...types]); LS.set('gen_minO', ''); LS.set('gen_maxO', ''); renderTypes(); });
 // recalculează semnalele după pragul ales (x din 5); piețele de cornere (model) folosesc x·20%
-const withK = k => DATA.matches.map(m => { const markets = m.markets.map(x => ({ ...x, signal: x.sampleSize ? (x.hitHome >= k && x.hitAway >= k) : x.percentage >= k * 20 })); const signals = markets.filter(x => x.signal).length; return { ...m, markets, signals, vulnerable: signals >= 2 }; });
+const withKAll = k => DATA.matches.map(m => { const markets = m.markets.map(x => ({ ...x, signal: x.sampleSize ? (x.hitHome >= k && x.hitAway >= k) : x.percentage >= k * 20 })); const signals = markets.filter(x => x.signal).length; return { ...m, markets, signals, vulnerable: signals >= 2 }; });
+const withK = k => withKAll(k).filter(m => !days.size || days.has(dayKey(m.kickoff)));
+const dayKey = iso => new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'Europe/Bucharest' });
+const dayLbl = k => { const t = dayKey(new Date()), tm = dayKey(Date.now() + 864e5); const d = new Date(k + 'T12:00:00Z'); const w = d.toLocaleDateString('ro-RO', { weekday: 'short', timeZone: 'UTC' }), dm = d.toLocaleDateString('ro-RO', { day: '2-digit', month: '2-digit', timeZone: 'UTC' }); return (k === t ? 'Azi' : k === tm ? 'Mâine' : w.charAt(0).toUpperCase() + w.slice(1)) + ' ' + dm; };
+function renderDays() {
+  const cnt = {}; for (const m of withKAll(kmin)) if (m.vulnerable && new Date(m.kickoff) > Date.now()) { const k = dayKey(m.kickoff); cnt[k] = (cnt[k] || 0) + 1; }
+  const ks = Object.keys(cnt).sort(); for (const k of [...days]) if (!cnt[k]) days.delete(k);
+  $('#cust-d').innerHTML = ks.length ? `<button type="button" data-d="" aria-pressed="${!days.size}">Toate zilele <small>· ${ks.reduce((a, k) => a + cnt[k], 0)}</small></button>` + ks.map(k => `<button type="button" data-d="${k}" aria-pressed="${days.has(k)}">${dayLbl(k)} <small>· ${cnt[k]} meciuri</small></button>`).join('') : '<span class="g-hint">Zilele apar când există meciuri vulnerabile.</span>';
+}
+$('#cust-d').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const k = b.dataset.d; if (!k) days = new Set(); else days.has(k) ? days.delete(k) : days.add(k); LS.set('gen_days', [...days]); refreshAll(); });
+function refreshAll() { renderDays(); renderK(); renderLeagues(); renderTypes(); renderVul(); renderCust(); sub(); }
 const M = () => withK(kmin);
 function renderK() {
   $('#kmin').innerHTML = [3, 4, 5].map(k => `<button type="button" data-k="${k}" aria-pressed="${k === kmin}">${k} din 5${k === 4 ? ' (implicit)' : ''}</button>`).join('');
   const cnt = k => withK(k).filter(m => m.vulnerable && (!leagues.size || leagues.has(m.league))).length;
   $('#cust-k').innerHTML = [3, 4, 5].map(k => `<button type="button" data-k="${k}" aria-pressed="${k === kmin}">${k} din 5 <small>· ${cnt(k)} meciuri</small></button>`).join('');
 }
-const setK = e => { const b = e.target.closest('button'); if (!b) return; kmin = +b.dataset.k; LS.set('gen_k', kmin); renderK(); renderLeagues(); renderTypes(); renderVul(); renderCust(); sub(); };
+const setK = e => { const b = e.target.closest('button'); if (!b) return; kmin = +b.dataset.k; LS.set('gen_k', kmin); refreshAll(); };
 $('#kmin').addEventListener('click', setK);
 $('#cust-k').addEventListener('click', setK);
 const filters = () => ({ marketTypes: [...types], minLineOdds: minO ? +minO : null, maxLineOdds: maxO ? +maxO : null, leagues: [...leagues] });

@@ -11,7 +11,11 @@ body.gpage::before{content:"";position:fixed;inset:0;pointer-events:none;opacity
 .logo .lt{font:800 18px/1.05 var(--display);font-stretch:125%;font-style:italic;letter-spacing:.01em}
 .side ul{list-style:none;margin:0;padding:0;display:grid;gap:4px}
 .side li a{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:12px;color:var(--dim);text-decoration:none;font-weight:600;font-size:15px;border-left:3px solid transparent}
-.side li a:hover{background:rgba(255,255,255,.05);color:var(--tx)}
+.side li a,.side li button{display:flex;align-items:center;gap:12px;width:100%;padding:11px 12px;border-radius:12px;color:var(--dim);text-decoration:none;font-weight:600;font-size:15px;border:0;border-left:3px solid transparent;background:none;cursor:pointer;text-align:left;font-family:var(--ui)}
+.side li button .n{margin-left:auto;font:700 11px var(--slip);background:rgba(255,255,255,.08);color:var(--tx);border-radius:999px;padding:2px 8px}
+.side li button .n:empty{display:none}
+.side li button[aria-selected=true]{background:var(--panel2);color:var(--ac);border-left-color:var(--ac)}
+.side li a:hover,.side li button:hover{background:rgba(255,255,255,.05);color:var(--tx)}
 .side li a.act{background:var(--panel2);color:var(--ac);border-left-color:var(--ac)}
 .gmain{padding:34px 28px 70px;min-width:0}
 .gen{max-width:760px;margin:0 auto}
@@ -150,3 +154,33 @@ body.gpage .toast{background:var(--ac);color:var(--ac-i)}
 .g-rq a{color:var(--dim);font-size:13px}
 .g-rq a:hover{color:var(--tx)}
 .g-chips button small{opacity:.7;font-weight:400}
+
+/* ---- pagina principală în stilul generatorului ---- */
+.gmain.home{max-width:1180px;width:100%;margin:0 auto}
+.home .head{margin:0 0 22px;padding:22px 24px;border:1px solid var(--ln);border-radius:18px;background:linear-gradient(135deg,rgba(246,226,74,.07),transparent 60%),var(--panel)}
+.home .head h1{font:800 clamp(30px,5vw,46px)/1 var(--display);font-stretch:125%;letter-spacing:-.005em}
+.home .board{gap:8px}
+.home .board div{border-radius:14px;background:var(--panel2);padding:12px 18px}
+.home .board b{font-size:38px}
+.home .board .p{background:var(--ac)}.home .board .p b,.home .board .p span{color:var(--ac-i)}
+.home .board .w{background:rgba(24,201,127,.14)}.home .board .w b{color:var(--won)}.home .board .w span{color:var(--dim)}
+.home .board .l{background:rgba(255,107,74,.14)}.home .board .l b{color:var(--lost)}.home .board .l span{color:var(--dim)}
+.home .bar{background:linear-gradient(var(--bg) 70%,transparent)}
+.home .chips button{background:#0b0f19;border-color:var(--ln);padding:8px 14px;font-size:13px}
+.home .chips button[aria-pressed=true]{border-color:var(--ac);color:var(--ac);background:rgba(246,226,74,.08)}
+.home .search{background:#0b0f19;border-color:var(--ln);color:var(--tx)}
+.home .slip,.home .hero,.home .sg-card,.home .rs-tile{border-radius:16px}
+.home .day h2{font:800 24px var(--display);font-stretch:112%}
+.ticker + .shell .bar{top:38px}
+@media(max-width:820px){.gpage .side:has(#tabs){display:none}.home .head{padding:16px}.gmain.home{padding-bottom:110px}}
+@media (min-width:1100px){
+  body.gpage{padding-left:0}
+  body.gpage .home .bar{position:sticky;left:auto;top:0;bottom:auto;width:auto;flex-direction:row;flex-wrap:wrap;align-items:center;gap:10px 16px;padding:10px 0;background:linear-gradient(var(--bg) 70%,transparent);border-right:0;overflow:visible;margin-bottom:22px}
+  body.gpage .home .bar::before{content:none}
+  body.gpage .home .chips{flex-direction:row;flex-wrap:wrap;gap:8px;padding-top:0;border-top:0}
+  body.gpage .home .chips::before{content:none}
+  body.gpage .home .chips button{border:1px solid var(--ln);border-radius:999px}
+  body.gpage .home .search{order:0;margin-left:auto;flex:0 1 240px;width:auto;border-radius:999px}
+  body.gpage .ticker{margin-left:0;padding-left:12px}
+  body.gpage .ticker + .shell .bar{top:38px}
+}
