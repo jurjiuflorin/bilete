@@ -81,15 +81,16 @@ if (process.argv.includes('--legs')) {
     rowLegs[r.id] = [];
     for (let i = 0; i < sels.length; i++) {
       const mt = /^(?:\d\d\.\d\d )?\d\d:\d\d (.+?): (.+?)(?: \(\d+(?:\.\d+)?(?:, live)?(?: estimat)?\))?$/.exec(sels[i]);
-      let m = mt && ids[i] ? await match(ids[i]) : null; if (m && m.state !== 2) m = null;
+      let m = mt && ids[i] ? await match(ids[i]) : null; const notPlayed = !!(m && m.state === 0 && r.data && (Date.now() - Date.parse(r.data + 'T00:00:00Z')) > 2 * 864e5); if (m && m.state !== 2) m = null;
       if (m && mt) known[mk(mt[1])] = m;
-      rowLegs[r.id].push({ mt, m });
+      rowLegs[r.id].push({ mt, m, notPlayed });
     }
   }
   for (const r of todo) {   // pasul 2: judecă; la selecțiile fără id folosește scorul aceluiași meci din alte bilete
     const st = done(r);
-    legs[r.id] = rowLegs[r.id].map(({ mt, m }) => {
+    legs[r.id] = rowLegs[r.id].map(({ mt, m, notPlayed }) => {
       const o = { res: st === 'câștigat' ? 'won' : null };
+      if (!m && notPlayed && o.res == null) o.res = 'void';   // meci care nu s-a jucat la 2+ zile după data biletului (amânat): nu se mai așteaptă un scor
       if (!m && mt) m = known[mk(mt[1])] || null;
       if (m) { o.sc = m.h + '-' + m.a; if (m.corners != null) o.cor = m.corners; if (st === 'pierdut' && mt) { const v = judge(mt[2], mt[1], m, true); if (v) o.res = v; } }
       return o;
