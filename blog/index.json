@@ -1,5 +1,604 @@
 [
  {
+  "id": "2026-12-07-rezumat",
+  "data": "2026-12-07",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 7 decembrie: 2 câștigate, 2 pierdute, 2 nevalidate",
+  "intro": "Pariul zilei pierdut · Challenge 1.40 câștigat · Cotă 2 câștigat · Cotă 5 pierdut · Cotă 100+ în așteptare · Mega 20+ în așteptare",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Pariul zilei: Kasımpasa – Goztepe Kasımpasa–Goztepe 1-1 (Goztepe peste 1.5 goluri)",
+     "Cotă 5: Sepsi Sfantu Gheorghe – Corvinul Hunedoara Sepsi Sfantu Gheorghe–Corvinul Hunedoara 0-2 (Sepsi Sfantu Gheorghe peste 0.5 goluri); Kasımpasa – Goztepe Kasımpasa–Goztepe 1-1 (Peste 7.5 cornere); Dinamo Bucuresti – Otelul Galati Dinamo Bucuresti–Otelul Galati 3-0 (Peste 8.5 cornere); Alverca – Moreirense Alverca–Moreirense 4-2 (Moreirense peste 0.5 goluri)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 18. 2 bilete nevalidate încă."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "13 bilete câștigate din 25 validate (52%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 2.37,
+    "sansa": 55.6,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "19:00",
+      "meci": "Kasımpasa – Goztepe",
+      "liga": "Süper Lig",
+      "selectie": "Goztepe peste 1.5 goluri",
+      "cota": 2.37,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Kasımpasa dă 2,2 și primește 1,2 goluri pe meci; Goztepe dă 1,9 și primește 1,1.",
+       "Goztepe marchează 1,9 pe meci, iar Kasımpasa primește 1,2.",
+       "Meciuri directe analizate: 5.",
+       "Kasımpasa – Goztepe – Goztepe peste 1.5 goluri: piață fără marjă 39%, formă 50%, H2H 100%; absențe neverificate."
+      ],
+      "p": 56,
+      "pm": 39,
+      "pf": 50,
+      "ph": 100,
+      "val": 13,
+      "rezultat": "Kasımpasa–Goztepe 1-1"
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.45,
+    "sansa": 71.7,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Fiorentina – Cagliari",
+      "liga": "Serie A",
+      "selectie": "Cagliari peste 0.5 goluri",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Fiorentina dă 1,5 și primește 1,8 goluri pe meci; Cagliari dă 0,8 și primește 1,7.",
+       "Cagliari marchează 0,8 pe meci, iar Fiorentina primește 1,8.",
+       "Meciuri directe analizate: 5.",
+       "Fiorentina – Cagliari – Cagliari peste 0.5 goluri: piață fără marjă 64%, formă 75%, H2H 80%; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 64,
+      "pf": 75,
+      "ph": 80,
+      "val": 3,
+      "rezultat": "Fiorentina–Cagliari 3-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.94,
+    "sansa": 54.2,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "19:00",
+      "meci": "Kasımpasa – Goztepe",
+      "liga": "Süper Lig",
+      "selectie": "Peste 1.5",
+      "cota": 1.27,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Kasımpasa dă 2,2 și primește 1,2 goluri pe meci; Goztepe dă 1,9 și primește 1,1.",
+       "Meciurile Kasımpasa au în medie 3,4 goluri, cele ale Goztepe 3,0.",
+       "Meciuri directe analizate: 5.",
+       "Kasımpasa – Goztepe – Peste 1.5: piață fără marjă 74%, formă 85%, H2H 100%; absențe neverificate."
+      ],
+      "p": 84,
+      "pm": 74,
+      "pf": 85,
+      "ph": 100,
+      "val": 5,
+      "rezultat": "Kasımpasa–Goztepe 1-1"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Sevilla – Malaga",
+      "liga": "LaLiga",
+      "selectie": "Peste 1.5",
+      "cota": 1.25,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Sevilla dă 2,4 și primește 1,7 goluri pe meci; Malaga dă 1,4 și primește 1,7.",
+       "Meciurile Sevilla au în medie 4,1 goluri, cele ale Malaga 3,1.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Sevilla – Malaga – Peste 1.5: piață fără marjă 76%, formă 85%; absențe neverificate."
+      ],
+      "p": 80,
+      "pm": 76,
+      "pf": 85,
+      "ph": null,
+      "val": 0,
+      "rezultat": "Sevilla–Malaga 6-1"
+     },
+     {
+      "ora": "22:15",
+      "meci": "Alverca – Moreirense",
+      "liga": "Liga Portugal",
+      "selectie": "Alverca peste 0.5 goluri",
+      "cota": 1.22,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Alverca dă 1,3 și primește 0,9 goluri pe meci; Moreirense dă 1,0 și primește 1,5.",
+       "Alverca marchează 1,3 pe meci, iar Moreirense primește 1,5.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Alverca – Moreirense – Alverca peste 0.5 goluri: piață fără marjă 76%, formă 85%; absențe neverificate."
+      ],
+      "p": 81,
+      "pm": 76,
+      "pf": 85,
+      "ph": null,
+      "val": -1,
+      "rezultat": "Alverca–Moreirense 4-2"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.74,
+    "sansa": 18.7,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Sepsi Sfantu Gheorghe – Corvinul Hunedoara",
+      "liga": "SuperLiga",
+      "selectie": "Sepsi Sfantu Gheorghe peste 0.5 goluri",
+      "cota": 1.41,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Sepsi Sfantu Gheorghe dă 0,9 și primește 1,7 goluri pe meci; Corvinul Hunedoara dă 1,5 și primește 0,9.",
+       "Sepsi Sfantu Gheorghe marchează 0,9 pe meci, iar Corvinul Hunedoara primește 0,9.",
+       "Meciuri directe analizate: 5.",
+       "Sepsi Sfantu Gheorghe – Corvinul Hunedoara – Sepsi Sfantu Gheorghe peste 0.5 goluri: piață fără marjă 66%, formă 65%, H2H 60%; absențe neverificate."
+      ],
+      "p": 64,
+      "pm": 66,
+      "pf": 65,
+      "ph": 60,
+      "val": -7,
+      "rezultat": "Sepsi Sfantu Gheorghe–Corvinul Hunedoara 0-2"
+     },
+     {
+      "ora": "19:00",
+      "meci": "Kasımpasa – Goztepe",
+      "liga": "Süper Lig",
+      "selectie": "Peste 7.5 cornere",
+      "cota": 1.41,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 9,4 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Kasımpasa – Goztepe – Peste 7.5 cornere: piață fără marjă 65%, formă 72%; absențe neverificate."
+      ],
+      "p": 69,
+      "pm": 65,
+      "pf": 72,
+      "ph": null,
+      "val": -2,
+      "rezultat": "Kasımpasa–Goztepe 1-1"
+     },
+     {
+      "ora": "20:00",
+      "meci": "Dinamo Bucuresti – Otelul Galati",
+      "liga": "SuperLiga",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.52,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,8 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Dinamo Bucuresti – Otelul Galati – Peste 8.5 cornere: piață fără marjă 61%, formă 75%; absențe neverificate."
+      ],
+      "p": 68,
+      "pm": 61,
+      "pf": 75,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Dinamo Bucuresti–Otelul Galati 3-0"
+     },
+     {
+      "ora": "22:15",
+      "meci": "Alverca – Moreirense",
+      "liga": "Liga Portugal",
+      "selectie": "Moreirense peste 0.5 goluri",
+      "cota": 1.57,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Alverca dă 1,3 și primește 0,9 goluri pe meci; Moreirense dă 1,0 și primește 1,5.",
+       "Moreirense marchează 1,0 pe meci, iar Alverca primește 0,9.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Alverca – Moreirense – Moreirense peste 0.5 goluri: piață fără marjă 59%, formă 65%; absențe neverificate."
+      ],
+      "p": 62,
+      "pm": 59,
+      "pf": 65,
+      "ph": null,
+      "val": -2,
+      "rezultat": "Alverca–Moreirense 4-2"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 100+",
+    "cota": 121.71,
+    "sansa": 0.5,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Cordoba – Las Palmas",
+      "selectie": "Cordoba câștigă",
+      "cota": 1.76,
+      "linii": [
+       "Cordoba – Las Palmas – Cordoba câștigă: cotă 1.76, probabilitate estimată 53% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "Dinamo Bucuresti – Otelul Galati",
+      "liga": "SuperLiga",
+      "selectie": "Dinamo câștigă",
+      "cota": 1.54,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Dinamo Bucuresti dă 1,9 și primește 1,3 goluri pe meci; Otelul Galati dă 1,2 și primește 1,8.",
+       "Diferența de goluri pe meci: Dinamo Bucuresti 0,6, Otelul Galati -0,6.",
+       "Meciuri directe analizate: 5.",
+       "Dinamo Bucuresti – Otelul Galati – Dinamo câștigă: cotă 1.54, probabilitate estimată 62% (Dinamo a recuperat jucători de bază, dar a avut multe absențe; Otelul are apărare solidă (3 goluri primite în 8 etape într-un sezon anterior))."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "Wisla Plock – Slask Wroclaw",
+      "selectie": "Wisla Plock câștigă",
+      "cota": 1.92,
+      "linii": [
+       "Wisla Plock – Slask Wroclaw – Wisla Plock câștigă: cotă 1.92, probabilitate estimată 48% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Fiorentina – Cagliari",
+      "liga": "Serie A",
+      "selectie": "Fiorentina câștigă",
+      "cota": 1.73,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Fiorentina dă 1,5 și primește 1,8 goluri pe meci; Cagliari dă 0,8 și primește 1,7.",
+       "Diferența de goluri pe meci: Fiorentina -0,3, Cagliari -0,9.",
+       "Meciuri directe analizate: 5.",
+       "Fiorentina – Cagliari – Fiorentina câștigă: cotă 1.73, probabilitate estimată 55% (model extern 55.6% Fiorentina)."
+      ],
+      "p": 50,
+      "pm": 54,
+      "pf": 40,
+      "ph": 60,
+      "val": -8
+     },
+     {
+      "ora": "22:00",
+      "meci": "Sevilla – Malaga",
+      "liga": "LaLiga",
+      "selectie": "Sevilla câștigă",
+      "cota": 1.46,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Sevilla dă 2,4 și primește 1,7 goluri pe meci; Malaga dă 1,4 și primește 1,7.",
+       "Diferența de goluri pe meci: Sevilla 0,7, Malaga -0,3.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Sevilla – Malaga – Sevilla câștigă: cotă 1.46, probabilitate estimată 70% (Malaga 0 victorii în 14 meciuri (5E, 9î), 1V-2E-7î în ultimele 10; Sevilla 4V în ultimele 5 H2H)."
+      ],
+      "p": 57,
+      "pm": 64,
+      "pf": 50,
+      "ph": null,
+      "val": -11
+     },
+     {
+      "ora": "18:15",
+      "meci": "Ascoli Calcio – Juve Stabia",
+      "selectie": "Ascoli câștigă",
+      "cota": 1.75,
+      "linii": [
+       "Ascoli Calcio – Juve Stabia – Ascoli câștigă: cotă 1.75, probabilitate estimată 54% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "West Bromwich Albion – Cardiff City",
+      "liga": "Championship",
+      "selectie": "West Bromwich câștigă",
+      "cota": 1.67,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): West Bromwich Albion dă 2,1 și primește 0,9 goluri pe meci; Cardiff City dă 2,0 și primește 2,4.",
+       "Diferența de goluri pe meci: West Bromwich Albion 1,2, Cardiff City -0,4.",
+       "Meciuri directe analizate: 5.",
+       "West Bromwich Albion – Cardiff City – West Bromwich câștigă: cotă 1.67, probabilitate estimată 56% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Wrexham – Charlton Athletic",
+      "liga": "Championship",
+      "selectie": "Wrexham câștigă",
+      "cota": 1.78,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Wrexham dă 1,2 și primește 0,9 goluri pe meci; Charlton Athletic dă 1,2 și primește 1,6.",
+       "Diferența de goluri pe meci: Wrexham 0,3, Charlton Athletic -0,4.",
+       "Meciuri directe analizate: 4.",
+       "Wrexham – Charlton Athletic – Wrexham câștigă: cotă 1.78, probabilitate estimată 53% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ],
+      "p": 56,
+      "pm": 53,
+      "pf": 50,
+      "ph": 75,
+      "val": 0
+     },
+     {
+      "ora": "22:00",
+      "meci": "Napoli – Club Brugge",
+      "liga": "Liga Campionilor",
+      "selectie": "Napoli câștigă",
+      "cota": 1.78,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Napoli dă 1,6 și primește 1,7 goluri pe meci; Club Brugge dă 2,1 și primește 1,5.",
+       "Diferența de goluri pe meci: Napoli -0,1, Club Brugge 0,6.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Napoli – Club Brugge – Napoli câștigă: cotă 1.78, probabilitate estimată 53% (model extern 54.7% Napoli)."
+      ],
+      "p": 42,
+      "pm": 53,
+      "pf": 30,
+      "ph": null,
+      "val": -14
+     }
+    ]
+   },
+   {
+    "tip": "Mega 20+",
+    "cota": 4894.21,
+    "sansa": 0,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "19:00",
+      "meci": "Esenler Erokspor – Pendikspor",
+      "selectie": "Esenler Erokspor câștigă",
+      "cota": 1.6,
+      "linii": [
+       "Esenler Erokspor – Pendikspor – Esenler Erokspor câștigă: cotă 1.60, probabilitate estimată 57% (Esenler 1.60 / X 4.00 / 2 4.65; formă neverificată)."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Cordoba – Las Palmas",
+      "selectie": "Cordoba câștigă",
+      "cota": 1.76,
+      "linii": [
+       "Cordoba – Las Palmas – Cordoba câștigă: cotă 1.76, probabilitate estimată 53% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "Dinamo Bucuresti – Otelul Galati",
+      "liga": "SuperLiga",
+      "selectie": "Dinamo câștigă",
+      "cota": 1.54,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Dinamo Bucuresti dă 1,9 și primește 1,3 goluri pe meci; Otelul Galati dă 1,2 și primește 1,8.",
+       "Diferența de goluri pe meci: Dinamo Bucuresti 0,6, Otelul Galati -0,6.",
+       "Meciuri directe analizate: 5.",
+       "Dinamo Bucuresti – Otelul Galati – Dinamo câștigă: cotă 1.54, probabilitate estimată 62% (Dinamo a recuperat jucători de bază, dar a avut multe absențe; Otelul are apărare solidă (3 goluri primite în 8 etape într-un sezon anterior))."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "Wisla Plock – Slask Wroclaw",
+      "selectie": "Wisla Plock câștigă",
+      "cota": 1.92,
+      "linii": [
+       "Wisla Plock – Slask Wroclaw – Wisla Plock câștigă: cotă 1.92, probabilitate estimată 48% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "20:15",
+      "meci": "Al Hilal – Al Ain",
+      "selectie": "Al Hilal câștigă",
+      "cota": 1.37,
+      "linii": [
+       "Al Hilal – Al Ain – Al Hilal câștigă: cotă 1.37, probabilitate estimată 67% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "20:15",
+      "meci": "Al Sadd Doha – Al Quwa Al Jawiya",
+      "selectie": "Al Sadd câștigă",
+      "cota": 1.35,
+      "linii": [
+       "Al Sadd Doha – Al Quwa Al Jawiya – Al Sadd câștigă: cotă 1.35, probabilitate estimată 68% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Fiorentina – Cagliari",
+      "liga": "Serie A",
+      "selectie": "Fiorentina câștigă",
+      "cota": 1.73,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Fiorentina dă 1,5 și primește 1,8 goluri pe meci; Cagliari dă 0,8 și primește 1,7.",
+       "Diferența de goluri pe meci: Fiorentina -0,3, Cagliari -0,9.",
+       "Meciuri directe analizate: 5.",
+       "Fiorentina – Cagliari – Fiorentina câștigă: cotă 1.73, probabilitate estimată 55% (model extern 55.6% Fiorentina)."
+      ],
+      "p": 50,
+      "pm": 54,
+      "pf": 40,
+      "ph": 60,
+      "val": -8
+     },
+     {
+      "ora": "22:00",
+      "meci": "Sevilla – Malaga",
+      "liga": "LaLiga",
+      "selectie": "Sevilla câștigă",
+      "cota": 1.46,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Sevilla dă 2,4 și primește 1,7 goluri pe meci; Malaga dă 1,4 și primește 1,7.",
+       "Diferența de goluri pe meci: Sevilla 0,7, Malaga -0,3.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Sevilla – Malaga – Sevilla câștigă: cotă 1.46, probabilitate estimată 70% (Malaga 0 victorii în 14 meciuri (5E, 9î), 1V-2E-7î în ultimele 10; Sevilla 4V în ultimele 5 H2H)."
+      ],
+      "p": 57,
+      "pm": 64,
+      "pf": 50,
+      "ph": null,
+      "val": -11
+     },
+     {
+      "ora": "13:30",
+      "meci": "Benevento – Padova",
+      "selectie": "Benevento câștigă",
+      "cota": 1.46,
+      "linii": [
+       "Benevento – Padova – Benevento câștigă: cotă 1.46, probabilitate estimată 64% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "18:15",
+      "meci": "Ascoli Calcio – Juve Stabia",
+      "selectie": "Ascoli câștigă",
+      "cota": 1.75,
+      "linii": [
+       "Ascoli Calcio – Juve Stabia – Ascoli câștigă: cotă 1.75, probabilitate estimată 54% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "19:45",
+      "meci": "Villarreal – Sabah Baku",
+      "liga": "Liga Campionilor",
+      "selectie": "Villarreal peste 2.5 goluri echipă",
+      "cota": 1.52,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Villarreal dă 1,9 și primește 1,4 goluri pe meci; Sabah Baku dă 1,6 și primește 1,7.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Villarreal – Sabah Baku – Villarreal peste 2.5 goluri echipă: cotă 1.52, probabilitate estimată 62% (Villarreal 3-1 cu Real Sociedad; model extern 82.3% victorie; probabilitate estimată)."
+      ]
+     },
+     {
+      "ora": "20:15",
+      "meci": "Al Ahli – Shabab Al Ahli",
+      "selectie": "Al Ahli câștigă",
+      "cota": 1.58,
+      "linii": [
+       "Al Ahli – Shabab Al Ahli – Al Ahli câștigă: cotă 1.58, probabilitate estimată 59% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "West Bromwich Albion – Cardiff City",
+      "liga": "Championship",
+      "selectie": "West Bromwich câștigă",
+      "cota": 1.67,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): West Bromwich Albion dă 2,1 și primește 0,9 goluri pe meci; Cardiff City dă 2,0 și primește 2,4.",
+       "Diferența de goluri pe meci: West Bromwich Albion 1,2, Cardiff City -0,4.",
+       "Meciuri directe analizate: 5.",
+       "West Bromwich Albion – Cardiff City – West Bromwich câștigă: cotă 1.67, probabilitate estimată 56% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Swansea City – Bolton Wanderers",
+      "liga": "Championship",
+      "selectie": "Swansea câștigă",
+      "cota": 1.7,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Swansea City dă 1,7 și primește 1,7 goluri pe meci; Bolton Wanderers dă 1,7 și primește 1,9.",
+       "Diferența de goluri pe meci: Swansea City 0,0, Bolton Wanderers -0,2.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Swansea City – Bolton Wanderers – Swansea câștigă: cotă 1.70, probabilitate estimată 55% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Wrexham – Charlton Athletic",
+      "liga": "Championship",
+      "selectie": "Wrexham câștigă",
+      "cota": 1.78,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Wrexham dă 1,2 și primește 0,9 goluri pe meci; Charlton Athletic dă 1,2 și primește 1,6.",
+       "Diferența de goluri pe meci: Wrexham 0,3, Charlton Athletic -0,4.",
+       "Meciuri directe analizate: 4.",
+       "Wrexham – Charlton Athletic – Wrexham câștigă: cotă 1.78, probabilitate estimată 53% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ],
+      "p": 56,
+      "pm": 53,
+      "pf": 50,
+      "ph": 75,
+      "val": 0
+     },
+     {
+      "ora": "22:00",
+      "meci": "Birmingham City – Watford",
+      "liga": "Championship",
+      "selectie": "Birmingham câștigă",
+      "cota": 1.53,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Birmingham City dă 2,0 și primește 1,0 goluri pe meci; Watford dă 0,7 și primește 1,6.",
+       "Diferența de goluri pe meci: Birmingham City 1,0, Watford -0,9.",
+       "Meciuri directe analizate: 5.",
+       "Birmingham City – Watford – Birmingham câștigă: cotă 1.53, probabilitate estimată 62% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "AS Roma – Sporting Lisabona",
+      "liga": "Liga Campionilor",
+      "selectie": "AS Roma câștigă",
+      "cota": 1.49,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): AS Roma dă 3,2 și primește 1,4 goluri pe meci; Sporting Lisabona dă 1,8 și primește 1,2.",
+       "Diferența de goluri pe meci: AS Roma 1,8, Sporting Lisabona 0,6.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "AS Roma – Sporting Lisabona – AS Roma câștigă: cotă 1.49, probabilitate estimată 64% (Roma 5 puncte din 5 în Liga Campionilor, dar 3 victorii în ultimele meciuri de Serie A (5-1 Parma, 5-2 Udinese); fără absențe raportate)."
+      ],
+      "p": 54,
+      "pm": 63,
+      "pf": 45,
+      "ph": null,
+      "val": -13
+     },
+     {
+      "ora": "22:00",
+      "meci": "Napoli – Club Brugge",
+      "liga": "Liga Campionilor",
+      "selectie": "Napoli câștigă",
+      "cota": 1.78,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Napoli dă 1,6 și primește 1,7 goluri pe meci; Club Brugge dă 2,1 și primește 1,5.",
+       "Diferența de goluri pe meci: Napoli -0,1, Club Brugge 0,6.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Napoli – Club Brugge – Napoli câștigă: cotă 1.78, probabilitate estimată 53% (model extern 54.7% Napoli)."
+      ],
+      "p": 42,
+      "pm": 53,
+      "pf": 30,
+      "ph": null,
+      "val": -14
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-07-bilete",
   "data": "2026-12-07",
   "tip": "bilete",
