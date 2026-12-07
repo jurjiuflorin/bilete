@@ -1,5 +1,287 @@
 [
  {
+  "id": "2026-12-07-bilete",
+  "data": "2026-12-07",
+  "tip": "bilete",
+  "titlu": "Biletele zilei de 7 decembrie: 2 bilete, 27 evenimente analizate",
+  "intro": "Cotă 100+ 121,71 · Mega 20+ 4.894,21",
+  "sectiuni": [
+   {
+    "h": "Cum citești analiza",
+    "p": [
+     "Pentru fiecare eveniment vezi trei numere: ce spune piața (cota fără marja casei), ce spune forma pe ultimele 10 meciuri ale ambelor echipe și ce spun meciurile directe (H2H). Estimarea finală e 40% piață, 40% formă și 20% H2H, iar „valoarea” e diferența dintre estimare și probabilitatea din cotă. Cotă 2 are prioritate la alegere, iar meciurile se repetă cât mai puțin între bilete."
+    ]
+   },
+   {
+    "h": "Ce trebuie verificat",
+    "p": [
+     "Absențele nu sunt verificate. Estimările sunt statistice, nu garanții, iar cotele se pot mișca până la meci. Pune doar o miză mică."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Cotă 100+",
+    "cota": 121.71,
+    "sansa": 0.5,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Cordoba – Las Palmas",
+      "selectie": "Cordoba câștigă",
+      "cota": 1.76,
+      "linii": [
+       "Cordoba – Las Palmas – Cordoba câștigă: cotă 1.76, probabilitate estimată 53% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "Dinamo Bucuresti – Otelul Galati",
+      "selectie": "Dinamo câștigă",
+      "cota": 1.54,
+      "linii": [
+       "Dinamo Bucuresti – Otelul Galati – Dinamo câștigă: cotă 1.54, probabilitate estimată 62% (Dinamo a recuperat jucători de bază, dar a avut multe absențe; Otelul are apărare solidă (3 goluri primite în 8 etape într-un sezon anterior))."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "Wisla Plock – Slask Wroclaw",
+      "selectie": "Wisla Plock câștigă",
+      "cota": 1.92,
+      "linii": [
+       "Wisla Plock – Slask Wroclaw – Wisla Plock câștigă: cotă 1.92, probabilitate estimată 48% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Fiorentina – Cagliari",
+      "selectie": "Fiorentina câștigă",
+      "cota": 1.73,
+      "linii": [
+       "Fiorentina – Cagliari – Fiorentina câștigă: cotă 1.73, probabilitate estimată 55% (model extern 55.6% Fiorentina)."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "Sevilla – Malaga",
+      "selectie": "Sevilla câștigă",
+      "cota": 1.46,
+      "linii": [
+       "Sevilla – Malaga – Sevilla câștigă: cotă 1.46, probabilitate estimată 70% (Malaga 0 victorii în 14 meciuri (5E, 9î), 1V-2E-7î în ultimele 10; Sevilla 4V în ultimele 5 H2H)."
+      ]
+     },
+     {
+      "ora": "18:15",
+      "meci": "Ascoli Calcio – Juve Stabia",
+      "selectie": "Ascoli câștigă",
+      "cota": 1.75,
+      "linii": [
+       "Ascoli Calcio – Juve Stabia – Ascoli câștigă: cotă 1.75, probabilitate estimată 54% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "West Bromwich Albion – Cardiff City",
+      "selectie": "West Bromwich câștigă",
+      "cota": 1.67,
+      "linii": [
+       "West Bromwich Albion – Cardiff City – West Bromwich câștigă: cotă 1.67, probabilitate estimată 56% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Wrexham – Charlton Athletic",
+      "selectie": "Wrexham câștigă",
+      "cota": 1.78,
+      "linii": [
+       "Wrexham – Charlton Athletic – Wrexham câștigă: cotă 1.78, probabilitate estimată 53% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "Napoli – Club Brugge",
+      "selectie": "Napoli câștigă",
+      "cota": 1.78,
+      "linii": [
+       "Napoli – Club Brugge – Napoli câștigă: cotă 1.78, probabilitate estimată 53% (model extern 54.7% Napoli)."
+      ]
+     }
+    ]
+   },
+   {
+    "tip": "Mega 20+",
+    "cota": 4894.21,
+    "sansa": 0,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "19:00",
+      "meci": "Esenler Erokspor – Pendikspor",
+      "selectie": "Esenler Erokspor câștigă",
+      "cota": 1.6,
+      "linii": [
+       "Esenler Erokspor – Pendikspor – Esenler Erokspor câștigă: cotă 1.60, probabilitate estimată 57% (Esenler 1.60 / X 4.00 / 2 4.65; formă neverificată)."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Cordoba – Las Palmas",
+      "selectie": "Cordoba câștigă",
+      "cota": 1.76,
+      "linii": [
+       "Cordoba – Las Palmas – Cordoba câștigă: cotă 1.76, probabilitate estimată 53% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "Dinamo Bucuresti – Otelul Galati",
+      "selectie": "Dinamo câștigă",
+      "cota": 1.54,
+      "linii": [
+       "Dinamo Bucuresti – Otelul Galati – Dinamo câștigă: cotă 1.54, probabilitate estimată 62% (Dinamo a recuperat jucători de bază, dar a avut multe absențe; Otelul are apărare solidă (3 goluri primite în 8 etape într-un sezon anterior))."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "Wisla Plock – Slask Wroclaw",
+      "selectie": "Wisla Plock câștigă",
+      "cota": 1.92,
+      "linii": [
+       "Wisla Plock – Slask Wroclaw – Wisla Plock câștigă: cotă 1.92, probabilitate estimată 48% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "20:15",
+      "meci": "Al Hilal – Al Ain",
+      "selectie": "Al Hilal câștigă",
+      "cota": 1.37,
+      "linii": [
+       "Al Hilal – Al Ain – Al Hilal câștigă: cotă 1.37, probabilitate estimată 67% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "20:15",
+      "meci": "Al Sadd Doha – Al Quwa Al Jawiya",
+      "selectie": "Al Sadd câștigă",
+      "cota": 1.35,
+      "linii": [
+       "Al Sadd Doha – Al Quwa Al Jawiya – Al Sadd câștigă: cotă 1.35, probabilitate estimată 68% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Fiorentina – Cagliari",
+      "selectie": "Fiorentina câștigă",
+      "cota": 1.73,
+      "linii": [
+       "Fiorentina – Cagliari – Fiorentina câștigă: cotă 1.73, probabilitate estimată 55% (model extern 55.6% Fiorentina)."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "Sevilla – Malaga",
+      "selectie": "Sevilla câștigă",
+      "cota": 1.46,
+      "linii": [
+       "Sevilla – Malaga – Sevilla câștigă: cotă 1.46, probabilitate estimată 70% (Malaga 0 victorii în 14 meciuri (5E, 9î), 1V-2E-7î în ultimele 10; Sevilla 4V în ultimele 5 H2H)."
+      ]
+     },
+     {
+      "ora": "13:30",
+      "meci": "Benevento – Padova",
+      "selectie": "Benevento câștigă",
+      "cota": 1.46,
+      "linii": [
+       "Benevento – Padova – Benevento câștigă: cotă 1.46, probabilitate estimată 64% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "18:15",
+      "meci": "Ascoli Calcio – Juve Stabia",
+      "selectie": "Ascoli câștigă",
+      "cota": 1.75,
+      "linii": [
+       "Ascoli Calcio – Juve Stabia – Ascoli câștigă: cotă 1.75, probabilitate estimată 54% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "19:45",
+      "meci": "Villarreal – Sabah Baku",
+      "selectie": "Villarreal peste 2.5 goluri echipă",
+      "cota": 1.52,
+      "linii": [
+       "Villarreal – Sabah Baku – Villarreal peste 2.5 goluri echipă: cotă 1.52, probabilitate estimată 62% (Villarreal 3-1 cu Real Sociedad; model extern 82.3% victorie; probabilitate estimată)."
+      ]
+     },
+     {
+      "ora": "20:15",
+      "meci": "Al Ahli – Shabab Al Ahli",
+      "selectie": "Al Ahli câștigă",
+      "cota": 1.58,
+      "linii": [
+       "Al Ahli – Shabab Al Ahli – Al Ahli câștigă: cotă 1.58, probabilitate estimată 59% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "West Bromwich Albion – Cardiff City",
+      "selectie": "West Bromwich câștigă",
+      "cota": 1.67,
+      "linii": [
+       "West Bromwich Albion – Cardiff City – West Bromwich câștigă: cotă 1.67, probabilitate estimată 56% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Swansea City – Bolton Wanderers",
+      "selectie": "Swansea câștigă",
+      "cota": 1.7,
+      "linii": [
+       "Swansea City – Bolton Wanderers – Swansea câștigă: cotă 1.70, probabilitate estimată 55% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Wrexham – Charlton Athletic",
+      "selectie": "Wrexham câștigă",
+      "cota": 1.78,
+      "linii": [
+       "Wrexham – Charlton Athletic – Wrexham câștigă: cotă 1.78, probabilitate estimată 53% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "Birmingham City – Watford",
+      "selectie": "Birmingham câștigă",
+      "cota": 1.53,
+      "linii": [
+       "Birmingham City – Watford – Birmingham câștigă: cotă 1.53, probabilitate estimată 62% (piață fără marjă; formă/H2H și absențe neverificate în feed – estimat din piață)."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "AS Roma – Sporting Lisabona",
+      "selectie": "AS Roma câștigă",
+      "cota": 1.49,
+      "linii": [
+       "AS Roma – Sporting Lisabona – AS Roma câștigă: cotă 1.49, probabilitate estimată 64% (Roma 5 puncte din 5 în Liga Campionilor, dar 3 victorii în ultimele meciuri de Serie A (5-1 Parma, 5-2 Udinese); fără absențe raportate)."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "Napoli – Club Brugge",
+      "selectie": "Napoli câștigă",
+      "cota": 1.78,
+      "linii": [
+       "Napoli – Club Brugge – Napoli câștigă: cotă 1.78, probabilitate estimată 53% (model extern 54.7% Napoli)."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-06-rezumat",
   "data": "2026-12-06",
   "tip": "rezumat",
