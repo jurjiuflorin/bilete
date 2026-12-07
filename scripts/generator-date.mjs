@@ -38,7 +38,7 @@ const LEAGUES = [
 const EVITA = /tottenham|spurs|man(chester|\.)?\s*(united|utd)/i;
 const nrm = x => (x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const dayKey = d => new Intl.DateTimeFormat('sv-SE', { timeZone: 'Europe/Bucharest' }).format(d);
-const getJ = async u => { for (let i = 0; i < 3; i++) { try { const r = await fetch(u, { headers: { 'user-agent': 'Mozilla/5.0', accept: 'application/json' } }); if (r.ok) return await r.json(); console.log('HTTP', r.status, u.slice(0, 90)); } catch (e) { console.log('ERR', String(e).slice(0, 80)); } await new Promise(r => setTimeout(r, 800 * (i + 1))); } return {}; };
+const getJ = async u => { for (let i = 0; i < 3; i++) { try { const r = await fetch(u, { headers: { 'user-agent': 'Mozilla/5.0', accept: 'application/json' } }); if (r.ok) return await r.json(); console.log('HTTP', r.status, u.slice(0, 90)); } catch (e) { console.log('ERR', String(e).slice(0, 80)); } await new Promise(r => setTimeout(r, 2000 * (i + 1))); } return {}; };
 async function pool(items, n, fn) { const out = []; let i = 0; await Promise.all(Array.from({ length: Math.min(n, items.length) }, async () => { while (i < items.length) { const k = i++; try { out[k] = await fn(items[k]); } catch (e) { console.log('E', String(e).slice(0, 100)); } } })); return out; }
 const readJ = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch (e) { return d; } };
 
@@ -69,7 +69,7 @@ console.log('evenimente', (ev.events || []).length, 'meciuri în ligile alese', 
 
 // ---- 2. statistici + cote (DataProvider.form / odds) ----
 const price = (mk, name, o) => { const m = (mk || []).find(x => x.name === name); const x = m && (m.odds || []).find(y => y.name === o); return x && x.price ? x.price : null; };
-const res = await pool(list, 5, async m => {
+const analyze = async m => {
   const [st, bb] = await Promise.all([getJ(SA + m.id), getJ(BB + m.id)]);
   const t1 = st.team1 && st.team1.id, t2 = st.team2 && st.team2.id; if (!t1 || !t2) return null;
   const mk = bb.markets || []; if (!mk.length) return null;
@@ -87,7 +87,11 @@ const res = await pool(list, 5, async m => {
   if (!a) return null;
   const lite = L => L.map(x => ({ opp: x.opp, home: x.home, ft: x.ft, ht: x.ht }));
   return { ...a, last5: { home: lite(homeLast), away: lite(awayLast) } };
-});
+};
+const res = await pool(list, 3, analyze);
+// a doua trecere, mai lent, doar pentru meciurile la care cotele nu s-au putut citi (limitare de ritm din partea serverului)
+const failed = list.filter((m, k) => !res[k]).sort((a, b) => a.when - b.when).slice(0, 60);
+if (failed.length) { console.log('a doua trecere pentru', failed.length, 'meciuri'); await new Promise(r => setTimeout(r, 20000)); const r2 = await pool(failed, 1, async m => { await new Promise(r => setTimeout(r, 1200)); return analyze(m); }); failed.forEach((m, k) => { if (r2[k]) res[list.indexOf(m)] = r2[k]; }); }
 const matches = res.filter(Boolean).filter(m => m.markets.some(x => x.sampleSize ? Math.min(x.hitHome, x.hitAway) >= 3 : x.percentage >= 60)).sort((a, b) => (b.signals - a.signals) || (new Date(a.kickoff) - new Date(b.kickoff)));
 fs.writeFileSync('generator/azi.json', JSON.stringify({ generatedAt: now.toISOString(), day: key, analyzed: res.filter(Boolean).length, defaultTypes: DEFAULT_TYPES, matches }) + '\n');
 console.log('analizate', res.filter(Boolean).length, 'păstrate (≥3/5 la o piață)', matches.length, 'vulnerabile', matches.filter(m => m.vulnerable).length);
