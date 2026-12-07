@@ -66,9 +66,13 @@ const dayKey = iso => new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'Eur
 const dayLbl = k => { const t = dayKey(new Date()), tm = dayKey(Date.now() + 864e5); const d = new Date(k + 'T12:00:00Z'); const w = d.toLocaleDateString('ro-RO', { weekday: 'short', timeZone: 'UTC' }), dm = d.toLocaleDateString('ro-RO', { day: '2-digit', month: '2-digit', timeZone: 'UTC' }); return (k === t ? 'Azi' : k === tm ? 'Mâine' : w.charAt(0).toUpperCase() + w.slice(1)) + ' ' + dm; };
 function renderDays() {
   const cnt = {}; for (const m of withKAll(kmin)) if (m.vulnerable && new Date(m.kickoff) > Date.now()) { const k = dayKey(m.kickoff); cnt[k] = (cnt[k] || 0) + 1; }
-  const ks = Object.keys(cnt).sort(); for (const k of [...days]) if (!cnt[k]) days.delete(k);
+  const ks = Object.keys(cnt).sort(); window.__dayCnt = cnt; for (const k of [...days]) if (!cnt[k]) days.delete(k);
+  const t0 = Date.now(), within = n => ks.filter(k => { const diff = Math.round((new Date(k + 'T12:00:00Z') - new Date(dayKey(t0) + 'T12:00:00Z')) / 864e5); return diff >= 0 && diff < n; });
+  const same = a => a.length && a.length === days.size && a.every(k => days.has(k));
+  $('#cust-dn').innerHTML = ks.length ? [1, 2, 3, 5, 7].map(n => { const a = within(n); return a.length ? `<button type="button" data-n="${n}" aria-pressed="${same(a)}">${n === 1 ? 'Azi' : 'Următoarele ' + n + ' zile'} <small>· ${a.reduce((x, k) => x + cnt[k], 0)}</small></button>` : ''; }).join('') : '';
   $('#cust-d').innerHTML = ks.length ? `<button type="button" data-d="" aria-pressed="${!days.size}">Toate zilele <small>· ${ks.reduce((a, k) => a + cnt[k], 0)}</small></button>` + ks.map(k => `<button type="button" data-d="${k}" aria-pressed="${days.has(k)}">${dayLbl(k)} <small>· ${cnt[k]} meciuri</small></button>`).join('') : '<span class="g-hint">Zilele apar când există meciuri vulnerabile.</span>';
 }
+$('#cust-dn').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const n = +b.dataset.n, t = dayKey(Date.now()); days = new Set(Object.keys(window.__dayCnt || {}).filter(k => Math.round((new Date(k + 'T12:00:00Z') - new Date(t + 'T12:00:00Z')) / 864e5) < n)); LS.set('gen_days', [...days]); refreshAll(); });
 $('#cust-d').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const k = b.dataset.d; if (!k) days = new Set(); else days.has(k) ? days.delete(k) : days.add(k); LS.set('gen_days', [...days]); refreshAll(); });
 function refreshAll() { renderDays(); renderK(); renderLeagues(); renderTypes(); renderVul(); renderCust(); sub(); }
 const M = () => withK(kmin);
