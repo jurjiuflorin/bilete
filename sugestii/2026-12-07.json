@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-07",
+ "salvat": "2026-12-07T10:24:22.049Z",
+ "n": 9,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14889053,
+    "meci": "Alverca – Moreirense",
+    "when": "2026-12-07T20:15:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.38,
+    "p": 0.72,
+    "why": "Alverca dă 1,3 și primește 1,3 goluri pe meci; Moreirense dă 1,1 și primește 1,7."
+   },
+   {
+    "id": 15878324,
+    "meci": "Viborg – Sonderjyske",
+    "when": "2026-12-07T18:00:00.000Z",
+    "liga": "Superliga (Danemarca)",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.44,
+    "p": 0.627,
+    "why": "Viborg dă 1,6 și primește 0,9 goluri pe meci; Sonderjyske dă 1,3 și primește 2,3."
+   },
+   {
+    "id": 14873532,
+    "meci": "Venezia – Sassuolo",
+    "when": "2026-12-07T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.87,
+    "p": 0.575,
+    "why": "Venezia dă 0,6 și primește 1,9 goluri pe meci; Sassuolo dă 1,2 și primește 2,4."
+   },
+   {
+    "id": 14873524,
+    "meci": "Fiorentina – Cagliari",
+    "when": "2026-12-07T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.75,
+    "p": 0.561,
+    "why": "Fiorentina dă 1,3 și primește 2,2 goluri pe meci; Cagliari dă 0,8 și primește 1,4."
+   },
+   {
+    "id": 16063401,
+    "meci": "Hibernian – Rangers",
+    "when": "2026-12-07T20:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.62,
+    "p": 0.556,
+    "why": "Hibernian dă 1,2 și primește 1,6 goluri pe meci; Rangers dă 1,9 și primește 0,8."
+   }
+  ],
+  "gg": [
+   {
+    "id": 14873532,
+    "meci": "Venezia – Sassuolo",
+    "when": "2026-12-07T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "GG (ambele marchează)",
+    "od": 1.68,
+    "p": 0.607,
+    "why": "Venezia marchează 0,6 și primește 1,9 pe meci; Sassuolo marchează 1,2 și primește 2,4."
+   },
+   {
+    "id": 14889066,
+    "meci": "Kasımpasa – Goztepe",
+    "when": "2026-12-07T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "GG (ambele marchează)",
+    "od": 1.66,
+    "p": 0.59,
+    "why": "Kasımpasa marchează 1,6 și primește 1,2 pe meci; Goztepe marchează 1,8 și primește 1,5."
+   },
+   {
+    "id": 15878324,
+    "meci": "Viborg – Sonderjyske",
+    "when": "2026-12-07T18:00:00.000Z",
+    "liga": "Superliga (Danemarca)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.59,
+    "p": 0.58,
+    "why": "Viborg marchează 1,6 și primește 0,9 pe meci; Sonderjyske marchează 1,3 și primește 2,3."
+   },
+   {
+    "id": 14873524,
+    "meci": "Fiorentina – Cagliari",
+    "when": "2026-12-07T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "GG (ambele marchează)",
+    "od": 1.72,
+    "p": 0.578,
+    "why": "Fiorentina marchează 1,3 și primește 2,2 pe meci; Cagliari marchează 0,8 și primește 1,4."
+   },
+   {
+    "id": 16063401,
+    "meci": "Hibernian – Rangers",
+    "when": "2026-12-07T20:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.69,
+    "p": 0.552,
+    "why": "Hibernian marchează 1,2 și primește 1,6 pe meci; Rangers marchează 1,9 și primește 0,8."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 16063401,
+    "meci": "Hibernian – Rangers",
+    "when": "2026-12-07T20:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.54,
+    "p": 0.723,
+    "why": "Media cornerelor: Hibernian 5,7, Rangers 7,3, adică 13 pe meci."
+   },
+   {
+    "id": 14889066,
+    "meci": "Kasımpasa – Goztepe",
+    "when": "2026-12-07T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.41,
+    "p": 0.695,
+    "why": "Media cornerelor: Kasımpasa 3,9, Goztepe 5,5, adică 9,4 pe meci."
+   },
+   {
+    "id": 14873538,
+    "meci": "Dinamo Bucuresti – Otelul Galati",
+    "when": "2026-12-07T18:00:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.52,
+    "p": 0.685,
+    "why": "Media cornerelor: Dinamo Bucuresti 6,1, Otelul Galati 4,7, adică 10,8 pe meci."
+   },
+   {
+    "id": 15878324,
+    "meci": "Viborg – Sonderjyske",
+    "when": "2026-12-07T18:00:00.000Z",
+    "liga": "Superliga (Danemarca)",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.36,
+    "p": 0.669,
+    "why": "Media cornerelor: Viborg 5, Sonderjyske 4,8, adică 9,8 pe meci."
+   },
+   {
+    "id": 14889112,
+    "meci": "Sevilla – Malaga",
+    "when": "2026-12-07T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.36,
+    "p": 0.667,
+    "why": "Media cornerelor: Sevilla 3,6, Malaga 5,1, adică 8,7 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 14889066,
+    "meci": "Kasımpasa – Goztepe",
+    "when": "2026-12-07T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.36,
+    "p": 0.665,
+    "why": "Kasımpasa dă 1,6 și primește 1,2 goluri pe meci; Goztepe dă 1,8 și primește 1,5. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14889112,
+    "meci": "Sevilla – Malaga",
+    "when": "2026-12-07T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.39,
+    "p": 0.66,
+    "why": "Sevilla dă 1,6 și primește 1,6 goluri pe meci; Malaga dă 0,9 și primește 2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 16063401,
+    "meci": "Hibernian – Rangers",
+    "when": "2026-12-07T20:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.52,
+    "p": 0.656,
+    "why": "Hibernian dă 1,2 și primește 1,6 goluri pe meci; Rangers dă 1,9 și primește 0,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14873524,
+    "meci": "Fiorentina – Cagliari",
+    "when": "2026-12-07T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.42,
+    "p": 0.653,
+    "why": "Fiorentina dă 1,3 și primește 2,2 goluri pe meci; Cagliari dă 0,8 și primește 1,4. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14873532,
+    "meci": "Venezia – Sassuolo",
+    "when": "2026-12-07T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.36,
+    "p": 0.634,
+    "why": "Venezia dă 0,6 și primește 1,9 goluri pe meci; Sassuolo dă 1,2 și primește 2,4. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
