@@ -1,0 +1,51 @@
+{
+ "generat": "2026-12-07T16:30:33.881Z",
+ "total": 687,
+ "categorii": {
+  "goluri": {
+   "n": 182,
+   "rata": 0.648,
+   "estimat": 0.669,
+   "bias": 0.021,
+   "roi": -0.057,
+   "clv": null,
+   "clv_n": 0
+  },
+  "gg": {
+   "n": 179,
+   "rata": 0.654,
+   "estimat": 0.645,
+   "bias": -0.009,
+   "roi": 0.002,
+   "clv": null,
+   "clv_n": 0
+  },
+  "cornere": {
+   "n": 182,
+   "rata": 0.637,
+   "estimat": 0.748,
+   "bias": 0.111,
+   "roi": -0.093,
+   "clv": null,
+   "clv_n": 0
+  },
+  "cartonase": {
+   "n": 38,
+   "rata": 0.605,
+   "estimat": 0.661,
+   "bias": 0.055,
+   "roi": -0.121,
+   "clv": null,
+   "clv_n": 0
+  },
+  "sub": {
+   "n": 106,
+   "rata": 0.632,
+   "estimat": 0.69,
+   "bias": 0.057,
+   "roi": -0.091,
+   "clv": null,
+   "clv_n": 0
+  }
+ }
+}

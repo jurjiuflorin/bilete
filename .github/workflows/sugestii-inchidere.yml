@@ -1,0 +1,26 @@
+name: Cote de închidere sugestii
+on:
+  schedule:
+    - cron: '*/30 8-21 * * *'   # 10:00-23:30 la București; GitHub poate întârzia rulările
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: inchidere
+jobs:
+  save:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/sugestii-inchidere.mjs
+      - run: node scripts/calibrare.mjs
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add sugestii/inchidere sugestii/calibrare.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Cote de închidere sugestii $(date -u +%F\ %H:%M)"
+          for i in 1 2 3; do git pull --rebase origin main && git push origin HEAD:main && break; sleep 5; done
