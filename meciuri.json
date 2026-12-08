@@ -1,40 +1,324 @@
 {
- "data": "2026-12-07",
- "actualizat": "2026-12-07T06:14:48Z",
+ "data": "2026-12-08",
+ "actualizat": "2026-12-08T06:15:54Z",
  "meciuri": [
   {
-   "data": "2026-12-07",
-   "ora": "21:30",
-   "liga": "FA Cup",
-   "gazde": "Guiseley",
-   "oaspeti": "Notts County",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate; Guiseley (liga a 6-a) a pierdut doar 1 din ultimele 12 meciuri, Notts County e favorită"
-  },
-  {
-   "data": "2026-12-07",
-   "ora": "22:00",
-   "liga": "LaLiga",
-   "gazde": "Sevilla",
-   "oaspeti": "Malaga",
-   "loc_gazde": 5,
-   "loc_oaspeti": 20,
-   "forma_gazde": "",
-   "forma_oaspeti": "",
+   "data": "2026-12-08",
+   "ora": "19:45",
+   "liga": "Champions League",
+   "gazde": "Viking",
+   "oaspeti": "Feyenoord",
    "absenti_gazde": [
-    "Carmona (fundaș) – accidentat",
-    "Miguel Sierra (atacant tânăr) – accidentat",
-    "González – accidentat",
-    "Marcao – incert"
+    "Falchener (fundaș) – suspendat (cartonaș roșu)",
+    "Bjørshol (fundaș) – accidentat (genunchi)",
+    "Frimpong (atacant) – scos din lot",
+    "D'Agostino (mijlocaș) – incert (genunchi)",
+    "Haugen (fundaș) – incert (boală)"
    ],
    "absenti_oaspeti": [
-    "Rafita – accidentat",
-    "Julen Lobete (atacant) – accidentat",
-    "Aaron Ochoa (atacant) – accidentat",
-    "Muñoz – incert"
+    "St. Juste (fundaș) – accidentat",
+    "Beelen (fundaș) – picior rupt",
+    "Zechiël (mijlocaș) – accidentat (genunchi)",
+    "Nieuwkoop (fundaș) – accidentat (genunchi)",
+    "Bos (fundaș) – accidentat (genunchi)",
+    "Wessels (fundaș) – accidentat (genunchi)"
    ],
-   "nota": "Málaga, ultima în clasament, fără victorie în campionat și 4 înfrângeri consecutive; Sevilla neînvinsă în ultimele 3 meciuri de ligă"
+   "nota": "Absențe dintr-o singură sursă (starting11), neconfirmate oficial; Feyenoord a jucat în campionat acum 3 zile, rotație probabilă"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "19:45",
+   "liga": "Champions League",
+   "gazde": "Villarreal",
+   "oaspeti": "Sabah",
+   "absenti_gazde": [
+    "Renato Veiga (fundaș) – accidentat (genunchi)",
+    "Foyth (fundaș) – accidentat (mușchi)",
+    "Saliba (mijlocaș) – accidentat (gleznă)",
+    "Diatta (mijlocaș) – accidentat (mușchi)",
+    "Akhomach (atacant) – accidentat (mușchi)"
+   ],
+   "absenti_oaspeti": [
+    "McCarthy (fundaș) – suspendat (cartonaș roșu)"
+   ],
+   "nota": "Absențe dintr-o singură sursă (starting11), neconfirmate oficial; Villarreal a jucat în La Liga acum 3 zile, rotație probabilă"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:00",
+   "liga": "Champions League",
+   "gazde": "AEK Atena",
+   "oaspeti": "Galatasaray",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [
+    "Leão (atacant) – accidentat (mușchi)",
+    "Osimhen (atacant, vârf) – incert (genunchi)",
+    "Sallai (extremă) – incert (ischiogambier)",
+    "Torreira (mijlocaș) – incert"
+   ],
+   "nota": "Absențe dintr-o singură sursă (starting11), neconfirmate oficial; AEK: nicio absență raportată, neconfirmat"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:00",
+   "liga": "Champions League",
+   "gazde": "AS Roma",
+   "oaspeti": "Sporting",
+   "absenti_gazde": [
+    "Pellegrini (mijlocaș, titular) – accidentat (coapsă)",
+    "Wesley (fundaș) – accidentat (inghinal)",
+    "Rensch (fundaș) – accidentat (mușchi)",
+    "Malen (atacant, golgheter CL) – incert (picior)"
+   ],
+   "absenti_oaspeti": [
+    "Santos (genunchi) – accidentat",
+    "Ioannidis – absent"
+   ],
+   "loc_gazde": 25,
+   "loc_oaspeti": 9,
+   "marcatori_gazde": "Malen 5 (CL)",
+   "marcatori_oaspeti": "Luis Suárez 6 (CL)",
+   "nota": "Locurile sunt din faza ligii CL; Roma are meci decisiv (6 puncte necesare)"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:00",
+   "liga": "Champions League",
+   "gazde": "Aston Villa",
+   "oaspeti": "PSG",
+   "absenti_gazde": [
+    "Onana (mijlocaș defensiv) – accidentat (genunchi)",
+    "Ruggeri (fundaș stânga) – accidentat (ischiogambier)",
+    "Mings (fundaș central) – incert (ischiogambier)"
+   ],
+   "absenti_oaspeti": [
+    "Kvaratskhelia (extremă) – ligamente încrucișate",
+    "Doué (atacant) – ligamente încrucișate",
+    "Fabián Ruiz (mijlocaș) – accidentat (coapsă), posibil absent"
+   ],
+   "loc_gazde": 11,
+   "loc_oaspeti": 2,
+   "marcatori_oaspeti": "Dembélé 4 (CL)",
+   "nota": "Locurile sunt din faza ligii CL; PSG neînvins în CL (4V 1E)"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:00",
+   "liga": "Champions League",
+   "gazde": "Barcelona",
+   "oaspeti": "Manchester City",
+   "absenti_gazde": [
+    "Yamal (extremă, vedetă) – accidentat (ischiogambier), exclus",
+    "Pedri (mijlocaș) – accidentat (adductor), probabil lipsește",
+    "De Jong (mijlocaș) – accidentat (gambă)",
+    "Christensen (fundaș/mijlocaș) – accidentat (mușchi)",
+    "Cancelo (fundaș) – incert",
+    "Bardghji (extremă) – accidentat de lungă durată"
+   ],
+   "absenti_oaspeti": [
+    "Anderson (mijlocaș) – accidentat (șold)",
+    "Kovačić – incert",
+    "Nunes – incert",
+    "Cherki – incert"
+   ],
+   "forma_gazde": "VVVVV",
+   "loc_gazde": 4,
+   "loc_oaspeti": 8,
+   "nota": "Locurile sunt din faza ligii CL; Barcelona fără Yamal și cu probleme la mijloc"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:00",
+   "liga": "Champions League",
+   "gazde": "Bayern Munchen",
+   "oaspeti": "Slavia Praga",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "marcatori_oaspeti": "Chytil 7, Nowak 7 (toate competițiile)",
+   "nota": "Absențe neverificate; Slavia e pe locul 1 în Cehia, dar penultima în CL (1 punct din 5)"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:00",
+   "liga": "Champions League",
+   "gazde": "Manchester United",
+   "oaspeti": "RB Leipzig",
+   "absenti_gazde": [
+    "Tielemans (mijlocaș) – suspendat (cartonaș roșu)",
+    "Ugarte (mijlocaș) – ligamente încrucișate",
+    "Baleba (mijlocaș) – accidentat (coapsă)",
+    "Šeško (atacant) – accidentat",
+    "Rashford (atacant) – accidentat (șold)",
+    "Shaw – incert"
+   ],
+   "absenti_oaspeti": [
+    "Guiu (atacant) – accidentat (ischiogambier)",
+    "Ouédraogo (atacant/mijlocaș) – accidentat (umăr)",
+    "Estève (fundaș) – incert"
+   ],
+   "nota": "Absențe dintr-o singură sursă (starting11), neconfirmate oficial"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:00",
+   "liga": "Champions League",
+   "gazde": "Napoli",
+   "oaspeti": "Club Brugge",
+   "absenti_gazde": [
+    "Lobotka (mijlocaș) – accidentat (gleznă)",
+    "Di Lorenzo (fundaș, căpitan) – accidentat (mușchi)",
+    "Buongiorno (fundaș) – accidentat (genunchi)",
+    "Meret (portar) – accidentat (spate)",
+    "Badiashile (fundaș) – accidentat (mușchi)",
+    "Santos – accidentat (mușchi)"
+   ],
+   "absenti_oaspeti": [
+    "Ordoñez – accidentat (picior)"
+   ],
+   "nota": "Absențe dintr-o singură sursă (starting11), neconfirmate oficial; Napoli are 12 absenți în total"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Blackburn",
+   "oaspeti": "Norwich",
+   "absenti_gazde": [
+    "Hayden Carter (fundaș) – accidentat",
+    "Adam Forshaw (mijlocaș) – accidentat",
+    "Jørgensen (fundaș) – accidentat",
+    "Balázs Tóth – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Mohamed Touré (atacant, golgheter) – accidentat (umăr)",
+    "Pelle Mattsson (mijlocaș) – accidentat"
+   ],
+   "forma_gazde": "VEVVI",
+   "forma_oaspeti": "VVEEE",
+   "loc_gazde": 11,
+   "marcatori_gazde": "Andri Gudjohnsen 11",
+   "nota": "Ambele echipe au antrenorii absenți (Mowbray retras medical, Clement boală); formele sunt doar din campionat"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Millwall",
+   "oaspeti": "Sheffield United",
+   "absenti_gazde": [
+    "Crama (fundaș) – accidentat (gleznă)",
+    "Ryan Leonard (mijlocaș) – accidentat (mușchi)",
+    "Luongo (mijlocaș) – accidentat",
+    "Osei-Tutu (fundaș) – incert",
+    "Marschall – accidentat (gleznă)"
+   ],
+   "absenti_oaspeti": [
+    "Tanganga (fundaș) – suspendat (roșu, cu apel)",
+    "Rothwell (mijlocaș) – accidentat de durată",
+    "Shackleton – accidentat de durată",
+    "Kitching (fundaș) – incert",
+    "Seriki – accidentat",
+    "Doherty – operat la genunchi"
+   ],
+   "loc_gazde": 17,
+   "loc_oaspeti": 10,
+   "marcatori_oaspeti": "Bamford 7 (campionat)"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "QPR",
+   "oaspeti": "Wolves",
+   "absenti_gazde": [
+    "Clarke-Salter (fundaș central) – accidentat, revine în ianuarie",
+    "Cirkin (fundaș) – accidentat, revine în ianuarie",
+    "Poku (extremă) – accidentat, revine în ianuarie",
+    "Dunne (fundaș, căpitan) – accidentat (gleznă)",
+    "Mbengue – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Raúl Jiménez (atacant) – accidentat",
+    "Djiga (fundaș) – accidentat (genunchi)",
+    "Konan (fundaș) – accidentat",
+    "Mané – accidentat",
+    "Jordan James (mijlocaș) – incert (ischiogambier)"
+   ],
+   "forma_gazde": "VVEEI",
+   "forma_oaspeti": "EVVEV",
+   "loc_oaspeti": 1,
+   "nota": "Wolves lider în Championship (38 puncte); formele sunt doar din campionat"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Swansea",
+   "oaspeti": "Bolton",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "West Brom",
+   "oaspeti": "Cardiff",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate (surse nesigure: la West Brom Galves, Price, Diakité, Collyer; la Cardiff Robertson suspendat, Chambers, Ng, Davies)"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Wrexham",
+   "oaspeti": "Charlton",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:00",
+   "liga": "Championship",
+   "gazde": "Birmingham",
+   "oaspeti": "Watford",
+   "absenti_gazde": [
+    "Marc Leonard (mijlocaș) – accidentat (Achile)",
+    "Laird (fundaș) – incert"
+   ],
+   "absenti_oaspeti": [
+    "Marc Bola (fundaș) – operat la gleznă, revine în februarie",
+    "Coulibaly (fundaș) – accidentat (ischiogambier), out până la final de an",
+    "Diatta (extremă) – incert (gleznă)"
+   ],
+   "loc_oaspeti": 20,
+   "nota": "Watford fără victorie în ultimele 5 meciuri de ligă, antrenor nou"
+  },
+  {
+   "data": "2026-12-08",
+   "ora": "22:00",
+   "liga": "Championship",
+   "gazde": "West Ham",
+   "oaspeti": "Middlesbrough",
+   "absenti_gazde": [
+    "Bowen (extremă, căpitan) – accidentat",
+    "Walker-Peters (fundaș) – accidentat (mușchi)",
+    "Lamadrid (fundaș) – accidentat (genunchi)",
+    "Areola (portar) – incert",
+    "Álvarez (mijlocaș) – incert"
+   ],
+   "absenti_oaspeti": [
+    "Alfie Jones (fundaș) – accidentat (gambă)",
+    "Pukštas (mijlocaș) – accidentat (ischiogambier)",
+    "Ayling (fundaș) – absent/incert",
+    "McGree (mijlocaș) – absent/incert",
+    "Morris (mijlocaș) – incert"
+   ],
+   "loc_gazde": 9,
+   "nota": "Surse contradictorii pentru absențele de la Middlesbrough"
   }
  ]
 }
