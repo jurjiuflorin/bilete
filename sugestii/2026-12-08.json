@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-08",
+ "salvat": "2026-12-08T07:40:12.370Z",
+ "n": 17,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 15005952,
+    "meci": "AS Roma – Sporting Lisabona",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.42,
+    "p": 0.702,
+    "why": "AS Roma dă 3,2 și primește 1,4 goluri pe meci; Sporting Lisabona dă 1,8 și primește 1,2."
+   },
+   {
+    "id": 15005953,
+    "meci": "Aston Villa – PSG",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.47,
+    "p": 0.67,
+    "why": "Aston Villa dă 1,4 și primește 1,9 goluri pe meci; PSG dă 3 și primește 0,8."
+   },
+   {
+    "id": 14919652,
+    "meci": "West Bromwich Albion – Cardiff City",
+    "when": "2026-12-08T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.51,
+    "p": 0.628,
+    "why": "West Bromwich Albion dă 1,6 și primește 0,9 goluri pe meci; Cardiff City dă 1,6 și primește 2."
+   },
+   {
+    "id": 15005956,
+    "meci": "AEK Atena – Galatasaray",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.6,
+    "p": 0.625,
+    "why": "AEK Atena dă 1,6 și primește 1,7 goluri pe meci; Galatasaray dă 2,4 și primește 1."
+   },
+   {
+    "id": 14919655,
+    "meci": "West Ham – Middlesbrough",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.65,
+    "p": 0.609,
+    "why": "West Ham dă 2,1 și primește 1,4 goluri pe meci; Middlesbrough dă 1,8 și primește 1,2."
+   }
+  ],
+  "gg": [
+   {
+    "id": 15005954,
+    "meci": "Napoli – Club Brugge",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "GG (ambele marchează)",
+    "od": 1.35,
+    "p": 0.69,
+    "why": "Napoli marchează 1,6 și primește 1,7 pe meci; Club Brugge marchează 2,1 și primește 1,5."
+   },
+   {
+    "id": 15005952,
+    "meci": "AS Roma – Sporting Lisabona",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "GG (ambele marchează)",
+    "od": 1.53,
+    "p": 0.663,
+    "why": "AS Roma marchează 3,2 și primește 1,4 pe meci; Sporting Lisabona marchează 1,8 și primește 1,2."
+   },
+   {
+    "id": 15005953,
+    "meci": "Aston Villa – PSG",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "GG (ambele marchează)",
+    "od": 1.45,
+    "p": 0.643,
+    "why": "Aston Villa marchează 1,4 și primește 1,9 pe meci; PSG marchează 3 și primește 0,8."
+   },
+   {
+    "id": 15005956,
+    "meci": "AEK Atena – Galatasaray",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "GG (ambele marchează)",
+    "od": 1.5,
+    "p": 0.64,
+    "why": "AEK Atena marchează 1,6 și primește 1,7 pe meci; Galatasaray marchează 2,4 și primește 1."
+   },
+   {
+    "id": 14919655,
+    "meci": "West Ham – Middlesbrough",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "GG (ambele marchează)",
+    "od": 1.53,
+    "p": 0.636,
+    "why": "West Ham marchează 2,1 și primește 1,4 pe meci; Middlesbrough marchează 1,8 și primește 1,2."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 15005958,
+    "meci": "Bayern Munchen – Slavia Praga",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.46,
+    "p": 0.778,
+    "why": "Media cornerelor: Bayern Munchen 6,4, Slavia Praga 6,8, adică 13,2 pe meci."
+   },
+   {
+    "id": 14919650,
+    "meci": "Queens Park Rangers – Wolverhampton",
+    "when": "2026-12-08T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.46,
+    "p": 0.775,
+    "why": "Media cornerelor: Queens Park Rangers 6,1, Wolverhampton 7, adică 13,1 pe meci."
+   },
+   {
+    "id": 15005953,
+    "meci": "Aston Villa – PSG",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.37,
+    "p": 0.759,
+    "why": "Media cornerelor: Aston Villa 6,2, PSG 4,4, adică 10,6 pe meci."
+   },
+   {
+    "id": 14919655,
+    "meci": "West Ham – Middlesbrough",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.53,
+    "p": 0.735,
+    "why": "Media cornerelor: West Ham 7,4, Middlesbrough 5,9, adică 13,3 pe meci."
+   },
+   {
+    "id": 15005957,
+    "meci": "Barcelona – Manchester City",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.49,
+    "p": 0.732,
+    "why": "Media cornerelor: Barcelona 4,6, Manchester City 7,2, adică 11,8 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 15005954,
+    "meci": "Napoli – Club Brugge",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.42,
+    "p": 0.695,
+    "why": "Napoli dă 1,6 și primește 1,7 goluri pe meci; Club Brugge dă 2,1 și primește 1,5. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14919650,
+    "meci": "Queens Park Rangers – Wolverhampton",
+    "when": "2026-12-08T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.35,
+    "p": 0.693,
+    "why": "Queens Park Rangers dă 1,4 și primește 1,1 goluri pe meci; Wolverhampton dă 1,8 și primește 1,1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15005958,
+    "meci": "Bayern Munchen – Slavia Praga",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.57,
+    "p": 0.682,
+    "why": "Bayern Munchen dă 2,4 și primește 0,9 goluri pe meci; Slavia Praga dă 2,3 și primește 0,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14919654,
+    "meci": "Birmingham City – Watford",
+    "when": "2026-12-08T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.49,
+    "p": 0.674,
+    "why": "Birmingham City dă 1,7 și primește 1,1 goluri pe meci; Watford dă 0,7 și primește 1,6. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15004558,
+    "meci": "Villarreal – Sabah Baku",
+    "when": "2026-12-08T17:45:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.6,
+    "p": 0.672,
+    "why": "Villarreal dă 1,9 și primește 1,4 goluri pe meci; Sabah Baku dă 1,6 și primește 1,7. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
