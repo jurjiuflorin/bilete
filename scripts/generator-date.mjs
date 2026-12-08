@@ -9,7 +9,7 @@ const SA = 'https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/overv
 const SAH = 'https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/h2h/rosuperbetsport/ro-RO?';
 const BB = 'https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMatch?lang=ro-RO&target=SB_RO&match_id=';
 
-// top 20 ligi europene (prima divizie) + cupele europene
+// top 20 ligi europene (prima divizie) + cupele europene + extinderea la ~50 competiții (vezi mai jos)
 const LEAGUES = [
   ['Liga Campionilor', /^(uefa - |uefa )?(liga campionilor|champions league)( - .*)?$/],
   ['Europa League', /^(uefa - |uefa )?(europa league|liga europa)( - .*)?$/],
@@ -34,6 +34,37 @@ const LEAGUES = [
   ['Ekstraklasa', /^polonia - (ekstraklasa|pko bp ekstraklasa)$/],
   ['HNL (Croația)', /^croatia - (hnl|supersport hnl|1\. hnl|prva hnl)$/],
   ['SuperLiga (România)', /^romania - (liga 1|superliga)$/],
+  // extinse (top ~50 din lume): divizii secunde mari, ligi din afara Europei, cupe naționale
+  ['Championship', /^anglia - championship$/],
+  ['2. Bundesliga', /^germania - bundesliga 2$/],
+  ['Serie B', /^italia - serie b$/],
+  ['LaLiga 2', /^spania - laliga 2$/],
+  ['Ligue 2', /^franta - ligue 2$/],
+  ['1. Lig (Turcia)', /^turcia - 1\. lig$/],
+  ['Pro League (Arabia Saudită)', /^arabia saudita - pro league$/],
+  ['J1 League', /^japonia - j1 league$/],
+  ['A-League', /^australia - a-league$/],
+  ['Pro League (EAU)', /^eau - pro league$/],
+  ['Premier League (Israel)', /^israel - premier league$/],
+  ['Premier League (Ucraina)', /^ucraina - premier league$/],
+  ['Divizia 1 (Cipru)', /^cipru - divizia 1$/],
+  ['Premier League (Egipt)', /^egipt - premier league$/],
+  ['NB I (Ungaria)', /^ungaria - nb i$/],
+  ['1. Liga (Slovacia)', /^slovacia - 1\. liga$/],
+  ['Prva Liga (Serbia)', /^serbia - (prva liga|super liga)$/],
+  ['MLS', /^sua - mls( - .*)?$/],
+  ['Liga MX', /^mexic - liga mx( - (apertura|clausura)( - playoff)?)?$/],
+  ['Brasileirão', /^brazilia - (serie a|brasileirao.*)$/],
+  ['Primera División (Argentina)', /^argentina - (primera a|primera division|liga profesional)(?!.*\(f\))( - .*)?$/],
+  ['Primera A (Columbia)', /^columbia - primera a(?!.*\(f\))( - .*)?$/],
+  ['Primera División (Chile)', /^chile - primera division$/],
+  ['Serie A (Ecuador)', /^ecuador - serie a( - .*)?$/],
+  ['Coppa Italia', /^italia - coppa italia$/],
+  ['Cupa Ligii (Anglia)', /^anglia - efl cup$/],
+  ['FA Cup', /^anglia - fa cup$/],
+  ['Copa del Rey', /^spania - (copa del rey|cupa regelui)$/],
+  ['DFB-Pokal', /^germania - (dfb ?pokal|cupa)$/],
+  ['Coupe de France', /^franta - (coupe de france|cupa)$/],
 ];
 const EVITA = /tottenham|spurs|man(chester|\.)?\s*(united|utd)/i;
 const nrm = x => (x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
