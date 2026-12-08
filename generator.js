@@ -181,7 +181,7 @@ const saveDraft = () => LS.set('gen_draft', draft);
 function renderDraft() {
   const bar = $('#draft'); if (!draft.length) { bar.hidden = true; bar.innerHTML = ''; return; }
   const tot = draft.reduce((a, s) => a * s.odds, 1); bar.hidden = false;
-  bar.innerHTML = `<div class="g-dh"><button type="button" class="g-dt" data-a="toggle">Biletul meu: <b>${draft.length}</b> ${draft.length === 1 ? 'selecție' : 'selecții'} · cotă <b>${tot.toFixed(2)}</b> <span>${draftOpen ? '▾' : '▴'}</span></button><span><button type="button" data-a="clear">Golește</button><button type="button" class="g-primary" data-a="save">Salvează</button></span></div>`
+  bar.innerHTML = `<div class="g-dh"><button type="button" class="g-dt" data-a="toggle">Biletul meu: <b>${draft.length}</b> ${draft.length === 1 ? 'selecție' : 'selecții'} · cotă <b>${draft.length > new Set(draft.map(d => d.matchId)).size ? '≈' : ''}${tot.toFixed(2)}</b> <span>${draftOpen ? '▾' : '▴'}</span></button><span><button type="button" data-a="clear">Golește</button><button type="button" class="g-primary" data-a="save">Salvează</button></span></div>`
     + (draftOpen ? `<ul class="g-dl">${draft.map((s, i) => `<li><span><b>${esc(s.home)} – ${esc(s.away)}</b><small>${hhmm(s.kickoff)} · ${esc(typeLabel(s.type))}</small></span><i>${s.odds.toFixed(2)}</i><button type="button" data-a="rm" data-i="${i}" aria-label="Scoate">×</button></li>`).join('')}</ul>` : '');
 }
 $('#vul').addEventListener('click', e => {
@@ -189,7 +189,7 @@ $('#vul').addEventListener('click', e => {
   const m = DATA.matches.find(x => String(x.matchId) === b.dataset.mid), x = m && m.markets.find(y => y.type === b.dataset.t); if (!m || !x || !(x.odds > 1)) return;
   const i = draft.findIndex(d => d.matchId === m.matchId && d.type === x.type);
   if (i >= 0) draft.splice(i, 1);
-  else { draft = draft.filter(d => d.matchId !== m.matchId);   // o singură piață per meci (altfel ar trebui Bet Builder)
+  else { // Bet Builder: mai multe piețe per meci
     draft.push({ matchId: m.matchId, home: m.home, away: m.away, league: m.league, kickoff: m.kickoff, type: x.type, odds: x.odds, percentage: x.percentage, hitHome: x.hitHome, hitAway: x.hitAway, sampleSize: x.sampleSize, model: x.model }); draft.sort((a, c) => new Date(a.kickoff) - new Date(c.kickoff)); }
   saveDraft(); renderVul(); renderDraft();
 });
