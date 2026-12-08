@@ -143,7 +143,11 @@ function renderMine() {
       ${codeBox(t)}<div class="g-act"><label>Cod agenție<input class="g-code" value="${esc(CODES[t.id] ? CODES[t.id].code : t.code || '')}" placeholder="ex. 990O-KLTRBB" maxlength="14"></label><button type="button" class="g-cp">Copiază</button><button type="button" class="g-del">Șterge</button></div></div>`).join('') : '<div class="g-msg">Încă nu ai bilete salvate. Generează unul din tabul „Generator” și apasă „Salvează biletul”.</div>';
 }
 const REPO = 'jurjiuflorin/bilete';
-function reqUrl(t) { const body = JSON.stringify({ id: t.id, mode: t.mode, total: t.totalOdds, sel: t.selections.map(s => [s.matchId, s.type, s.odds]) });
+// piețe multiple la același meci = un singur „Bet Builder” (o linie pe meci, ca în sarcina de coduri)
+function bbLines(sels) { const g = new Map(); for (const s of sels) { if (!g.has(s.matchId)) g.set(s.matchId, []); g.get(s.matchId).push(s); }
+  return [...g.values()].map(L => { const f = L[0], o = L.every(x => !x.noOdds) ? L.reduce((a, x) => a * x.odds, 1) : null;
+    return `${new Date(f.kickoff).toLocaleTimeString('ro-RO', { timeZone: 'Europe/Bucharest', hour: '2-digit', minute: '2-digit' })} ${f.home} – ${f.away}: ${L.length > 1 ? 'Bet Builder ' + L.map(x => typeLabel(x.type)).join(' + ') : typeLabel(L[0].type)}${o ? ' (' + o.toFixed(2) + ')' : ''} [id ${f.matchId}]`; }); }
+function reqUrl(t) { const body = JSON.stringify({ id: t.id, mode: t.mode, total: t.totalOdds, sel: t.selections.map(s => [s.matchId, s.type, s.odds]), lines: bbLines(t.selections) });
   return `https://github.com/${REPO}/issues/new?labels=cod&title=${encodeURIComponent('Cod Superbet · bilet ' + t.id)}&body=${encodeURIComponent('Cerere de cod de agenție (nu se plasează nimic). Trimite issue-ul; codul apare pe site la bilet.\n\n```json\n' + body + '\n```')}`; }
 function codeBox(t) {
   const c = CODES[t.id];
