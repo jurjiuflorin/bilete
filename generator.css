@@ -184,3 +184,26 @@ body.gpage .toast{background:var(--ac);color:var(--ac-i)}
   body.gpage .ticker{margin-left:0;padding-left:12px}
   body.gpage .ticker + .shell .bar{top:38px}
 }
+
+/* chip-uri apăsabile din analiza meciului + biletul în lucru */
+.g-sg button.g-pk{font:inherit;font-size:12px;padding:6px 11px;border-radius:999px;background:rgba(246,226,74,.08);border:1px solid rgba(246,226,74,.35);color:var(--tx);cursor:pointer}
+.g-sg button.g-pk em{font-style:normal;color:var(--dim);margin-left:6px}
+.g-sg button.g-pk:hover{background:rgba(246,226,74,.18)}
+.g-sg button.g-pk[aria-pressed=true]{background:var(--ac);color:var(--ac-i);border-color:var(--ac);font-weight:700}
+.g-sg button.g-pk[aria-pressed=true] em{color:inherit;opacity:.7}
+.g-sg button.g-pk:disabled{opacity:.45;cursor:not-allowed}
+.g-draft{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#0d121e;border-top:2px solid var(--ac);padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px rgba(0,0,0,.5);max-height:60vh;overflow:auto}
+@media(min-width:821px){.g-draft{left:240px}}
+.g-draft[hidden]{display:none}
+.g-dh{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.g-dh button{font:inherit;cursor:pointer;border-radius:10px;border:1px solid var(--ln);background:var(--panel2);color:var(--tx);padding:8px 14px;font-weight:600}
+.g-dh .g-dt{background:none;border:0;padding:4px 0;font-size:15px;color:var(--tx)}
+.g-dh .g-dt b{color:var(--ac)}
+.g-dh .g-primary{background:var(--ac);color:var(--ac-i);border-color:var(--ac)}
+.g-dh span{display:flex;gap:8px}
+.g-dl{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:6px}
+.g-dl li{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;padding:8px 10px;border:1px solid var(--ln);border-radius:10px;background:var(--panel)}
+.g-dl li small{display:block;color:var(--dim)}
+.g-dl li i{font:700 15px var(--slip);font-style:normal;color:var(--ac)}
+.g-dl li button{border:0;background:none;color:var(--dim);font-size:22px;cursor:pointer}
+body.gpage .gmain{padding-bottom:90px}

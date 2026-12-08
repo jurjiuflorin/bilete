@@ -23,7 +23,7 @@ async function load() {
   try { CODES = await (await fetch('generator/coduri.json' + bust, { cache: 'no-store' })).json(); } catch (e) { CODES = {}; }
   try { const r = await (await fetch(`https://api.github.com/repos/jurjiuflorin/bilete/issues?labels=cod&state=open&per_page=30&t=${Date.now()}`)).json(); REQS = (Array.isArray(r) ? r : []).filter(i => !i.pull_request && i.user && i.user.login === 'jurjiuflorin').map(i => { const m = /```json\s*([\s\S]*?)```/.exec(i.body || ''); let d = {}; try { d = JSON.parse(m[1]); } catch (e) {} return { n: i.number, url: i.html_url, id: String(d.id || (/bilet (\d+)/.exec(i.title) || [])[1] || ''), mode: d.mode, total: d.total, n_sel: (d.sel || []).length, at: i.created_at }; }); } catch (e) { REQS = []; }
   try { TEST = await (await fetch('generator/bilete.json' + bust, { cache: 'no-store' })).json(); } catch (e) { TEST = { days: {} }, kmin = +LS.get('gen_k', 4); }
-  renderDays(); renderK(); renderVul(); renderMine(); renderLeagues(); renderTypes(); renderTest();
+  renderDays(); renderK(); renderVul(); renderDraft(); renderMine(); renderLeagues(); renderTypes(); renderTest();
 }
 
 // ---- moduri + filtre ----
@@ -168,13 +168,39 @@ function renderVul() {
   const V = vAll ? up : up.filter(m => m.vulnerable);
   $('#vcnt').textContent = V.length ? `(${V.length})` : '';
   $('#vmode').innerHTML = `<button type="button" data-a="0" aria-pressed="${!vAll}">Vulnerabile <small>· ${nv}</small></button><button type="button" data-a="1" aria-pressed="${vAll}">Toate meciurile analizate <small>· ${up.length}</small></button>`;
-  const chips = m => { const L = m.markets.filter(x => vAll && !m.vulnerable ? (x.sampleSize ? x.hitHome + x.hitAway >= 6 : x.percentage >= 60) : x.signal); return L.length ? L.map(x => `<span>${esc(typeLabel(x.type))}${x.odds ? ` @${x.odds.toFixed(2)}` : ''}<em>${x.sampleSize ? `${x.hitHome}/${x.sampleSize} · ${x.hitAway}/${x.sampleSize}` : x.percentage + '%'}</em></span>`).join('') : '<span>Fără semnal puternic<em>statistică informativă</em></span>'; };
+  const chips = m => { const L = m.markets.filter(x => vAll && !m.vulnerable ? (x.sampleSize ? x.hitHome + x.hitAway >= 6 : x.percentage >= 60) : x.signal); return L.length ? L.map(x => { const on = draft.some(d => d.matchId === m.matchId && d.type === x.type), can = x.odds > 1; return `<button type="button" class="g-pk" data-mid="${esc(String(m.matchId))}" data-t="${esc(x.type)}" aria-pressed="${on}" ${can ? '' : 'disabled title="Fără cotă Superbet, nu se poate adăuga pe bilet"'}>${on ? '✓ ' : can ? '+ ' : ''}${esc(typeLabel(x.type))}${x.odds ? ` @${x.odds.toFixed(2)}` : ''}<em>${x.sampleSize ? `${x.hitHome}/${x.sampleSize} · ${x.hitAway}/${x.sampleSize}` : x.percentage + '%'}</em></button>`; }).join('') : '<span>Fără semnal puternic<em>statistică informativă</em></span>'; };
   $('#vul').innerHTML = V.length ? V.map(m => `<div class="g-vm"><div class="g-vm-h"><b>${esc(m.home)} – ${esc(m.away)}</b><span>${hhmm(m.kickoff)} · ${esc(m.league)}${m.noOdds ? ' · fără cote Superbet' : ''}${vAll && !m.vulnerable ? ' · nevulnerabil' : ''}</span></div>
     <div class="g-sg">${chips(m)}</div>
     <div class="g-lf"><div><b>${esc(m.home)}, ultimele 5</b>${m.last5.home.map(x => `<p>${x.home ? 'acasă' : 'depl.'} vs ${esc(x.opp)} · ${sc(x)}</p>`).join('')}</div>
     <div><b>${esc(m.away)}, ultimele 5</b>${m.last5.away.map(x => `<p>${x.home ? 'acasă' : 'depl.'} vs ${esc(x.opp)} · ${sc(x)}</p>`).join('')}</div></div></div>`).join('')
     : '<div class="g-msg">Niciun meci neînceput acum pentru filtrele alese. Verifică mai târziu sau mâine dimineață.</div>';
 }
+// ---- biletul în lucru: apeși pe o piață din analiza meciului ca să o adaugi ----
+let draft = LS.get('gen_draft', []); let draftOpen = false;
+const saveDraft = () => LS.set('gen_draft', draft);
+function renderDraft() {
+  const bar = $('#draft'); if (!draft.length) { bar.hidden = true; bar.innerHTML = ''; return; }
+  const tot = draft.reduce((a, s) => a * s.odds, 1); bar.hidden = false;
+  bar.innerHTML = `<div class="g-dh"><button type="button" class="g-dt" data-a="toggle">Biletul meu: <b>${draft.length}</b> ${draft.length === 1 ? 'selecție' : 'selecții'} · cotă <b>${tot.toFixed(2)}</b> <span>${draftOpen ? '▾' : '▴'}</span></button><span><button type="button" data-a="clear">Golește</button><button type="button" class="g-primary" data-a="save">Salvează</button></span></div>`
+    + (draftOpen ? `<ul class="g-dl">${draft.map((s, i) => `<li><span><b>${esc(s.home)} – ${esc(s.away)}</b><small>${hhmm(s.kickoff)} · ${esc(typeLabel(s.type))}</small></span><i>${s.odds.toFixed(2)}</i><button type="button" data-a="rm" data-i="${i}" aria-label="Scoate">×</button></li>`).join('')}</ul>` : '');
+}
+$('#vul').addEventListener('click', e => {
+  const b = e.target.closest('.g-pk'); if (!b || b.disabled) return;
+  const m = DATA.matches.find(x => String(x.matchId) === b.dataset.mid), x = m && m.markets.find(y => y.type === b.dataset.t); if (!m || !x || !(x.odds > 1)) return;
+  const i = draft.findIndex(d => d.matchId === m.matchId && d.type === x.type);
+  if (i >= 0) draft.splice(i, 1);
+  else { draft = draft.filter(d => d.matchId !== m.matchId);   // o singură piață per meci (altfel ar trebui Bet Builder)
+    draft.push({ matchId: m.matchId, home: m.home, away: m.away, league: m.league, kickoff: m.kickoff, type: x.type, odds: x.odds, percentage: x.percentage, hitHome: x.hitHome, hitAway: x.hitAway, sampleSize: x.sampleSize, model: x.model }); draft.sort((a, c) => new Date(a.kickoff) - new Date(c.kickoff)); }
+  saveDraft(); renderVul(); renderDraft();
+});
+$('#draft').addEventListener('click', e => {
+  const b = e.target.closest('button'); if (!b) return; const a = b.dataset.a;
+  if (a === 'toggle') draftOpen = !draftOpen;
+  else if (a === 'rm') draft.splice(+b.dataset.i, 1);
+  else if (a === 'clear') { draft = []; draftOpen = false; }
+  else if (a === 'save') { const t = { id: Date.now(), mode: 'custom', targetOdds: null, totalOdds: +ticketOdds(draft).toFixed(2), generatedAt: new Date().toISOString(), signature: 'manual:' + draft.map(s => s.matchId + s.type).join(','), selections: draft }; saveMine(t); draft = []; draftOpen = false; saveDraft(); renderVul(); renderDraft(); toast('Bilet salvat în „Biletele mele”'); return; }
+  saveDraft(); renderVul(); renderDraft();
+});
 $('#vmode').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; vAll = b.dataset.a === '1'; LS.set('gen_vall', vAll); renderVul(); });
 
 // ---- rubrica „Bilete generator (test)” ----
