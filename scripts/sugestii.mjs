@@ -104,10 +104,9 @@ const res = await pool(list, 6, async m => {
   const k = S.average_corners; if (k) { const co = bestLine(k[0] + k[1], lines(mk, 'Total cornere'));
     if (co) out.push({ ...base, cat: 'cornere', sel: 'Peste ' + co.line + ' cornere', od: co.od, p: co.p, why: 'Media cornerelor: ' + m.h + ' ' + f1(k[0]) + ', ' + m.a + ' ' + f1(k[1]) + ', adică ' + f1(k[0] + k[1]) + ' pe meci.' }); }
   const y = S.average_cards || S.average_yellow_cards; if (y) {
-    const inf = extra.find(r => r.id && String(r.id) === String(m.id)); const ref = inf && inf.arbitru_galbene != null ? inf.arbitru_galbene + (inf.arbitru_rosii || 0) : null;
-    const lam = ref != null ? 0.5 * (y[0] + y[1]) + 0.5 * ref : y[0] + y[1];
+    const lam = y[0] + y[1];
     const ca = bestLine(lam, lines(mk, 'Total cartonașe'));
-    if (ca) out.push({ ...base, cat: 'cartonase', sel: 'Peste ' + ca.line + ' cartonașe', od: ca.od, p: ca.p, why: 'Cartonașe pe meci: ' + m.h + ' ' + f1(y[0]) + ', ' + m.a + ' ' + f1(y[1]) + (ref != null ? '; arbitrul ' + (inf.arbitru || '') + ' dă ' + f1(ref) + ' pe meci.' : '.') }); }
+    if (ca) out.push({ ...base, cat: 'cartonase', sel: 'Peste ' + ca.line + ' cartonașe', od: ca.od, p: ca.p, why: 'Cartonașe pe meci: ' + m.h + ' ' + f1(y[0]) + ', ' + m.a + ' ' + f1(y[1]) + '.' }); }
   return out;
 });
 const all = res.filter(Boolean).flat();
