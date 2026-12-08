@@ -191,6 +191,7 @@ body.gpage .toast{background:var(--ac);color:var(--ac-i)}
 .g-sg button.g-pk:hover{background:rgba(246,226,74,.18)}
 .g-sg button.g-pk[aria-pressed=true]{background:var(--ac);color:var(--ac-i);border-color:var(--ac);font-weight:700}
 .g-sg button.g-pk[aria-pressed=true] em{color:inherit;opacity:.7}
+.g-sg button.g-pk[data-off]{opacity:.45;border-style:dashed}
 .g-sg button.g-pk:disabled{opacity:.45;cursor:not-allowed}
 .g-draft{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#0d121e;border-top:2px solid var(--ac);padding:10px 16px calc(10px + env(safe-area-inset-bottom));box-shadow:0 -10px 30px rgba(0,0,0,.5);max-height:60vh;overflow:auto}
 @media(min-width:821px){.g-draft{left:240px}}
