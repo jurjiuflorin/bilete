@@ -1,5 +1,356 @@
 [
  {
+  "id": "2026-12-08-rezumat",
+  "data": "2026-12-08",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 8 decembrie: 3 câștigate, 2 pierdute",
+  "intro": "Pariul zilei câștigat · Challenge 1.40 câștigat · Cotă 2 câștigat · Cotă 5 pierdut · Cotă 10 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Cotă 5: AS Roma – Sporting Lisabona AS Roma–Sporting Lisabona 0-0 (Sporting Lisabona peste 0.5 goluri); Viking – Feyenoord Rotterdam Viking–Feyenoord Rotterdam 3-2 (1X); Aston Villa – PSG Aston Villa–PSG 1-1 (Peste 2.5); Swansea City – Bolton Wanderers Swansea City–Bolton Wanderers 1-2 (Peste 2.5)",
+     "Cotă 10: Aston Villa – PSG Aston Villa–PSG 1-1 (Peste 2.5); AS Roma – Sporting Lisabona AS Roma–Sporting Lisabona 0-0 (Peste 2.5); Swansea City – Bolton Wanderers Swansea City–Bolton Wanderers 1-2 (Peste 8.5 cornere); Viking – Feyenoord Rotterdam Viking–Feyenoord Rotterdam 3-2 (Peste 8.5 cornere); Blackburn Rovers – Norwich City Blackburn Rovers–Norwich City 2-2 (Peste 8.5 cornere)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 15."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "16 bilete câștigate din 32 validate (50%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 1.63,
+    "sansa": 66.6,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Swansea City – Bolton Wanderers",
+      "liga": "Championship",
+      "selectie": "Peste 2.5",
+      "cota": 1.63,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Swansea City dă 1,7 și primește 1,7 goluri pe meci; Bolton Wanderers dă 1,7 și primește 1,9.",
+       "Meciurile Swansea City au în medie 3,4 goluri, cele ale Bolton Wanderers 3,6.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Swansea City – Bolton Wanderers – Peste 2.5: piață fără marjă 58%, formă 75%; absențe neverificate."
+      ],
+      "p": 67,
+      "pm": 58,
+      "pf": 75,
+      "ph": null,
+      "val": 5,
+      "rezultat": "Swansea City–Bolton Wanderers 1-2"
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.37,
+    "sansa": 75.4,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Aston Villa – PSG",
+      "liga": "Liga Campionilor",
+      "selectie": "Peste 7.5 cornere",
+      "cota": 1.37,
+      "linii": [
+       "Meciuri directe analizate: 3.",
+       "Media cornerelor pe meci: 10,6 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Aston Villa – PSG – Peste 7.5 cornere: piață fără marjă 68%, formă 83%; absențe neverificate."
+      ],
+      "p": 75,
+      "pm": 68,
+      "pf": 83,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Aston Villa–PSG 1-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.96,
+    "sansa": 52.3,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Blackburn Rovers – Norwich City",
+      "liga": "Championship",
+      "selectie": "Peste 1.5",
+      "cota": 1.22,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Blackburn Rovers dă 1,3 și primește 1,5 goluri pe meci; Norwich City dă 2,0 și primește 0,9.",
+       "Meciurile Blackburn Rovers au în medie 2,8 goluri, cele ale Norwich City 2,9.",
+       "Meciuri directe analizate: 5.",
+       "Blackburn Rovers – Norwich City – Peste 1.5: piață fără marjă 78%, formă 75%, H2H 100%; absențe neverificate."
+      ],
+      "p": 81,
+      "pm": 78,
+      "pf": 75,
+      "ph": 100,
+      "val": -1,
+      "rezultat": "Blackburn Rovers–Norwich City 2-2"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Millwall – Sheffield United",
+      "liga": "Championship",
+      "selectie": "Sheffield United peste 0.5 goluri",
+      "cota": 1.32,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Millwall dă 1,0 și primește 1,7 goluri pe meci; Sheffield United dă 1,6 și primește 1,1.",
+       "Sheffield United marchează 1,6 pe meci, iar Millwall primește 1,7.",
+       "Meciuri directe analizate: 5.",
+       "Millwall – Sheffield United – Sheffield United peste 0.5 goluri: piață fără marjă 70%, formă 100%, H2H 60%; absențe neverificate."
+      ],
+      "p": 80,
+      "pm": 70,
+      "pf": 100,
+      "ph": 60,
+      "val": 4,
+      "rezultat": "Millwall–Sheffield United 2-2"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Queens Park Rangers – Wolverhampton",
+      "liga": "Championship",
+      "selectie": "Wolverhampton peste 0.5 goluri",
+      "cota": 1.22,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Queens Park Rangers dă 1,6 și primește 1,3 goluri pe meci; Wolverhampton dă 1,9 și primește 0,6.",
+       "Wolverhampton marchează 1,9 pe meci, iar Queens Park Rangers primește 1,3.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Queens Park Rangers – Wolverhampton – Wolverhampton peste 0.5 goluri: piață fără marjă 76%, formă 85%; absențe neverificate."
+      ],
+      "p": 81,
+      "pm": 76,
+      "pf": 85,
+      "ph": null,
+      "val": -1,
+      "rezultat": "Queens Park Rangers–Wolverhampton 0-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.73,
+    "sansa": 24.5,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "AS Roma – Sporting Lisabona",
+      "liga": "Liga Campionilor",
+      "selectie": "Sporting Lisabona peste 0.5 goluri",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): AS Roma dă 3,2 și primește 1,4 goluri pe meci; Sporting Lisabona dă 1,8 și primește 1,2.",
+       "Sporting Lisabona marchează 1,8 pe meci, iar AS Roma primește 1,4.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "AS Roma – Sporting Lisabona – Sporting Lisabona peste 0.5 goluri: piață fără marjă 67%, formă 80%; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 67,
+      "pf": 80,
+      "ph": null,
+      "val": 0,
+      "rezultat": "AS Roma–Sporting Lisabona 0-0"
+     },
+     {
+      "ora": "19:45",
+      "meci": "Viking – Feyenoord Rotterdam",
+      "liga": "Liga Campionilor",
+      "selectie": "1X",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Viking dă 3,2 și primește 2,1 goluri pe meci; Feyenoord Rotterdam dă 1,2 și primește 2,0.",
+       "Diferența de goluri pe meci: Viking 1,1, Feyenoord Rotterdam -0,8.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Viking – Feyenoord Rotterdam – 1X: piață fără marjă 67%, formă 75%; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 67,
+      "pf": 75,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Viking–Feyenoord Rotterdam 3-2"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Aston Villa – PSG",
+      "liga": "Liga Campionilor",
+      "selectie": "Peste 2.5",
+      "cota": 1.47,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Aston Villa dă 1,4 și primește 1,9 goluri pe meci; PSG dă 3,0 și primește 0,8.",
+       "Meciurile Aston Villa au în medie 3,3 goluri, cele ale PSG 3,8.",
+       "Meciuri directe analizate: 3.",
+       "Aston Villa – PSG – Peste 2.5: piață fără marjă 64%, formă 65%, H2H 100%; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 65,
+      "pf": 65,
+      "ph": 100,
+      "val": 4,
+      "rezultat": "Aston Villa–PSG 1-1"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Swansea City – Bolton Wanderers",
+      "liga": "Championship",
+      "selectie": "Peste 2.5",
+      "cota": 1.63,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Swansea City dă 1,7 și primește 1,7 goluri pe meci; Bolton Wanderers dă 1,7 și primește 1,9.",
+       "Meciurile Swansea City au în medie 3,4 goluri, cele ale Bolton Wanderers 3,6.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Swansea City – Bolton Wanderers – Peste 2.5: piață fără marjă 58%, formă 75%; absențe neverificate."
+      ],
+      "p": 67,
+      "pm": 58,
+      "pf": 75,
+      "ph": null,
+      "val": 5,
+      "rezultat": "Swansea City–Bolton Wanderers 1-2"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.71,
+    "sansa": 9.4,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Aston Villa – PSG",
+      "liga": "Liga Campionilor",
+      "selectie": "Peste 2.5",
+      "cota": 1.47,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Aston Villa dă 1,4 și primește 1,9 goluri pe meci; PSG dă 3,0 și primește 0,8.",
+       "Meciurile Aston Villa au în medie 3,3 goluri, cele ale PSG 3,8.",
+       "Meciuri directe analizate: 3.",
+       "Aston Villa – PSG – Peste 2.5: piață fără marjă 64%, formă 65%, H2H 100%; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 65,
+      "pf": 65,
+      "ph": 100,
+      "val": 4,
+      "rezultat": "Aston Villa–PSG 1-1"
+     },
+     {
+      "ora": "22:00",
+      "meci": "AS Roma – Sporting Lisabona",
+      "liga": "Liga Campionilor",
+      "selectie": "Peste 2.5",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): AS Roma dă 3,2 și primește 1,4 goluri pe meci; Sporting Lisabona dă 1,8 și primește 1,2.",
+       "Meciurile AS Roma au în medie 4,6 goluri, cele ale Sporting Lisabona 3,0.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "AS Roma – Sporting Lisabona – Peste 2.5: piață fără marjă 67%, formă 75%; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 67,
+      "pf": 75,
+      "ph": null,
+      "val": 0,
+      "rezultat": "AS Roma–Sporting Lisabona 0-0"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Swansea City – Bolton Wanderers",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.44,
+      "linii": [
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Media cornerelor pe meci: 9,7 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Swansea City – Bolton Wanderers – Peste 8.5 cornere: piață fără marjă 64%, formă 63%; absențe neverificate."
+      ],
+      "p": 64,
+      "pm": 64,
+      "pf": 63,
+      "ph": null,
+      "val": -6,
+      "rezultat": "Swansea City–Bolton Wanderers 1-2"
+     },
+     {
+      "ora": "19:45",
+      "meci": "Viking – Feyenoord Rotterdam",
+      "liga": "Liga Campionilor",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.5,
+      "linii": [
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Media cornerelor pe meci: 9,4 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Viking – Feyenoord Rotterdam – Peste 8.5 cornere: piață fără marjă 62%, formă 60%; absențe neverificate."
+      ],
+      "p": 61,
+      "pm": 62,
+      "pf": 60,
+      "ph": null,
+      "val": -6,
+      "rezultat": "Viking–Feyenoord Rotterdam 3-2"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Blackburn Rovers – Norwich City",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.39,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,7 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Blackburn Rovers – Norwich City – Peste 8.5 cornere: piață fără marjă 66%, formă 74%; absențe neverificate."
+      ],
+      "p": 70,
+      "pm": 66,
+      "pf": 74,
+      "ph": null,
+      "val": -2,
+      "rezultat": "Blackburn Rovers–Norwich City 2-2"
+     },
+     {
+      "ora": "22:00",
+      "meci": "West Ham – Middlesbrough",
+      "liga": "Championship",
+      "selectie": "X2",
+      "cota": 1.55,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): West Ham dă 1,7 și primește 1,4 goluri pe meci; Middlesbrough dă 1,8 și primește 1,1.",
+       "Diferența de goluri pe meci: West Ham 0,3, Middlesbrough 0,7.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "West Ham – Middlesbrough – X2: piață fără marjă 61%, formă 75%; absențe neverificate."
+      ],
+      "p": 68,
+      "pm": 61,
+      "pf": 75,
+      "ph": null,
+      "val": 3
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-07-rezumat",
   "data": "2026-12-07",
   "tip": "rezumat",
