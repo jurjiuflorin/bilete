@@ -125,7 +125,7 @@ $('#again').addEventListener('click', generate);
 $('#out').addEventListener('click', e => {
   const sw = e.target.closest('.g-sw'); if (sw && ticket) { const r = swapSelection(ticket, +sw.dataset.i, M(), { filters: filters() }); if (r.error) return toast('Nu există alt meci potrivit'); ticket = r; if (isSaved(r.id)) saveMine(r); showT(); return; }
   if (e.target.id === 'save' && ticket) { saveMine(ticket); showT(); toast('Bilet salvat în „Biletele mele”'); return; }
-  if (e.target.id === 'copy' && ticket) { const txt = `${ticket.mode === 'custom' ? 'Bilet personalizat' : 'Bilet ' + ticket.targetOdds + 'x'} · cotă ${ticket.totalOdds.toFixed(2)}\n` + ticket.selections.map(s => `${hhmm(s.kickoff)} ${s.home} – ${s.away}: ${typeLabel(s.type)} (${s.odds.toFixed(2)})`).join('\n'); navigator.clipboard && navigator.clipboard.writeText(txt).then(() => toast('Copiat'), () => toast('Nu am putut copia')); }
+  if (e.target.id === 'copy' && ticket) { const txt = `${ticket.mode === 'custom' ? 'Bilet personalizat' : 'Bilet ' + ticket.targetOdds + 'x'} · cotă ${ticket.totalOdds.toFixed(2)}\n` + ticket.selections.map(s => `${hhmm(s.kickoff)} ${s.home} – ${s.away}: ${typeLabel(s.type)} (${s.noOdds ? 'fără cotă' : s.odds.toFixed(2)})`).join('\n'); navigator.clipboard && navigator.clipboard.writeText(txt).then(() => toast('Copiat'), () => toast('Nu am putut copia')); }
 });
 
 // ---- biletele mele (salvate de tine, decontate din scoruri.json) ----
@@ -139,7 +139,7 @@ function renderMine() {
   $('#reqs').innerHTML = REQS.length ? `<div class="g-reqs"><h3>Cereri de cod în așteptare (${REQS.length})</h3><p class="g-hint">Încă nu au fost procesate. Dacă vrei să renunți la una, deschide-o și apasă „Close issue”, înainte să-mi spui să fac codurile.</p>${REQS.map(r => { const t = L.find(x => String(x.id) === r.id); return `<div class="g-rq"><span><b>${esc(LBL[(t && t.mode) || r.mode] || 'Bilet')} · cotă ${(t ? t.totalOdds : r.total) ? Number(t ? t.totalOdds : r.total).toFixed(2) : '–'}</b> · ${t ? t.selections.length : r.n_sel} selecții · ${hhmm(r.at)}</span><a href="${r.url}" target="_blank" rel="noopener">Anulează</a></div>`; }).join('')}</div>` : '';
   $('#mstats').innerHTML = L.length ? `<div class="g-sum"><div><b>${L.length}</b><span>generate</span></div><div><b>${w}</b><span>câștigate</span></div><div><b>${l}</b><span>pierdute</span></div><div><b>${L.length - w - l}</b><span>în așteptare</span></div></div>` : '';
   $('#mine').innerHTML = L.length ? J.map(({ t, sels, st }) => `<div class="g-mine-t ${st || ''}" data-id="${t.id}"><div class="h"><b>${LBL[t.mode] || 'Bilet'} · cotă ${ticketOdds(sels).toFixed(2)}</b><span>${STAT_[st] || 'în așteptare'} · ${hhmm(t.generatedAt)}</span></div>
-      <ul>${sels.map(s => `<li>${esc(s.home)} – ${esc(s.away)}: ${esc(typeLabel(s.type))} (${s.odds.toFixed(2)})${s.res ? `<span class="g-res ${s.res}">${STAT_[s.res]}</span>` : isCornerType(s.type) ? ' <i>(cornere: decontare manuală)</i>' : ''}</li>`).join('')}</ul>
+      <ul>${sels.map(s => `<li>${esc(s.home)} – ${esc(s.away)}: ${esc(typeLabel(s.type))} (${s.noOdds ? 'fără cotă' : s.odds.toFixed(2)})${s.res ? `<span class="g-res ${s.res}">${STAT_[s.res]}</span>` : isCornerType(s.type) ? ' <i>(cornere: decontare manuală)</i>' : ''}</li>`).join('')}</ul>
       ${codeBox(t)}<div class="g-act"><label>Cod agenție<input class="g-code" value="${esc(CODES[t.id] ? CODES[t.id].code : t.code || '')}" placeholder="ex. 990O-KLTRBB" maxlength="14"></label><button type="button" class="g-cp">Copiază</button><button type="button" class="g-del">Șterge</button></div></div>`).join('') : '<div class="g-msg">Încă nu ai bilete salvate. Generează unul din tabul „Generator” și apasă „Salvează biletul”.</div>';
 }
 const REPO = 'jurjiuflorin/bilete';
@@ -157,7 +157,7 @@ const STAT_ = { won: 'CÂȘTIGAT', lost: 'PIERDUT', void: 'ANULAT' };
 $('#mine').addEventListener('input', e => { if (!e.target.classList.contains('g-code')) return; const id = +e.target.closest('.g-mine-t').dataset.id; const L = LS.get('gen_mine', []); const t = L.find(x => x.id === id); if (t) { t.code = e.target.value.trim().toUpperCase(); LS.set('gen_mine', L); } });
 $('#mine').addEventListener('click', e => { const ask = e.target.closest('.g-ask'); if (ask) { const L = LS.get('gen_mine', []), t = L.find(x => x.id === +ask.dataset.ask); if (t) { t.req = Date.now(); LS.set('gen_mine', L); setTimeout(renderMine, 400); } return; } const card = e.target.closest('.g-mine-t'); if (!card) return; const id = +card.dataset.id; const L = LS.get('gen_mine', []); const t = L.find(x => x.id === id); if (!t) return;
   if (e.target.classList.contains('g-del')) { if (e.target.dataset.sure) { LS.set('gen_mine', L.filter(x => x.id !== id)); renderMine(); } else { e.target.dataset.sure = '1'; e.target.textContent = 'Sigur?'; setTimeout(() => { e.target.dataset.sure = ''; e.target.textContent = 'Șterge'; }, 2500); } }
-  if (e.target.classList.contains('g-cp')) { const txt = `${LBL[t.mode] || 'Bilet'} · cotă ${ticketOdds(t.selections).toFixed(2)}${t.code ? ' · cod ' + t.code : ''}\n` + t.selections.map(s => `${hhmm(s.kickoff)} ${s.home} – ${s.away}: ${typeLabel(s.type)} (${s.odds.toFixed(2)})`).join('\n'); navigator.clipboard && navigator.clipboard.writeText(txt).then(() => toast('Copiat'), () => toast('Nu am putut copia')); } });
+  if (e.target.classList.contains('g-cp')) { const txt = `${LBL[t.mode] || 'Bilet'} · cotă ${ticketOdds(t.selections).toFixed(2)}${t.code ? ' · cod ' + t.code : ''}\n` + t.selections.map(s => `${hhmm(s.kickoff)} ${s.home} – ${s.away}: ${typeLabel(s.type)} (${s.noOdds ? 'fără cotă' : s.odds.toFixed(2)})`).join('\n'); navigator.clipboard && navigator.clipboard.writeText(txt).then(() => toast('Copiat'), () => toast('Nu am putut copia')); } });
 
 // ---- lista meciurilor vulnerabile ----
 const sc = x => `${x.ft[0]}-${x.ft[1]} <span>(${x.ht[0]}-${x.ht[1]})</span>`;
@@ -180,17 +180,17 @@ let draft = LS.get('gen_draft', []); let draftOpen = false;
 const saveDraft = () => LS.set('gen_draft', draft);
 function renderDraft() {
   const bar = $('#draft'); if (!draft.length) { bar.hidden = true; bar.innerHTML = ''; return; }
-  const tot = draft.reduce((a, s) => a * s.odds, 1); bar.hidden = false;
+  const tot = draft.reduce((a, s) => a * s.odds, 1), nOd = draft.filter(s => s.noOdds).length; bar.hidden = false;
   bar.innerHTML = `<div class="g-dh"><button type="button" class="g-dt" data-a="toggle">Biletul meu: <b>${draft.length}</b> ${draft.length === 1 ? 'selecție' : 'selecții'} · cotă <b>${draft.length > new Set(draft.map(d => d.matchId)).size ? '≈' : ''}${tot.toFixed(2)}</b> <span>${draftOpen ? '▾' : '▴'}</span></button><span><button type="button" data-a="clear">Golește</button><button type="button" class="g-primary" data-a="save">Salvează</button></span></div>`
-    + (draftOpen ? `<ul class="g-dl">${draft.map((s, i) => `<li><span><b>${esc(s.home)} – ${esc(s.away)}</b><small>${hhmm(s.kickoff)} · ${esc(typeLabel(s.type))}</small></span><i>${s.odds.toFixed(2)}</i><button type="button" data-a="rm" data-i="${i}" aria-label="Scoate">×</button></li>`).join('')}</ul>` : '');
+    + (draftOpen ? `<ul class="g-dl">${draft.map((s, i) => `<li><span><b>${esc(s.home)} – ${esc(s.away)}</b><small>${hhmm(s.kickoff)} · ${esc(typeLabel(s.type))}</small></span><i>${(s.noOdds ? 'fără cotă' : s.odds.toFixed(2))}</i><button type="button" data-a="rm" data-i="${i}" aria-label="Scoate">×</button></li>`).join('')}</ul>` : '');
 }
 $('#vul').addEventListener('click', e => {
-  const b = e.target.closest('.g-pk'); if (!b) return; if (b.dataset.off) { toast('Fără cotă Superbet la acest meci: nu se poate pune pe bilet'); return; }
-  const m = DATA.matches.find(x => String(x.matchId) === b.dataset.mid), x = m && m.markets.find(y => y.type === b.dataset.t); if (!m || !x || !(x.odds > 1)) return;
+  const b = e.target.closest('.g-pk'); if (!b) return; 
+  const m = DATA.matches.find(x => String(x.matchId) === b.dataset.mid), x = m && m.markets.find(y => y.type === b.dataset.t); if (!m || !x) return;
   const i = draft.findIndex(d => d.matchId === m.matchId && d.type === x.type);
   if (i >= 0) draft.splice(i, 1);
   else { // Bet Builder: mai multe piețe per meci
-    draft.push({ matchId: m.matchId, home: m.home, away: m.away, league: m.league, kickoff: m.kickoff, type: x.type, odds: x.odds, percentage: x.percentage, hitHome: x.hitHome, hitAway: x.hitAway, sampleSize: x.sampleSize, model: x.model }); draft.sort((a, c) => new Date(a.kickoff) - new Date(c.kickoff)); }
+    draft.push({ matchId: m.matchId, home: m.home, away: m.away, league: m.league, kickoff: m.kickoff, type: x.type, odds: x.odds > 1 ? x.odds : 1, noOdds: !(x.odds > 1) || undefined, percentage: x.percentage, hitHome: x.hitHome, hitAway: x.hitAway, sampleSize: x.sampleSize, model: x.model }); draft.sort((a, c) => new Date(a.kickoff) - new Date(c.kickoff)); }
   saveDraft(); renderVul(); renderDraft();
 });
 $('#draft').addEventListener('click', e => {
@@ -212,7 +212,7 @@ function renderTest() {
     return `<tr><td>${label}</td><td>${L.length}</td><td>${w}</td><td>${l}</td><td>${p}</td><td>${dec ? Math.round(100 * w / dec) + '%' : '–'}</td><td>${dec ? (roi >= 0 ? '+' : '') + roi.toFixed(1) : '–'}</td></tr>`; };
   $('#tstats').innerHTML = all.length ? `<table class="g-tab"><thead><tr><th>Tip</th><th>Bilete</th><th>Câștigate</th><th>Pierdute</th><th>În așteptare</th><th>Reușită</th><th>Profit (unități)</th></tr></thead><tbody>${['challenge', 'cota2', 'cota5', 'cota10'].map(id => row(({ challenge: 'Challenge', cota2: 'Cotă 2', cota5: 'Cotă 5', cota10: 'Cotă 10' })[id], all.filter(t => t.id === id))).join('')}${row('<b>Total</b>', all)}</tbody></table>` : '';
   $('#tlist').innerHTML = days.length ? days.map(d => `<h3 class="g-day">${d.split('-').reverse().join('.')}</h3>` + Object.values(TEST.days[d].tickets).map(t => `<div class="g-mine-t ${t.status || ''}"><div class="h"><b>${esc(t.label)} · cotă ${t.totalOdds.toFixed(2)}</b><span>${STAT[t.status] || 'în așteptare'}</span></div>
-      <ul>${t.selections.map(s => `<li>${hhmm(s.kickoff)} · ${esc(s.home)} – ${esc(s.away)}: ${esc(typeLabel(s.type))} (${s.odds.toFixed(2)}) <small>${esc(s.league)}</small>${s.res ? `<span class="g-res ${s.res}">${STAT[s.res]}</span>` : ''}</li>`).join('')}</ul></div>`).join('')).join('') : '<div class="g-msg">Încă nu există bilete de test. Primul apare după următoarea actualizare, într-o zi cu meciuri în ligile alese.</div>';
+      <ul>${t.selections.map(s => `<li>${hhmm(s.kickoff)} · ${esc(s.home)} – ${esc(s.away)}: ${esc(typeLabel(s.type))} (${s.noOdds ? 'fără cotă' : s.odds.toFixed(2)}) <small>${esc(s.league)}</small>${s.res ? `<span class="g-res ${s.res}">${STAT[s.res]}</span>` : ''}</li>`).join('')}</ul></div>`).join('')).join('') : '<div class="g-msg">Încă nu există bilete de test. Primul apare după următoarea actualizare, într-o zi cu meciuri în ligile alese.</div>';
 }
 $('#seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; for (const x of $('#seg').children) x.setAttribute('aria-pressed', String(x === b)); $('#v-gen').hidden = b.dataset.v !== 'gen'; $('#v-mine').hidden = b.dataset.v !== 'mine'; $('#v-test').hidden = b.dataset.v !== 'test'; });
 renderModes(); renderTypes(); load();
