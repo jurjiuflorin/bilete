@@ -1,33 +1,33 @@
 {
- "generat": "2026-12-07T16:31:27.130Z",
- "total": 687,
+ "generat": "2026-12-08T05:33:26.924Z",
+ "total": 706,
  "categorii": {
   "goluri": {
-   "n": 182,
-   "rata": 0.648,
-   "estimat": 0.669,
-   "bias": 0.021,
-   "roi": -0.057,
-   "clv": null,
-   "clv_n": 0
+   "n": 186,
+   "rata": 0.651,
+   "estimat": 0.668,
+   "bias": 0.017,
+   "roi": -0.049,
+   "clv": -0.0086,
+   "clv_n": 4
   },
   "gg": {
-   "n": 179,
-   "rata": 0.654,
-   "estimat": 0.645,
-   "bias": -0.009,
-   "roi": 0.002,
-   "clv": null,
-   "clv_n": 0
+   "n": 184,
+   "rata": 0.658,
+   "estimat": 0.643,
+   "bias": -0.015,
+   "roi": 0.012,
+   "clv": -0.0106,
+   "clv_n": 5
   },
   "cornere": {
-   "n": 182,
-   "rata": 0.637,
-   "estimat": 0.748,
-   "bias": 0.111,
-   "roi": -0.093,
-   "clv": null,
-   "clv_n": 0
+   "n": 187,
+   "rata": 0.642,
+   "estimat": 0.746,
+   "bias": 0.105,
+   "roi": -0.086,
+   "clv": 0.003,
+   "clv_n": 5
   },
   "cartonase": {
    "n": 38,
@@ -39,13 +39,13 @@
    "clv_n": 0
   },
   "sub": {
-   "n": 106,
-   "rata": 0.632,
-   "estimat": 0.69,
+   "n": 111,
+   "rata": 0.631,
+   "estimat": 0.688,
    "bias": 0.057,
-   "roi": -0.091,
-   "clv": null,
-   "clv_n": 0
+   "roi": -0.093,
+   "clv": 0.0028,
+   "clv_n": 5
   }
  }
 }
