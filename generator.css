@@ -208,3 +208,33 @@ body.gpage .toast{background:var(--ac);color:var(--ac-i)}
 .g-dl li i{font:700 15px var(--slip);font-style:normal;color:var(--ac)}
 .g-dl li button{border:0;background:none;color:var(--dim);font-size:22px;cursor:pointer}
 body.gpage .gmain{padding-bottom:90px}
+
+/* ===== pagina de start: aspect mai aerisit, folosește tot ecranul ===== */
+.gen{max-width:1240px}
+.g-gh{text-align:left;margin:0 0 22px}
+.g-gh h1{font-size:clamp(30px,4vw,46px)}
+.g-sub-t{font-size:16px}
+.g-info{max-width:none;margin:0 0 22px;text-align:left;display:flex;align-items:center;gap:14px;padding:14px 20px;background:linear-gradient(90deg,rgba(246,226,74,.10),rgba(14,19,31,.8) 60%)}
+.g-info small{margin:0;white-space:nowrap}
+.g-seg{margin:0 0 22px;width:auto;display:inline-flex}
+#v-gen{display:grid;gap:18px;align-items:start}
+#v-gen>*{margin:0;min-width:0}
+.g-modes{gap:14px}
+.g-modes>*{transition:transform .15s,border-color .15s,background .15s}
+.g-modes>*:hover{transform:translateY(-2px);border-color:rgba(246,226,74,.45)}
+.g-cust,.g-adv{border-radius:18px;padding:20px 22px}
+.g-cta{justify-content:flex-start}
+.g-sec{margin-top:10px}
+.g-sec>h2{font-size:26px;margin:6px 0 14px}
+.g-vm{transition:border-color .15s,box-shadow .15s;margin:0}
+.g-vm:hover{border-color:rgba(246,226,74,.35);box-shadow:0 10px 30px rgba(0,0,0,.35)}
+@media(min-width:1000px){
+  #v-gen{grid-template-columns:repeat(12,minmax(0,1fr))}
+  #v-gen>*{grid-column:1/-1}
+  .g-modes{grid-template-columns:repeat(6,1fr)}
+  #kbar{grid-column:span 4}
+  #dbar{grid-column:span 8}
+  #vul{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;align-items:start}
+}
+@media(min-width:1500px){#vul{grid-template-columns:repeat(3,minmax(0,1fr))}.gen{max-width:1440px}}
+@media(max-width:999px){.g-info{flex-direction:column;align-items:flex-start;gap:6px}}

@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Gazeta de Bilete</title>
+<title>Gazeta de Bilete · Generator</title>
 <meta name="theme-color" content="#070a12">
-<meta name="description" content="Biletele zilnice, codurile de agenție și scorurile live.">
+<meta name="description" content="Generează bilete din meciurile vulnerabile, pe baza ultimelor 5 meciuri ale fiecărei echipe.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" type="image/png" sizes="192x192" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
@@ -16,41 +16,79 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Martian+Mono:wdth,wght@87.5..112.5,400..700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css?v=91">
-<link rel="stylesheet" href="generator.css?v=16">
+<link rel="stylesheet" href="generator.css?v=17">
 </head>
 <body class="gpage">
-<div class="shell"><nav class="side" aria-label="Meniu"><a class="logo" href="./"><span class="lg">G</span><span class="lt">Gazeta de Bilete</span></a><ul id="tabs"><li><button type="button" data-tab="p" aria-selected="true"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>De jucat</span><span class="n" id="n-p"></span></button></li><li><button type="button" data-tab="s" aria-selected="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8z"/></svg><span>Sugestii</span></button></li><li><button type="button" data-tab="x" aria-selected="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M12 14v4M8 20h8"/></svg><span>Challenge</span></button></li><li><button type="button" data-tab="m" aria-selected="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M3 12h18"/></svg><span>Meciuri azi</span></button></li><li><button type="button" data-tab="c" aria-selected="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Calendar</span></button></li><li><button type="button" data-tab="h" aria-selected="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4M12 8v4l3 2"/></svg><span>Istoric</span><span class="n" id="n-h"></span></button></li><li><button type="button" data-tab="r" aria-selected="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Rezultate</span></button></li><li><button type="button" data-tab="b" aria-selected="false"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Blog</span></button></li><li><a href="generator.html"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><span>Generator</span></a></li></ul></nav><main class="gmain home">
-  <header class="head">
-    <div>
-      <h1>Gazeta de Bilete</h1>
-      <p class="next" id="next">Se încarcă biletele…</p>
-    </div>
-    <div class="board" aria-label="Scor bilete">
-      <div class="p"><b id="s-p">–</b><span>de jucat</span></div>
-      <div class="w"><b id="s-w">–</b><span>câștigate</span></div>
-      <div class="l"><b id="s-l">–</b><span>pierdute</span></div>
-    </div>
+<div class="shell"><nav class="side" aria-label="Meniu"><a class="logo" href="./"><span class="lg">G</span><span class="lt">Gazeta de Bilete</span></a><ul><li><a href="bilete.html#p"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-8 9 8"/><path d="M5 10v10h14V10"/></svg><span>De jucat</span></a></li><li><a href="bilete.html#s"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9l-4.7 1.8L12 15.5l-1.8-4.7L5.5 9l4.7-1.3z"/><path d="M18 15l.8 2.2L21 18l-2.2.8L18 21l-.8-2.2L15 18l2.2-.8z"/></svg><span>Sugestii</span></a></li><li><a href="bilete.html#x"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M12 14v4M8 20h8"/></svg><span>Challenge</span></a></li><li><a href="bilete.html#m"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M12 5v14M3 12h18"/></svg><span>Meciuri azi</span></a></li><li><a href="bilete.html#c"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span>Calendar</span></a></li><li><a href="bilete.html#h"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12a8 8 0 1 0 3-6.2"/><path d="M4 4v4h4M12 8v4l3 2"/></svg><span>Istoric</span></a></li><li><a href="bilete.html#r"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg><span>Rezultate</span></a></li><li><a href="bilete.html#b"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg><span>Blog</span></a></li><li><a class="act" href="./" aria-current="page"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg><span>Generator</span></a></li></ul></nav><main class="gmain"><div class="gen">
+  <header class="g-gh">
+    <h1>Generator de bilete</h1>
+    <p class="g-sub-t">Construiește un bilet din meciurile vulnerabile de azi.</p>
   </header>
+  <div class="g-info"><small>MECIURI VULNERABILE</small><p id="sub">Se încarcă meciurile…</p></div>
 
-  <div class="bar">
-    <div class="chips" id="chips" aria-label="Tip bilet"></div>
-    <input class="search" id="q" type="search" placeholder="Caută o echipă" aria-label="Caută o echipă">
+  <div class="g-seg" id="seg"><button type="button" data-v="gen" aria-pressed="true">Generator</button><button type="button" data-v="mine" aria-pressed="false">Biletele mele <span id="nmine"></span></button></div>
+  <div id="v-gen">
+  <section class="g-modes" id="modes" aria-label="Alege cota țintă"></section>
+
+  <section class="g-cust" id="kbar">
+    <div class="g-cl"><span>Prag semnal (meciuri din ultimele 5)</span><div class="g-chips" id="cust-k"></div></div>
+  </section>
+
+  <section class="g-cust" id="dbar">
+    <div class="g-cl"><span>Perioadă</span><div class="g-chips" id="cust-dn"></div></div>
+    <div class="g-cl"><span>Sau alege zilele</span><div class="g-chips" id="cust-d"></div></div>
+  </section>
+
+  <section class="g-cust" id="cust" hidden>
+    <div class="g-cl"><span>Număr de meciuri</span><div class="g-chips" id="legs-chips"></div><input id="legs" type="number" min="2" max="30" inputmode="numeric" aria-label="Număr de meciuri (2-30)"></div>
+    <div class="g-cl"><span>Cotă țintă totală (opțional)</span><input id="ctarget" type="number" min="1.5" step="0.5" inputmode="decimal" placeholder="gol = cele mai sigure meciuri"></div>
+    <div class="g-cl"><span>Alegerea cotei pe meci</span><div class="g-chips" id="cstrat"></div></div>
+    <p class="g-hint" id="cust-hint"></p>
+  </section>
+
+  <details class="g-adv" id="adv">
+    <summary><span><b>Filtre avansate</b><small id="adv-sum">Piețe implicite</small></span><i aria-hidden="true">⌄</i></summary>
+    <div class="g-adv-body">
+      <h3>Semnal minim (din 5 meciuri, la ambele echipe)</h3>
+      <div class="chips2" id="kmin"></div>
+      <h3>Ligi</h3>
+      <div class="chips2" id="leagues"></div>
+      <h3>Piață</h3>
+      <div class="chips2" id="types"></div>
+      <div class="g-two">
+        <label>Cotă minimă pe selecție<input id="minO" type="number" step="0.01" min="1" placeholder="ex. 1.30" inputmode="decimal"></label>
+        <label>Cotă maximă pe selecție<input id="maxO" type="number" step="0.01" min="1" placeholder="ex. 1.80" inputmode="decimal"></label>
+      </div>
+      <button type="button" class="g-lnk" id="reset">Resetează filtrele</button>
+    </div>
+  </details>
+
+  <div class="g-cta">
+    <button type="button" class="go" id="go">Generează bilet</button>
+    <button type="button" class="go ghost" id="again" hidden>Generează din nou</button>
   </div>
 
-  <div id="list"></div>
+  <div id="out"></div>
 
-  <footer>Cotele și șansele sunt estimări din statistici și se pot schimba până plasezi biletul. Scorurile live, cotele și statisticile meciurilor vin de la Superbet. Codul se folosește în agenția Superbet. Pariază doar sume pe care îți permiți să le pierzi.</footer>
-</main></div>
 
-<div class="sheet" id="sheet" hidden>
-  <div class="sheet-bg" data-close></div>
-  <div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="sh-title">
-    <button class="sheet-x" type="button" data-close aria-label="Închide">×</button>
-    <div id="sheet-body"></div>
+  <section class="g-sec">
+    <h2>Meciuri vulnerabile <span class="g-cnt" id="vcnt"></span></h2>
+    <div class="g-chips" id="vmode" style="margin-bottom:12px"></div>
+    <p class="g-hint">Vulnerabil = cel puțin 2 piețe la care ambele echipe ating pragul ales (implicit 4/5) în ultimele 5 meciuri. La cornere nu avem istoric pe meci, deci semnalul vine din media pe sezon.</p>
+    <div id="vul"></div>
+  </section>
+
   </div>
-</div>
-
+  <div id="v-mine" hidden>
+    <p class="g-hint">Biletele pe care le salvezi din Generator, păstrate pe acest dispozitiv. Biletele nu se plasează de aici: le pregătim pentru agenție și primești codul, pe care îl poți nota la fiecare bilet.</p>
+    <div id="reqs"></div>
+    <div id="mstats"></div>
+    <div id="mine"></div>
+  </div>
+  <footer class="g-gf">18+ · Joacă responsabil. Statisticile pe ultimele 5 meciuri nu garantează rezultate, iar cotele se pot schimba până plasezi biletul. Cotele și statisticile vin de la Superbet. Nu plasăm pariuri în numele tău.</footer>
+</div></main></div>
+<div class="g-draft" id="draft" hidden></div>
 <div class="toast" id="toast" role="status"></div>
-<script src="app.js?v=93"></script>
+<script type="module" src="generator.js?v=23"></script>
 </body>
 </html>

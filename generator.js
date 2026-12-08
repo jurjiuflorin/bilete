@@ -9,7 +9,7 @@ const toast = m => { const t = $('#toast'); t.textContent = m; t.classList.add('
 const MODE_INFO = { c2: 'Cotă 2 · sigur', custom: '2–30 meciuri', '5x': 'Cel mai sigur', '10x': 'Risc mic', '25x': 'Risc mediu', '50x': 'Risc mare' };
 let cLegs = +LS.get('gen_legs', 8) || 8, cTarget = LS.get('gen_ct', ''), cStrat = LS.get('gen_cs', 'lowest');
 let DATA = { matches: [] }, SCORES = {}, mode = LS.get('gen_mode', '5x'), types = new Set(LS.get('gen_types', DEFAULT_TYPES)), ticket = null;
-let days = new Set(LS.get('gen_days', [])), minO = LS.get('gen_minO', ''), maxO = LS.get('gen_maxO', ''), leagues = new Set(LS.get('gen_leagues', [])), TEST = { days: {} }, CODES = {}, REQS = [], kmin = +LS.get('gen_k', 4);
+let days = new Set(LS.get('gen_days', [])), minO = LS.get('gen_minO', ''), maxO = LS.get('gen_maxO', ''), leagues = new Set(LS.get('gen_leagues', [])), CODES = {}, REQS = [], kmin = +LS.get('gen_k', 4);
 
 function sub() {
   const n = M().filter(m => m.vulnerable && new Date(m.kickoff) > Date.now()).length;
@@ -22,8 +22,7 @@ async function load() {
   sub();
   try { CODES = await (await fetch('generator/coduri.json' + bust, { cache: 'no-store' })).json(); } catch (e) { CODES = {}; }
   try { const r = await (await fetch(`https://api.github.com/repos/jurjiuflorin/bilete/issues?labels=cod&state=open&per_page=30&t=${Date.now()}`)).json(); REQS = (Array.isArray(r) ? r : []).filter(i => !i.pull_request && i.user && i.user.login === 'jurjiuflorin').map(i => { const m = /```json\s*([\s\S]*?)```/.exec(i.body || ''); let d = {}; try { d = JSON.parse(m[1]); } catch (e) {} return { n: i.number, url: i.html_url, id: String(d.id || (/bilet (\d+)/.exec(i.title) || [])[1] || ''), mode: d.mode, total: d.total, n_sel: (d.sel || []).length, at: i.created_at }; }); } catch (e) { REQS = []; }
-  try { TEST = await (await fetch('generator/bilete.json' + bust, { cache: 'no-store' })).json(); } catch (e) { TEST = { days: {} }, kmin = +LS.get('gen_k', 4); }
-  renderDays(); renderK(); renderVul(); renderDraft(); renderMine(); renderLeagues(); renderTypes(); renderTest();
+  renderDays(); renderK(); renderVul(); renderDraft(); renderMine(); renderLeagues(); renderTypes();
 }
 
 // ---- moduri + filtre ----
@@ -209,14 +208,5 @@ $('#vmode').addEventListener('click', e => { const b = e.target.closest('button'
 
 // ---- rubrica „Bilete generator (test)” ----
 const STAT = { won: 'CÂȘTIGAT', lost: 'PIERDUT', void: 'ANULAT' };
-function renderTest() {
-  const days = Object.keys(TEST.days || {}).filter(d => Object.keys(TEST.days[d].tickets || {}).length).sort().reverse(), all = days.flatMap(d => Object.values(TEST.days[d].tickets));
-  const row = (label, L) => { const w = L.filter(t => t.status === 'won').length, l = L.filter(t => t.status === 'lost').length, p = L.length - w - l, dec = w + l;
-    const roi = dec ? L.filter(t => t.status).reduce((s, t) => s + (t.status === 'won' ? t.totalOdds - 1 : t.status === 'lost' ? -1 : 0), 0) : 0;
-    return `<tr><td>${label}</td><td>${L.length}</td><td>${w}</td><td>${l}</td><td>${p}</td><td>${dec ? Math.round(100 * w / dec) + '%' : '–'}</td><td>${dec ? (roi >= 0 ? '+' : '') + roi.toFixed(1) : '–'}</td></tr>`; };
-  $('#tstats').innerHTML = all.length ? `<table class="g-tab"><thead><tr><th>Tip</th><th>Bilete</th><th>Câștigate</th><th>Pierdute</th><th>În așteptare</th><th>Reușită</th><th>Profit (unități)</th></tr></thead><tbody>${['challenge', 'cota2', 'cota5', 'cota10'].map(id => row(({ challenge: 'Challenge', cota2: 'Cotă 2', cota5: 'Cotă 5', cota10: 'Cotă 10' })[id], all.filter(t => t.id === id))).join('')}${row('<b>Total</b>', all)}</tbody></table>` : '';
-  $('#tlist').innerHTML = days.length ? days.map(d => `<h3 class="g-day">${d.split('-').reverse().join('.')}</h3>` + Object.values(TEST.days[d].tickets).map(t => `<div class="g-mine-t ${t.status || ''}"><div class="h"><b>${esc(t.label)} · cotă ${t.totalOdds.toFixed(2)}</b><span>${STAT[t.status] || 'în așteptare'}</span></div>
-      <ul>${t.selections.map(s => `<li>${hhmm(s.kickoff)} · ${esc(s.home)} – ${esc(s.away)}: ${esc(typeLabel(s.type))} (${s.noOdds ? 'fără cotă' : s.odds.toFixed(2)}) <small>${esc(s.league)}</small>${s.res ? `<span class="g-res ${s.res}">${STAT[s.res]}</span>` : ''}</li>`).join('')}</ul></div>`).join('')).join('') : '<div class="g-msg">Încă nu există bilete de test. Primul apare după următoarea actualizare, într-o zi cu meciuri în ligile alese.</div>';
-}
-$('#seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; for (const x of $('#seg').children) x.setAttribute('aria-pressed', String(x === b)); $('#v-gen').hidden = b.dataset.v !== 'gen'; $('#v-mine').hidden = b.dataset.v !== 'mine'; $('#v-test').hidden = b.dataset.v !== 'test'; });
+$('#seg').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; for (const x of $('#seg').children) x.setAttribute('aria-pressed', String(x === b)); $('#v-gen').hidden = b.dataset.v !== 'gen'; $('#v-mine').hidden = b.dataset.v !== 'mine'; });
 renderModes(); renderTypes(); load();

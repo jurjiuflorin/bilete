@@ -65,6 +65,25 @@ const LEAGUES = [
   ['Copa del Rey', /^spania - (copa del rey|cupa regelui)$/],
   ['DFB-Pokal', /^germania - (dfb ?pokal|cupa)$/],
   ['Coupe de France', /^franta - (coupe de france|cupa)$/],
+  // divizii inferioare și alte ligi prezente în oferta Superbet
+  ['League One', /^anglia - league one$/],
+  ['League Two', /^anglia - league two$/],
+  ['Eerste Divisie', /^olanda - eerste divisie$/],
+  ['Liga Portugal 2', /^portugalia - liga 2$/],
+  ['Serie C', /^italia - serie c( - gr\.[a-c])?$/],
+  ['3. Liga', /^germania - 3\. liga$/],
+  ['Championship (Scoția)', /^scotia - championship$/],
+  ['Challenger Pro League', /^belgia - challenger pro league$/],
+  ['2. Liga (Austria)', /^austria - 2\.liga$/],
+  ['Challenge League (Elveția)', /^elvetia - challenge league$/],
+  ['I Liga (Polonia)', /^polonia - i liga$/],
+  ['J2 League', /^japonia - j2 league$/],
+  ['2. Lig (Turcia)', /^turcia - 2\. lig$/],
+  ['Superbet League 2 (Grecia)', /^grecia - superbet league 2$/],
+  ['Liga 2 (România)', /^romania - liga 2$/],
+  ['Premiership (Irlanda de Nord)', /^irlanda de nord - premiership$/],
+  ['Super League (Indonezia)', /^indonezia - super league$/],
+  ['Super League (India)', /^india - super league$/],
 ];
 const EVITA = /tottenham|spurs|man(chester|\.)?\s*(united|utd)/i;
 const nrm = x => (x || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
@@ -83,11 +102,14 @@ for (const t of ((st0.data || st0).tournaments || [])) {
   const n = nrm(t.localNames && (t.localNames['ro-RO'] || Object.values(t.localNames)[0])).replace(/\s+/g, ' ').trim();
   const i = LEAGUES.findIndex(L => L[1].test(n)); if (i >= 0) T.set(String(t.id), i); else if (/^(cehia|grecia|polonia|croatia|elvetia|scotia|austria) - /.test(n)) unmatched.add(n);
 }
+globalThis.__tournNames = new Map(((st0.data || st0).tournaments || []).map(t => [String(t.id), nrm(t.localNames && (t.localNames['ro-RO'] || Object.values(t.localNames)[0]))]));
 console.log('turnee potrivite', T.size, 'nepotrivite (verifică numele):', [...unmatched].slice(0, 20).join(' | '));
 const ZILE = Math.max(2, Math.min(7, +process.env.GEN_ZILE || 7)); // implicit azi + mâine; poate fi mărit manual (cel mult 7)
 const h0 = Math.floor(now / 36e5) * 36e5;
 const ev = await getJ(OB + '/v3/ro-RO/events?index=active-prematch&startDate=' + new Date(h0 - 3 * 36e5).toISOString().replace(/\.\d+Z/, '.000Z') + '&endDate=' + new Date(h0 + (ZILE * 24 + 6) * 36e5).toISOString().replace(/\.\d+Z/, '.000Z'));
 const days = new Set(Array.from({ length: ZILE }, (_, i) => dayKey(new Date(+now + i * 24 * 36e5)))); const list = [];
+{ const c = {}; for (const e of (ev.events || [])) { const f = e.fixture || {}; if (f.sport_id !== 5 || T.has(String(f.tournament_id))) continue; const n = globalThis.__tournNames.get(String(f.tournament_id)) || '?'; if (/\(f\)|u1\d|u2\d|youth|cupa|amicale|simulat|esoccer|virtual/i.test(n)) continue; c[n] = (c[n] || 0) + 1; }
+  console.log('competiții din oferta Superbet NEacoperite (meciuri):', Object.entries(c).sort((x, y) => y[1] - x[1]).slice(0, 40).map(([n, k]) => n + ' ' + k).join(' | ')); }
 for (const e of (ev.events || [])) {
   const f = e.fixture || {}; if (f.sport_id !== 5) continue;
   const li = T.get(String(f.tournament_id)); if (li == null) continue;
@@ -121,7 +143,7 @@ const analyze = async m => {
 };
 const res = await pool(list, 3, analyze);
 // a doua trecere, mai lent, doar pentru meciurile la care cotele nu s-au putut citi (limitare de ritm din partea serverului)
-const failed = list.filter((m, k) => !res[k]).sort((a, b) => a.when - b.when).slice(0, 60);
+const failed = list.filter((m, k) => !res[k]).sort((a, b) => a.when - b.when).slice(0, 120);
 if (failed.length) { console.log('a doua trecere pentru', failed.length, 'meciuri'); await new Promise(r => setTimeout(r, 20000)); const r2 = await pool(failed, 1, async m => { await new Promise(r => setTimeout(r, 1200)); return analyze(m); }); failed.forEach((m, k) => { if (r2[k]) res[list.indexOf(m)] = r2[k]; }); }
 const matches = res.filter(Boolean).filter(m => m.markets.some(x => x.sampleSize ? Math.min(x.hitHome, x.hitAway) >= 3 : x.percentage >= 60)).sort((a, b) => (b.signals - a.signals) || (new Date(a.kickoff) - new Date(b.kickoff)));
 fs.writeFileSync('generator/azi.json', JSON.stringify({ generatedAt: now.toISOString(), day: key, analyzed: res.filter(Boolean).length, defaultTypes: DEFAULT_TYPES, matches }) + '\n');
