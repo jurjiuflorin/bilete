@@ -258,5 +258,15 @@
   "status": "pierdut",
   "rezultat": "Osasuna–Elche 2-0 · Ajax Amsterdam–Utrecht 4-0 · Everton–Fulham 2-2 · Newcastle–Sunderland 0-1 · Estrela Amadora–Gil Vicente 1-0",
   "at": "2026-12-06T19:26:20.757Z"
+ },
+ "2026-12-08-pariu": {
+  "status": "câștigat",
+  "rezultat": "Swansea City–Bolton Wanderers 1-2",
+  "at": "2026-12-08T21:40:12.152Z"
+ },
+ "2026-12-08-cota10": {
+  "status": "pierdut",
+  "rezultat": "Swansea City–Bolton Wanderers 1-2 (17 cornere) · Viking–Feyenoord Rotterdam 3-2 (9 cornere) · Blackburn Rovers–Norwich City 2-2 (7 cornere)",
+  "at": "2026-12-08T21:40:12.637Z"
  }
 }
