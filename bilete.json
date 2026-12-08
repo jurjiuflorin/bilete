@@ -5551,5 +5551,117 @@
    14889053
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-08-challenge",
+  "data": "2026-12-08",
+  "tip": "Challenge 1.40",
+  "cota": 1.37,
+  "sansa": 0.754,
+  "status": "în așteptare",
+  "cod": "991D-KKHV2N",
+  "selectii": "22:00 Aston Villa – PSG: Peste 7.5 cornere (1.37)",
+  "rezultat": "",
+  "motive": [
+   "Aston Villa – PSG – Peste 7.5 cornere: piață fără marjă 68%, formă 83%; absențe neverificate."
+  ],
+  "ids": [
+   15005953
+  ],
+  "sport": "fotbal",
+  "ciclu": 8,
+  "pas": 8
+ },
+ {
+  "id": "2026-12-08-cota2",
+  "data": "2026-12-08",
+  "tip": "Cotă 2",
+  "cota": 1.96,
+  "sansa": 0.5229,
+  "status": "în așteptare",
+  "cod": "990K-NHI2B2",
+  "selectii": "21:45 Blackburn Rovers – Norwich City: Peste 1.5 (1.22) · 21:45 Millwall – Sheffield United: Sheffield United peste 0.5 goluri (1.32) · 21:45 Queens Park Rangers – Wolverhampton: Wolverhampton peste 0.5 goluri (1.22)",
+  "rezultat": "",
+  "motive": [
+   "Blackburn Rovers – Norwich City – Peste 1.5: piață fără marjă 78%, formă 75%, H2H 100%; absențe neverificate.",
+   "Millwall – Sheffield United – Sheffield United peste 0.5 goluri: piață fără marjă 70%, formă 100%, H2H 60%; absențe neverificate.",
+   "Queens Park Rangers – Wolverhampton – Wolverhampton peste 0.5 goluri: piață fără marjă 76%, formă 85%; absențe neverificate."
+  ],
+  "ids": [
+   14919648,
+   14919649,
+   14919650
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-08-pariu",
+  "data": "2026-12-08",
+  "tip": "Pariul zilei",
+  "cota": 1.63,
+  "sansa": 0.666,
+  "status": "în așteptare",
+  "cod": "991B-KK4U1K",
+  "selectii": "21:45 Swansea City – Bolton Wanderers: Peste 2.5 (1.63)",
+  "rezultat": "",
+  "motive": [
+   "Swansea City – Bolton Wanderers – Peste 2.5: piață fără marjă 58%, formă 75%; absențe neverificate."
+  ],
+  "ids": [
+   14919651
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-08-cota5",
+  "data": "2026-12-08",
+  "tip": "Cotă 5",
+  "cota": 4.73,
+  "sansa": 0.2448,
+  "status": "în așteptare",
+  "cod": "9914-WM89QH",
+  "selectii": "22:00 AS Roma – Sporting Lisabona: Sporting Lisabona peste 0.5 goluri (1.39) · 19:45 Viking – Feyenoord Rotterdam: 1X (1.42) · 22:00 Aston Villa – PSG: Peste 2.5 (1.47) · 21:45 Swansea City – Bolton Wanderers: Peste 2.5 (1.63)",
+  "rezultat": "",
+  "motive": [
+   "AS Roma – Sporting Lisabona – Sporting Lisabona peste 0.5 goluri: piață fără marjă 67%, formă 80%; absențe neverificate.",
+   "Viking – Feyenoord Rotterdam – 1X: piață fără marjă 67%, formă 75%; absențe neverificate.",
+   "Aston Villa – PSG – Peste 2.5: piață fără marjă 64%, formă 65%, H2H 100%; absențe neverificate.",
+   "Swansea City – Bolton Wanderers – Peste 2.5: piață fără marjă 58%, formă 75%; absențe neverificate."
+  ],
+  "ids": [
+   15005952,
+   15005088,
+   15005953,
+   14919651
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-08-cota10",
+  "data": "2026-12-08",
+  "tip": "Cotă 10",
+  "cota": 9.71,
+  "sansa": 0.094,
+  "status": "în așteptare",
+  "cod": "9915-KKIPUC",
+  "selectii": "22:00 Aston Villa – PSG: Peste 2.5 (1.47) · 22:00 AS Roma – Sporting Lisabona: Peste 2.5 (1.42) · 21:45 Swansea City – Bolton Wanderers: Peste 8.5 cornere (1.44) · 19:45 Viking – Feyenoord Rotterdam: Peste 8.5 cornere (1.50) · 21:45 Blackburn Rovers – Norwich City: Peste 8.5 cornere (1.39) · 22:00 West Ham – Middlesbrough: X2 (1.55)",
+  "rezultat": "",
+  "motive": [
+   "Aston Villa – PSG – Peste 2.5: piață fără marjă 64%, formă 65%, H2H 100%; absențe neverificate.",
+   "AS Roma – Sporting Lisabona – Peste 2.5: piață fără marjă 67%, formă 75%; absențe neverificate.",
+   "Swansea City – Bolton Wanderers – Peste 8.5 cornere: piață fără marjă 64%, formă 63%; absențe neverificate.",
+   "Viking – Feyenoord Rotterdam – Peste 8.5 cornere: piață fără marjă 62%, formă 60%; absențe neverificate.",
+   "Blackburn Rovers – Norwich City – Peste 8.5 cornere: piață fără marjă 66%, formă 74%; absențe neverificate.",
+   "West Ham – Middlesbrough – X2: piață fără marjă 61%, formă 75%; absențe neverificate."
+  ],
+  "ids": [
+   15005953,
+   15005952,
+   14919651,
+   15005088,
+   14919648,
+   14919655
+  ],
+  "sport": "fotbal"
  }
 ]
