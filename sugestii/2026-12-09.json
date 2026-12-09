@@ -12,7 +12,9 @@
     "sel": "Peste 1.5 goluri",
     "od": 1.35,
     "p": 0.723,
-    "why": "Lincoln City dă 0,9 și primește 1,8 goluri pe meci; Stoke City dă 1,5 și primește 1,1."
+    "why": "Lincoln City dă 0,9 și primește 1,8 goluri pe meci; Stoke City dă 1,5 și primește 1,1.",
+    "rez": "won",
+    "scor": "2-0"
    },
    {
     "id": 14936812,
@@ -22,7 +24,9 @@
     "sel": "Peste 1.5 goluri",
     "od": 1.38,
     "p": 0.715,
-    "why": "Preston North End dă 1,1 și primește 1,7 goluri pe meci; Portsmouth dă 1,2 și primește 1,2."
+    "why": "Preston North End dă 1,1 și primește 1,7 goluri pe meci; Portsmouth dă 1,2 și primește 1,2.",
+    "rez": "lost",
+    "scor": "0-1"
    },
    {
     "id": 15021465,
@@ -32,7 +36,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.46,
     "p": 0.689,
-    "why": "PSV Eindhoven dă 2,7 și primește 1,4 goluri pe meci; Atletico Madrid dă 1,9 și primește 1,5."
+    "why": "PSV Eindhoven dă 2,7 și primește 1,4 goluri pe meci; Atletico Madrid dă 1,9 și primește 1,5.",
+    "rez": "lost",
+    "scor": "1-1"
    },
    {
     "id": 15021472,
@@ -42,7 +48,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.45,
     "p": 0.683,
-    "why": "Lens dă 1,4 și primește 2,4 goluri pe meci; Bodo/Glimt dă 2,5 și primește 1."
+    "why": "Lens dă 1,4 și primește 2,4 goluri pe meci; Bodo/Glimt dă 2,5 și primește 1.",
+    "rez": "won",
+    "scor": "4-0"
    },
    {
     "id": 15021464,
@@ -52,7 +60,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.46,
     "p": 0.667,
-    "why": "LASK Linz dă 2,1 și primește 1,4 goluri pe meci; Fenerbahce dă 2,3 și primește 1,2."
+    "why": "LASK Linz dă 2,1 și primește 1,4 goluri pe meci; Fenerbahce dă 2,3 și primește 1,2.",
+    "rez": "won",
+    "scor": "2-2"
    }
   ],
   "gg": [
@@ -64,7 +74,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.4,
     "p": 0.682,
-    "why": "LASK Linz marchează 2,1 și primește 1,4 pe meci; Fenerbahce marchează 2,3 și primește 1,2."
+    "why": "LASK Linz marchează 2,1 și primește 1,4 pe meci; Fenerbahce marchează 2,3 și primește 1,2.",
+    "rez": "won",
+    "scor": "2-2"
    },
    {
     "id": 15021465,
@@ -74,7 +86,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.45,
     "p": 0.68,
-    "why": "PSV Eindhoven marchează 2,7 și primește 1,4 pe meci; Atletico Madrid marchează 1,9 și primește 1,5."
+    "why": "PSV Eindhoven marchează 2,7 și primește 1,4 pe meci; Atletico Madrid marchează 1,9 și primește 1,5.",
+    "rez": "won",
+    "scor": "1-1"
    },
    {
     "id": 15021472,
@@ -84,7 +98,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.41,
     "p": 0.665,
-    "why": "Lens marchează 1,4 și primește 2,4 pe meci; Bodo/Glimt marchează 2,5 și primește 1."
+    "why": "Lens marchează 1,4 și primește 2,4 pe meci; Bodo/Glimt marchează 2,5 și primește 1.",
+    "rez": "lost",
+    "scor": "4-0"
    },
    {
     "id": 15021468,
@@ -94,7 +110,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.41,
     "p": 0.665,
-    "why": "Borussia Dortmund marchează 1,6 și primește 1,4 pe meci; Inter Milano marchează 2,5 și primește 1,2."
+    "why": "Borussia Dortmund marchează 1,6 și primește 1,4 pe meci; Inter Milano marchează 2,5 și primește 1,2.",
+    "rez": "won",
+    "scor": "2-1"
    },
    {
     "id": 15019756,
@@ -104,7 +122,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.45,
     "p": 0.635,
-    "why": "Betis marchează 1,9 și primește 1,3 pe meci; Como marchează 2,1 și primește 0,8."
+    "why": "Betis marchează 1,9 și primește 1,3 pe meci; Como marchează 2,1 și primește 0,8.",
+    "rez": "lost",
+    "scor": "0-0"
    }
   ],
   "cornere": [
@@ -116,7 +136,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.37,
     "p": 0.827,
-    "why": "Media cornerelor: Borussia Dortmund 6,8, Inter Milano 7, adică 13,8 pe meci."
+    "why": "Media cornerelor: Borussia Dortmund 6,8, Inter Milano 7, adică 13,8 pe meci.",
+    "rez": "won",
+    "scor": "2-1",
+    "total": 10
    },
    {
     "id": 15021471,
@@ -126,7 +149,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.53,
     "p": 0.724,
-    "why": "Media cornerelor: Arsenal 5,6, Real Madrid 6,2, adică 11,8 pe meci."
+    "why": "Media cornerelor: Arsenal 5,6, Real Madrid 6,2, adică 11,8 pe meci.",
+    "rez": "won",
+    "scor": "2-4",
+    "total": 13
    },
    {
     "id": 14936813,
@@ -136,7 +162,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.4,
     "p": 0.707,
-    "why": "Media cornerelor: Southampton 5,9, Burnley 4,8, adică 10,7 pe meci."
+    "why": "Media cornerelor: Southampton 5,9, Burnley 4,8, adică 10,7 pe meci.",
+    "rez": "won",
+    "scor": "1-1",
+    "total": 11
    },
    {
     "id": 15021470,
@@ -146,7 +175,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.52,
     "p": 0.694,
-    "why": "Media cornerelor: Liverpool 8,2, Porto 2,8, adică 11 pe meci."
+    "why": "Media cornerelor: Liverpool 8,2, Porto 2,8, adică 11 pe meci.",
+    "rez": "won",
+    "scor": "1-2",
+    "total": 11
    },
    {
     "id": 14936812,
@@ -156,7 +188,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.41,
     "p": 0.674,
-    "why": "Media cornerelor: Preston North End 4,6, Portsmouth 5,5, adică 10,1 pe meci."
+    "why": "Media cornerelor: Preston North End 4,6, Portsmouth 5,5, adică 10,1 pe meci.",
+    "rez": "won",
+    "scor": "0-1",
+    "total": 13
    }
   ],
   "sub": [
@@ -168,7 +203,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.44,
     "p": 0.756,
-    "why": "Slovan Bratislava dă 1,3 și primește 1,6 goluri pe meci; Shakhtar Donetsk dă 0,6 și primește 0,4. Se urmărește doar pentru statistică."
+    "why": "Slovan Bratislava dă 1,3 și primește 1,6 goluri pe meci; Shakhtar Donetsk dă 0,6 și primește 0,4. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "0-3"
    },
    {
     "id": 15021470,
@@ -178,7 +215,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.58,
     "p": 0.656,
-    "why": "Liverpool dă 1,8 și primește 1,1 goluri pe meci; Porto dă 1,8 și primește 0,6. Se urmărește doar pentru statistică."
+    "why": "Liverpool dă 1,8 și primește 1,1 goluri pe meci; Porto dă 1,8 și primește 0,6. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-2"
    },
    {
     "id": 15021471,
@@ -188,7 +227,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.42,
     "p": 0.65,
-    "why": "Arsenal dă 1,4 și primește 0,9 goluri pe meci; Real Madrid dă 2,8 și primește 0,9. Se urmărește doar pentru statistică."
+    "why": "Arsenal dă 1,4 și primește 0,9 goluri pe meci; Real Madrid dă 2,8 și primește 0,9. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "2-4"
    },
    {
     "id": 15021469,
@@ -198,7 +239,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.66,
     "p": 0.636,
-    "why": "Stuttgart dă 1,4 și primește 1,7 goluri pe meci; Lille dă 1,1 și primește 1,2. Se urmărește doar pentru statistică."
+    "why": "Stuttgart dă 1,4 și primește 1,7 goluri pe meci; Lille dă 1,1 și primește 1,2. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "0-1"
    },
    {
     "id": 14936813,
@@ -208,7 +251,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.57,
     "p": 0.61,
-    "why": "Southampton dă 1,8 și primește 1,1 goluri pe meci; Burnley dă 1,4 și primește 1,9. Se urmărește doar pentru statistică."
+    "why": "Southampton dă 1,8 și primește 1,1 goluri pe meci; Burnley dă 1,4 și primește 1,9. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-1"
    }
   ]
  }
