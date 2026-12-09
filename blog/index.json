@@ -1,5 +1,305 @@
 [
  {
+  "id": "2026-12-09-bilete",
+  "data": "2026-12-09",
+  "tip": "bilete",
+  "titlu": "Biletele zilei de 9 decembrie: 5 bilete, 14 evenimente analizate",
+  "intro": "Pariul zilei 1,85 · Challenge 1.40 1,39 · Cotă 2 1,86 · Cotă 5 4,72 · Cotă 10 11,55",
+  "sectiuni": [
+   {
+    "h": "Cum citești analiza",
+    "p": [
+     "Pentru fiecare eveniment vezi trei numere: ce spune piața (cota fără marja casei), ce spune forma pe ultimele 10 meciuri ale ambelor echipe și ce spun meciurile directe (H2H). Estimarea finală e 40% piață, 40% formă și 20% H2H, iar „valoarea” e diferența dintre estimare și probabilitatea din cotă. Cotă 2 are prioritate la alegere, iar meciurile se repetă cât mai puțin între bilete."
+    ]
+   },
+   {
+    "h": "Ce trebuie verificat",
+    "p": [
+     "Absențele nu sunt verificate. Estimările sunt statistice, nu garanții, iar cotele se pot mișca până la meci. Pune doar o miză mică."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 1.85,
+    "sansa": 64.1,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Borussia Dortmund – Inter Milano",
+      "liga": "Liga Campionilor",
+      "selectie": "Inter Milano peste 1.5 goluri",
+      "cota": 1.85,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Borussia Dortmund dă 1,6 și primește 1,4 goluri pe meci; Inter Milano dă 2,5 și primește 1,2.",
+       "Inter Milano marchează 2,5 pe meci, iar Borussia Dortmund primește 1,4.",
+       "Meciuri directe analizate: 3.",
+       "Piață 50%, formă 60%, H2H 100% (3 meciuri); Inter 2.5 goluri/meci în deplasare, Dortmund primește 1.4; Inter fără Calhanoglu și Bastoni (sursă de ieri); edge +10% față de cota 1.85; și pe Cotă 10."
+      ],
+      "p": 64,
+      "pm": 50,
+      "pf": 60,
+      "ph": 100,
+      "val": 10
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.39,
+    "sansa": 71.8,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Preston North End – Portsmouth",
+      "liga": "Championship",
+      "selectie": "Preston North End peste 0.5 goluri",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Preston North End dă 1,2 și primește 1,7 goluri pe meci; Portsmouth dă 1,0 și primește 0,9.",
+       "Preston North End marchează 1,2 pe meci, iar Portsmouth primește 0,9.",
+       "Meciuri directe analizate: 4.",
+       "Piață 67%, formă 75% (Preston 1.2 goluri/meci acasă, Portsmouth primește 0.9), H2H 75%; absențe: doar McCann (mijlocaș) la Preston, niciun atacant cheie lipsă."
+      ],
+      "p": 72,
+      "pm": 67,
+      "pf": 75,
+      "ph": 75,
+      "val": 0
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.86,
+    "sansa": 50.7,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Derby County – Bristol City",
+      "liga": "Championship",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.32,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Derby County dă 0,7 și primește 2,1 goluri pe meci; Bristol City dă 0,7 și primește 1,9.",
+       "Meciurile Derby County au în medie 2,8 goluri, cele ale Bristol City 2,6.",
+       "Meciuri directe analizate: 5.",
+       "Piață 71%, formă 70%, H2H 80%; Derby primește 2.1 goluri/meci acasă, Bristol 1.9 în deplasare; la Derby lipsesc 3 fundași (Murkin, Forsyth, Klingen Langaas)."
+      ]
+     },
+     {
+      "ora": "22:00",
+      "meci": "Southampton – Burnley",
+      "liga": "Championship",
+      "selectie": "Burnley peste 0.5 goluri",
+      "cota": 1.41,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Southampton dă 1,5 și primește 1,0 goluri pe meci; Burnley dă 1,3 și primește 1,9.",
+       "Burnley marchează 1,3 pe meci, iar Southampton primește 1,0.",
+       "Meciuri directe analizate: 5.",
+       "Piață 66%, formă 70% (Burnley 1.3 goluri/meci în deplasare), H2H 80%; Southampton primește 1.0; la Burnley lipsește doar Bruun Larsen (rezervă ofensivă); și pe Cotă 10."
+      ],
+      "p": 70,
+      "pm": 66,
+      "pf": 70,
+      "ph": 80,
+      "val": -1
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.72,
+    "sansa": 18.4,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Southampton – Burnley",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.4,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,7 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Piață 66%, formă 74%, medie 10.7 cornere/meci; absențe neverificate detaliat (Southampton fără listă de absenți)."
+      ],
+      "p": 70,
+      "pm": 66,
+      "pf": 74,
+      "ph": null,
+      "val": -2
+     },
+     {
+      "ora": "22:00",
+      "meci": "Lens – Bodo/Glimt",
+      "liga": "Liga Campionilor",
+      "selectie": "X2",
+      "cota": 1.57,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lens dă 1,4 și primește 2,4 goluri pe meci; Bodo/Glimt dă 2,5 și primește 1,0.",
+       "Diferența de goluri pe meci: Lens -1,0, Bodo/Glimt 1,5.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Piață 61%, formă 75%; Bodo 2.5 goluri/meci în deplasare, Lens primește 2.4 acasă; absențe neverificate; și pe Cotă 10."
+      ],
+      "p": 68,
+      "pm": 61,
+      "pf": 75,
+      "ph": null,
+      "val": 4
+     },
+     {
+      "ora": "22:00",
+      "meci": "PSV Eindhoven – Atletico Madrid",
+      "liga": "Liga Campionilor",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.45,
+      "linii": [
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Media cornerelor pe meci: 9,6 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Piață 64%, formă 62%, medie 9.6 cornere/meci; absențe neverificate; și pe Cotă 10."
+      ],
+      "p": 63,
+      "pm": 64,
+      "pf": 62,
+      "ph": null,
+      "val": -6
+     },
+     {
+      "ora": "22:00",
+      "meci": "LASK Linz – Fenerbahce",
+      "liga": "Liga Campionilor",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.48,
+      "linii": [
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Media cornerelor pe meci: 9,5 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Piață 63%, formă 61%, medie 9.5 cornere/meci; absențe neverificate."
+      ],
+      "p": 62,
+      "pm": 63,
+      "pf": 61,
+      "ph": null,
+      "val": -6
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 11.55,
+    "sansa": 8.5,
+    "status": "în așteptare",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Southampton – Burnley",
+      "liga": "Championship",
+      "selectie": "Burnley peste 0.5 goluri",
+      "cota": 1.41,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Southampton dă 1,5 și primește 1,0 goluri pe meci; Burnley dă 1,3 și primește 1,9.",
+       "Burnley marchează 1,3 pe meci, iar Southampton primește 1,0.",
+       "Meciuri directe analizate: 5.",
+       "Piață 66%, formă 70% (Burnley 1.3 goluri/meci în deplasare), H2H 80%; Southampton primește 1.0; la Burnley lipsește doar Bruun Larsen (rezervă ofensivă); și pe Cotă 10."
+      ],
+      "p": 70,
+      "pm": 66,
+      "pf": 70,
+      "ph": 80,
+      "val": -1
+     },
+     {
+      "ora": "22:00",
+      "meci": "Lens – Bodo/Glimt",
+      "liga": "Liga Campionilor",
+      "selectie": "X2",
+      "cota": 1.57,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lens dă 1,4 și primește 2,4 goluri pe meci; Bodo/Glimt dă 2,5 și primește 1,0.",
+       "Diferența de goluri pe meci: Lens -1,0, Bodo/Glimt 1,5.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Piață 61%, formă 75%; Bodo 2.5 goluri/meci în deplasare, Lens primește 2.4 acasă; absențe neverificate; și pe Cotă 10."
+      ],
+      "p": 68,
+      "pm": 61,
+      "pf": 75,
+      "ph": null,
+      "val": 4
+     },
+     {
+      "ora": "21:45",
+      "meci": "Preston North End – Portsmouth",
+      "liga": "Championship",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Preston North End dă 1,2 și primește 1,7 goluri pe meci; Portsmouth dă 1,0 și primește 0,9.",
+       "Meciurile Preston North End au în medie 2,9 goluri, cele ale Portsmouth 1,9.",
+       "Meciuri directe analizate: 4.",
+       "Piață 69%, formă 75%, H2H 50%; Preston primește 1.7 acasă; fără absențe ofensive majore (același meci ca Challenge, bilet diferit)."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Derby County – Bristol City",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.41,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 9,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Piață 65%, formă 66%, medie 9.9 cornere/meci; absențe neverificate pe cornere."
+      ],
+      "p": 66,
+      "pm": 65,
+      "pf": 66,
+      "ph": null,
+      "val": -5
+     },
+     {
+      "ora": "22:00",
+      "meci": "Borussia Dortmund – Inter Milano",
+      "liga": "Liga Campionilor",
+      "selectie": "Inter Milano peste 1.5 goluri",
+      "cota": 1.85,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Borussia Dortmund dă 1,6 și primește 1,4 goluri pe meci; Inter Milano dă 2,5 și primește 1,2.",
+       "Inter Milano marchează 2,5 pe meci, iar Borussia Dortmund primește 1,4.",
+       "Meciuri directe analizate: 3.",
+       "Piață 50%, formă 60%, H2H 100% (3 meciuri); Inter 2.5 goluri/meci în deplasare, Dortmund primește 1.4; Inter fără Calhanoglu și Bastoni (sursă de ieri); edge +10% față de cota 1.85; și pe Cotă 10."
+      ],
+      "p": 64,
+      "pm": 50,
+      "pf": 60,
+      "ph": 100,
+      "val": 10
+     },
+     {
+      "ora": "22:00",
+      "meci": "PSV Eindhoven – Atletico Madrid",
+      "liga": "Liga Campionilor",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.45,
+      "linii": [
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Media cornerelor pe meci: 9,6 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Piață 64%, formă 62%, medie 9.6 cornere/meci; absențe neverificate; și pe Cotă 10."
+      ],
+      "p": 63,
+      "pm": 64,
+      "pf": 62,
+      "ph": null,
+      "val": -6
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-08-rezumat",
   "data": "2026-12-08",
   "tip": "rezumat",
