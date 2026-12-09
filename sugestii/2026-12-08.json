@@ -12,7 +12,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.42,
     "p": 0.702,
-    "why": "AS Roma dă 3,2 și primește 1,4 goluri pe meci; Sporting Lisabona dă 1,8 și primește 1,2."
+    "why": "AS Roma dă 3,2 și primește 1,4 goluri pe meci; Sporting Lisabona dă 1,8 și primește 1,2.",
+    "rez": "lost",
+    "scor": "0-0"
    },
    {
     "id": 15005953,
@@ -22,7 +24,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.47,
     "p": 0.67,
-    "why": "Aston Villa dă 1,4 și primește 1,9 goluri pe meci; PSG dă 3 și primește 0,8."
+    "why": "Aston Villa dă 1,4 și primește 1,9 goluri pe meci; PSG dă 3 și primește 0,8.",
+    "rez": "lost",
+    "scor": "1-1"
    },
    {
     "id": 14919652,
@@ -32,7 +36,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.51,
     "p": 0.628,
-    "why": "West Bromwich Albion dă 1,6 și primește 0,9 goluri pe meci; Cardiff City dă 1,6 și primește 2."
+    "why": "West Bromwich Albion dă 1,6 și primește 0,9 goluri pe meci; Cardiff City dă 1,6 și primește 2.",
+    "rez": "lost",
+    "scor": "1-1"
    },
    {
     "id": 15005956,
@@ -42,7 +48,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.6,
     "p": 0.625,
-    "why": "AEK Atena dă 1,6 și primește 1,7 goluri pe meci; Galatasaray dă 2,4 și primește 1."
+    "why": "AEK Atena dă 1,6 și primește 1,7 goluri pe meci; Galatasaray dă 2,4 și primește 1.",
+    "rez": "won",
+    "scor": "3-3"
    },
    {
     "id": 14919655,
@@ -52,7 +60,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.65,
     "p": 0.609,
-    "why": "West Ham dă 2,1 și primește 1,4 goluri pe meci; Middlesbrough dă 1,8 și primește 1,2."
+    "why": "West Ham dă 2,1 și primește 1,4 goluri pe meci; Middlesbrough dă 1,8 și primește 1,2.",
+    "rez": "lost",
+    "scor": "0-2"
    }
   ],
   "gg": [
@@ -64,7 +74,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.35,
     "p": 0.69,
-    "why": "Napoli marchează 1,6 și primește 1,7 pe meci; Club Brugge marchează 2,1 și primește 1,5."
+    "why": "Napoli marchează 1,6 și primește 1,7 pe meci; Club Brugge marchează 2,1 și primește 1,5.",
+    "rez": "won",
+    "scor": "2-1"
    },
    {
     "id": 15005952,
@@ -74,7 +86,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.53,
     "p": 0.663,
-    "why": "AS Roma marchează 3,2 și primește 1,4 pe meci; Sporting Lisabona marchează 1,8 și primește 1,2."
+    "why": "AS Roma marchează 3,2 și primește 1,4 pe meci; Sporting Lisabona marchează 1,8 și primește 1,2.",
+    "rez": "lost",
+    "scor": "0-0"
    },
    {
     "id": 15005953,
@@ -84,7 +98,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.45,
     "p": 0.643,
-    "why": "Aston Villa marchează 1,4 și primește 1,9 pe meci; PSG marchează 3 și primește 0,8."
+    "why": "Aston Villa marchează 1,4 și primește 1,9 pe meci; PSG marchează 3 și primește 0,8.",
+    "rez": "won",
+    "scor": "1-1"
    },
    {
     "id": 15005956,
@@ -94,7 +110,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.5,
     "p": 0.64,
-    "why": "AEK Atena marchează 1,6 și primește 1,7 pe meci; Galatasaray marchează 2,4 și primește 1."
+    "why": "AEK Atena marchează 1,6 și primește 1,7 pe meci; Galatasaray marchează 2,4 și primește 1.",
+    "rez": "won",
+    "scor": "3-3"
    },
    {
     "id": 14919655,
@@ -104,7 +122,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.53,
     "p": 0.636,
-    "why": "West Ham marchează 2,1 și primește 1,4 pe meci; Middlesbrough marchează 1,8 și primește 1,2."
+    "why": "West Ham marchează 2,1 și primește 1,4 pe meci; Middlesbrough marchează 1,8 și primește 1,2.",
+    "rez": "lost",
+    "scor": "0-2"
    }
   ],
   "cornere": [
@@ -116,7 +136,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.46,
     "p": 0.778,
-    "why": "Media cornerelor: Bayern Munchen 6,4, Slavia Praga 6,8, adică 13,2 pe meci."
+    "why": "Media cornerelor: Bayern Munchen 6,4, Slavia Praga 6,8, adică 13,2 pe meci.",
+    "rez": "won",
+    "scor": "3-5",
+    "total": 14
    },
    {
     "id": 14919650,
@@ -126,7 +149,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.46,
     "p": 0.775,
-    "why": "Media cornerelor: Queens Park Rangers 6,1, Wolverhampton 7, adică 13,1 pe meci."
+    "why": "Media cornerelor: Queens Park Rangers 6,1, Wolverhampton 7, adică 13,1 pe meci.",
+    "rez": "won",
+    "scor": "0-1",
+    "total": 12
    },
    {
     "id": 15005953,
@@ -136,7 +162,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.37,
     "p": 0.759,
-    "why": "Media cornerelor: Aston Villa 6,2, PSG 4,4, adică 10,6 pe meci."
+    "why": "Media cornerelor: Aston Villa 6,2, PSG 4,4, adică 10,6 pe meci.",
+    "rez": "won",
+    "scor": "1-1",
+    "total": 11
    },
    {
     "id": 14919655,
@@ -146,7 +175,10 @@
     "sel": "Peste 9.5 cornere",
     "od": 1.53,
     "p": 0.735,
-    "why": "Media cornerelor: West Ham 7,4, Middlesbrough 5,9, adică 13,3 pe meci."
+    "why": "Media cornerelor: West Ham 7,4, Middlesbrough 5,9, adică 13,3 pe meci.",
+    "rez": "lost",
+    "scor": "0-2",
+    "total": 8
    },
    {
     "id": 15005957,
@@ -156,7 +188,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.49,
     "p": 0.732,
-    "why": "Media cornerelor: Barcelona 4,6, Manchester City 7,2, adică 11,8 pe meci."
+    "why": "Media cornerelor: Barcelona 4,6, Manchester City 7,2, adică 11,8 pe meci.",
+    "rez": "won",
+    "scor": "2-1",
+    "total": 9
    }
   ],
   "sub": [
@@ -168,7 +203,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.42,
     "p": 0.695,
-    "why": "Napoli dă 1,6 și primește 1,7 goluri pe meci; Club Brugge dă 2,1 și primește 1,5. Se urmărește doar pentru statistică."
+    "why": "Napoli dă 1,6 și primește 1,7 goluri pe meci; Club Brugge dă 2,1 și primește 1,5. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "2-1"
    },
    {
     "id": 14919650,
@@ -178,7 +215,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.35,
     "p": 0.693,
-    "why": "Queens Park Rangers dă 1,4 și primește 1,1 goluri pe meci; Wolverhampton dă 1,8 și primește 1,1. Se urmărește doar pentru statistică."
+    "why": "Queens Park Rangers dă 1,4 și primește 1,1 goluri pe meci; Wolverhampton dă 1,8 și primește 1,1. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "0-1"
    },
    {
     "id": 15005958,
@@ -188,7 +227,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.57,
     "p": 0.682,
-    "why": "Bayern Munchen dă 2,4 și primește 0,9 goluri pe meci; Slavia Praga dă 2,3 și primește 0,9. Se urmărește doar pentru statistică."
+    "why": "Bayern Munchen dă 2,4 și primește 0,9 goluri pe meci; Slavia Praga dă 2,3 și primește 0,9. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "3-5"
    },
    {
     "id": 14919654,
@@ -198,7 +239,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.49,
     "p": 0.674,
-    "why": "Birmingham City dă 1,7 și primește 1,1 goluri pe meci; Watford dă 0,7 și primește 1,6. Se urmărește doar pentru statistică."
+    "why": "Birmingham City dă 1,7 și primește 1,1 goluri pe meci; Watford dă 0,7 și primește 1,6. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "3-3"
    },
    {
     "id": 15004558,
@@ -208,7 +251,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.6,
     "p": 0.672,
-    "why": "Villarreal dă 1,9 și primește 1,4 goluri pe meci; Sabah Baku dă 1,6 și primește 1,7. Se urmărește doar pentru statistică."
+    "why": "Villarreal dă 1,9 și primește 1,4 goluri pe meci; Sabah Baku dă 1,6 și primește 1,7. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "4-2"
    }
   ]
  }

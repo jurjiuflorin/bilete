@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-09",
+ "salvat": "2026-12-09T06:43:54.906Z",
+ "n": 13,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14936811,
+    "meci": "Lincoln City – Stoke City",
+    "when": "2026-12-09T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.35,
+    "p": 0.723,
+    "why": "Lincoln City dă 0,9 și primește 1,8 goluri pe meci; Stoke City dă 1,5 și primește 1,1."
+   },
+   {
+    "id": 14936812,
+    "meci": "Preston North End – Portsmouth",
+    "when": "2026-12-09T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.38,
+    "p": 0.715,
+    "why": "Preston North End dă 1,1 și primește 1,7 goluri pe meci; Portsmouth dă 1,2 și primește 1,2."
+   },
+   {
+    "id": 15021465,
+    "meci": "PSV Eindhoven – Atletico Madrid",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.46,
+    "p": 0.689,
+    "why": "PSV Eindhoven dă 2,7 și primește 1,4 goluri pe meci; Atletico Madrid dă 1,9 și primește 1,5."
+   },
+   {
+    "id": 15021472,
+    "meci": "Lens – Bodo/Glimt",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.45,
+    "p": 0.683,
+    "why": "Lens dă 1,4 și primește 2,4 goluri pe meci; Bodo/Glimt dă 2,5 și primește 1."
+   },
+   {
+    "id": 15021464,
+    "meci": "LASK Linz – Fenerbahce",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.46,
+    "p": 0.667,
+    "why": "LASK Linz dă 2,1 și primește 1,4 goluri pe meci; Fenerbahce dă 2,3 și primește 1,2."
+   }
+  ],
+  "gg": [
+   {
+    "id": 15021464,
+    "meci": "LASK Linz – Fenerbahce",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "GG (ambele marchează)",
+    "od": 1.4,
+    "p": 0.682,
+    "why": "LASK Linz marchează 2,1 și primește 1,4 pe meci; Fenerbahce marchează 2,3 și primește 1,2."
+   },
+   {
+    "id": 15021465,
+    "meci": "PSV Eindhoven – Atletico Madrid",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "GG (ambele marchează)",
+    "od": 1.45,
+    "p": 0.68,
+    "why": "PSV Eindhoven marchează 2,7 și primește 1,4 pe meci; Atletico Madrid marchează 1,9 și primește 1,5."
+   },
+   {
+    "id": 15021472,
+    "meci": "Lens – Bodo/Glimt",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "GG (ambele marchează)",
+    "od": 1.41,
+    "p": 0.665,
+    "why": "Lens marchează 1,4 și primește 2,4 pe meci; Bodo/Glimt marchează 2,5 și primește 1."
+   },
+   {
+    "id": 15021468,
+    "meci": "Borussia Dortmund – Inter Milano",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "GG (ambele marchează)",
+    "od": 1.41,
+    "p": 0.665,
+    "why": "Borussia Dortmund marchează 1,6 și primește 1,4 pe meci; Inter Milano marchează 2,5 și primește 1,2."
+   },
+   {
+    "id": 15019756,
+    "meci": "Betis – Como",
+    "when": "2026-12-09T17:45:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "GG (ambele marchează)",
+    "od": 1.45,
+    "p": 0.635,
+    "why": "Betis marchează 1,9 și primește 1,3 pe meci; Como marchează 2,1 și primește 0,8."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 15021468,
+    "meci": "Borussia Dortmund – Inter Milano",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.37,
+    "p": 0.827,
+    "why": "Media cornerelor: Borussia Dortmund 6,8, Inter Milano 7, adică 13,8 pe meci."
+   },
+   {
+    "id": 15021471,
+    "meci": "Arsenal – Real Madrid",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.53,
+    "p": 0.724,
+    "why": "Media cornerelor: Arsenal 5,6, Real Madrid 6,2, adică 11,8 pe meci."
+   },
+   {
+    "id": 14936813,
+    "meci": "Southampton – Burnley",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.4,
+    "p": 0.707,
+    "why": "Media cornerelor: Southampton 5,9, Burnley 4,8, adică 10,7 pe meci."
+   },
+   {
+    "id": 15021470,
+    "meci": "Liverpool – Porto",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.52,
+    "p": 0.694,
+    "why": "Media cornerelor: Liverpool 8,2, Porto 2,8, adică 11 pe meci."
+   },
+   {
+    "id": 14936812,
+    "meci": "Preston North End – Portsmouth",
+    "when": "2026-12-09T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.41,
+    "p": 0.674,
+    "why": "Media cornerelor: Preston North End 4,6, Portsmouth 5,5, adică 10,1 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 15019755,
+    "meci": "Slovan Bratislava – Shakhtar Donetsk",
+    "when": "2026-12-09T17:45:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.44,
+    "p": 0.756,
+    "why": "Slovan Bratislava dă 1,3 și primește 1,6 goluri pe meci; Shakhtar Donetsk dă 0,6 și primește 0,4. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15021470,
+    "meci": "Liverpool – Porto",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.58,
+    "p": 0.656,
+    "why": "Liverpool dă 1,8 și primește 1,1 goluri pe meci; Porto dă 1,8 și primește 0,6. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15021471,
+    "meci": "Arsenal – Real Madrid",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.42,
+    "p": 0.65,
+    "why": "Arsenal dă 1,4 și primește 0,9 goluri pe meci; Real Madrid dă 2,8 și primește 0,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15021469,
+    "meci": "Stuttgart – Lille",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Liga Campionilor",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.66,
+    "p": 0.636,
+    "why": "Stuttgart dă 1,4 și primește 1,7 goluri pe meci; Lille dă 1,1 și primește 1,2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14936813,
+    "meci": "Southampton – Burnley",
+    "when": "2026-12-09T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.57,
+    "p": 0.61,
+    "why": "Southampton dă 1,8 și primește 1,1 goluri pe meci; Burnley dă 1,4 și primește 1,9. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
