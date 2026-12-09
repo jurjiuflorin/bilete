@@ -5663,5 +5663,115 @@
    14919655
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-09-challenge",
+  "data": "2026-12-09",
+  "tip": "Challenge 1.40",
+  "cota": 1.39,
+  "sansa": 0.718,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "21:45 Preston North End – Portsmouth: Preston North End peste 0.5 goluri (1.39)",
+  "rezultat": "",
+  "motive": [
+   "Piață 67%, formă 75% (Preston 1.2 goluri/meci acasă, Portsmouth primește 0.9), H2H 75%; absențe: doar McCann (mijlocaș) la Preston, niciun atacant cheie lipsă."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   14936812
+  ],
+  "ciclu": 8,
+  "pas": 9
+ },
+ {
+  "id": "2026-12-09-cota2",
+  "data": "2026-12-09",
+  "tip": "Cotă 2",
+  "cota": 1.86,
+  "sansa": 0.5075,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "21:45 Derby County – Bristol City: Peste 1.5 goluri (1.32) · 22:00 Southampton – Burnley: Burnley peste 0.5 goluri (1.41)",
+  "rezultat": "",
+  "motive": [
+   "Piață 71%, formă 70%, H2H 80%; Derby primește 2.1 goluri/meci acasă, Bristol 1.9 în deplasare; la Derby lipsesc 3 fundași (Murkin, Forsyth, Klingen Langaas).",
+   "Piață 66%, formă 70% (Burnley 1.3 goluri/meci în deplasare), H2H 80%; Southampton primește 1.0; la Burnley lipsește doar Bruun Larsen (rezervă ofensivă); și pe Cotă 10."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   14936810,
+   14936813
+  ]
+ },
+ {
+  "id": "2026-12-09-pariu",
+  "data": "2026-12-09",
+  "tip": "Pariul zilei",
+  "cota": 1.85,
+  "sansa": 0.641,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "22:00 Borussia Dortmund – Inter Milano: Inter Milano peste 1.5 goluri (1.85)",
+  "rezultat": "",
+  "motive": [
+   "Piață 50%, formă 60%, H2H 100% (3 meciuri); Inter 2.5 goluri/meci în deplasare, Dortmund primește 1.4; Inter fără Calhanoglu și Bastoni (sursă de ieri); edge +10% față de cota 1.85; și pe Cotă 10."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15021468
+  ]
+ },
+ {
+  "id": "2026-12-09-cota5",
+  "data": "2026-12-09",
+  "tip": "Cotă 5",
+  "cota": 4.72,
+  "sansa": 0.1843,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "22:00 Southampton – Burnley: Peste 8.5 cornere (1.40) · 22:00 Lens – Bodo/Glimt: X2 (1.57) · 22:00 PSV Eindhoven – Atletico Madrid: Peste 8.5 cornere (1.45) · 22:00 LASK Linz – Fenerbahce: Peste 8.5 cornere (1.48)",
+  "rezultat": "",
+  "motive": [
+   "Piață 66%, formă 74%, medie 10.7 cornere/meci; absențe neverificate detaliat (Southampton fără listă de absenți).",
+   "Piață 61%, formă 75%; Bodo 2.5 goluri/meci în deplasare, Lens primește 2.4 acasă; absențe neverificate; și pe Cotă 10.",
+   "Piață 64%, formă 62%, medie 9.6 cornere/meci; absențe neverificate; și pe Cotă 10.",
+   "Piață 63%, formă 61%, medie 9.5 cornere/meci; absențe neverificate."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   14936813,
+   15021472,
+   15021465,
+   15021464
+  ]
+ },
+ {
+  "id": "2026-12-09-cota10",
+  "data": "2026-12-09",
+  "tip": "Cotă 10",
+  "cota": 11.55,
+  "sansa": 0.0846,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "22:00 Southampton – Burnley: Burnley peste 0.5 goluri (1.41) · 22:00 Lens – Bodo/Glimt: X2 (1.57) · 21:45 Preston North End – Portsmouth: Peste 1.5 goluri (1.38) · 21:45 Derby County – Bristol City: Peste 8.5 cornere (1.41) · 22:00 Borussia Dortmund – Inter Milano: Inter Milano peste 1.5 goluri (1.85) · 22:00 PSV Eindhoven – Atletico Madrid: Peste 8.5 cornere (1.45)",
+  "rezultat": "",
+  "motive": [
+   "Piață 66%, formă 70% (Burnley 1.3 goluri/meci în deplasare), H2H 80%; Southampton primește 1.0; la Burnley lipsește doar Bruun Larsen (rezervă ofensivă); și pe Cotă 10.",
+   "Piață 61%, formă 75%; Bodo 2.5 goluri/meci în deplasare, Lens primește 2.4 acasă; absențe neverificate; și pe Cotă 10.",
+   "Piață 69%, formă 75%, H2H 50%; Preston primește 1.7 acasă; fără absențe ofensive majore (același meci ca Challenge, bilet diferit).",
+   "Piață 65%, formă 66%, medie 9.9 cornere/meci; absențe neverificate pe cornere.",
+   "Piață 50%, formă 60%, H2H 100% (3 meciuri); Inter 2.5 goluri/meci în deplasare, Dortmund primește 1.4; Inter fără Calhanoglu și Bastoni (sursă de ieri); edge +10% față de cota 1.85; și pe Cotă 10.",
+   "Piață 64%, formă 62%, medie 9.6 cornere/meci; absențe neverificate; și pe Cotă 10."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   14936813,
+   15021472,
+   14936812,
+   14936810,
+   15021468,
+   15021465
+  ]
  }
 ]
