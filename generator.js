@@ -89,7 +89,11 @@ function renderLeagues() {
   $('#leagues').innerHTML = L.length ? L.map(x => `<button type="button" data-l="${esc(x)}" aria-pressed="${leagues.has(x)}">${esc(x)}</button>`).join('') : '<span class="g-hint">Ligile apar când există meciuri vulnerabile.</span>';
   $('#adv-sum').textContent = leagues.size ? `Ligi: ${leagues.size} selectate` : $('#adv-sum').textContent;
 }
-$('#leagues').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const l = b.dataset.l; leagues.has(l) ? leagues.delete(l) : leagues.add(l); LS.set('gen_leagues', [...leagues]); renderLeagues(); renderTypes(); renderK(); renderCust(); });
+$('#leagues').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const l = b.dataset.l; leagues.has(l) ? leagues.delete(l) : leagues.add(l); LS.set('gen_leagues', [...leagues]); renderLeagues(); renderTypes(); renderK(); renderCust(); renderVul(); });
+$('#vleagues').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.a === 'more') { vLgOpen = !vLgOpen; renderVul(); return; }
+  if (b.dataset.a === 'all') leagues = new Set(); else { const l = b.dataset.l; leagues.has(l) ? leagues.delete(l) : leagues.add(l); }
+  LS.set('gen_leagues', [...leagues]); renderLeagues(); renderTypes(); renderK(); renderCust(); renderVul(); });
 
 // ---- generare ----
 function recent() { return LS.get('gen_recent', []); }
@@ -165,8 +169,15 @@ $('#mine').addEventListener('click', e => { const ask = e.target.closest('.g-ask
 // ---- lista meciurilor vulnerabile ----
 const sc = x => `${x.ft[0]}-${x.ft[1]} <span>(${x.ht[0]}-${x.ht[1]})</span>`;
 let vAll = !!LS.get('gen_vall', false);
+let vLgOpen = false;
 function renderVul() {
-  const up = M().filter(m => new Date(m.kickoff) > Date.now()).sort((a, b) => new Date(a.kickoff) - new Date(b.kickoff));
+  const upAll = M().filter(m => new Date(m.kickoff) > Date.now()).sort((a, b) => new Date(a.kickoff) - new Date(b.kickoff));
+  // filtru pe ligi (același set ca la „Filtre avansate”, deci se aplică și la generare)
+  const lgBase = vAll ? upAll : upAll.filter(m => m.vulnerable), lgCnt = {}; for (const m of lgBase) lgCnt[m.league] = (lgCnt[m.league] || 0) + 1;
+  const lgs = Object.keys(lgCnt).sort((a, b) => lgCnt[b] - lgCnt[a] || a.localeCompare(b, 'ro')); for (const l of leagues) if (!lgCnt[l]) { /* ligă aleasă fără meciuri în perioada curentă */ lgs.push(l); lgCnt[l] = 0; }
+  const shown = vLgOpen ? lgs : lgs.slice(0, 10);
+  $('#vleagues').innerHTML = lgs.length > 1 || leagues.size ? `<button type="button" data-a="all" aria-pressed="${!leagues.size}">Toate ligile <small>· ${lgBase.length}</small></button>` + shown.map(l => `<button type="button" data-l="${esc(l)}" aria-pressed="${leagues.has(l)}">${esc(l)} <small>· ${lgCnt[l]}</small></button>`).join('') + (lgs.length > 10 ? `<button type="button" class="g-more" data-a="more">${vLgOpen ? 'Mai puține ▴' : 'Toate ligile (' + lgs.length + ') ▾'}</button>` : '') : '';
+  const up = leagues.size ? upAll.filter(m => leagues.has(m.league)) : upAll;
   const nv = up.filter(m => m.vulnerable).length;
   const V = vAll ? up : up.filter(m => m.vulnerable);
   $('#vcnt').textContent = V.length ? `(${V.length})` : '';

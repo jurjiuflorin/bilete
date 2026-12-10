@@ -238,3 +238,6 @@ body.gpage .gmain{padding-bottom:90px}
 }
 @media(min-width:1500px){#vul{grid-template-columns:repeat(3,minmax(0,1fr))}.gen{max-width:1440px}}
 @media(max-width:999px){.g-info{flex-direction:column;align-items:flex-start;gap:6px}}
+.g-lg{align-items:center}
+.g-lg button small{opacity:.65;font-size:11px}
+.g-lg .g-more{border-style:dashed;color:var(--ac)}
