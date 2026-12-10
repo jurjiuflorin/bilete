@@ -5780,10 +5780,10 @@
   "tip": "Challenge 1.40",
   "cota": 1.43,
   "sansa": 0.73,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "",
   "selectii": "22:00 Lech Poznan – Ferencvaros: X2 (1.43)",
-  "rezultat": "",
+  "rezultat": "Lech Poznan–Ferencvaros 2-1",
   "motive": [
    "Lech Poznan – Ferencvaros: piață 0.660, formă 0.80 → p 0.730; absențe neverificate/secundare."
   ],
@@ -5800,10 +5800,10 @@
   "tip": "Cotă 2",
   "cota": 1.86,
   "sansa": 0.5539,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "",
   "selectii": "17:30 Kairat Almaty – Universitatea Craiova: X2 (1.30) · 19:45 Ararat Armenia – NEC Nijmegen: Ararat Armenia peste 0.5 goluri (1.43)",
-  "rezultat": "",
+  "rezultat": "Kairat Almaty–Universitatea Craiova 0-3 · Ararat Armenia–NEC Nijmegen 2-3",
   "motive": [
    "Kairat Almaty – Universitatea Craiova: piață 0.727, formă 0.80 → p 0.764; absențe neverificate/secundare.",
    "Ararat Armenia – NEC Nijmegen: piață 0.650, formă 0.80 → p 0.725; absențe neverificate/secundare."
@@ -5820,10 +5820,10 @@
   "tip": "Cotă 5",
   "cota": 4.59,
   "sansa": 0.2286,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "",
   "selectii": "22:00 Bayer Leverkusen – Besiktas: Peste 2.5 (1.36) · 22:00 RB Salzburg – Sparta Praga: Peste 2.5 (1.52) · 19:45 Rennes – Dinamo Zagreb: Peste 2.5 (1.52) · 22:00 Egnatia Rrogozhine – Kauno Zalgiris: Kauno Zalgiris peste 0.5 goluri (1.46)",
-  "rezultat": "",
+  "rezultat": "Bayer Leverkusen–Besiktas 4-0 · RB Salzburg–Sparta Praga 1-0 · Rennes–Dinamo Zagreb 2-1 · Egnatia Rrogozhine–Kauno Zalgiris 3-1",
   "motive": [
    "Bayer Leverkusen – Besiktas: piață 0.698, formă 0.75 → p 0.724; absențe neverificate/secundare.",
    "RB Salzburg – Sparta Praga: piață 0.622, formă 0.60, H2H 1 → p 0.689; absențe neverificate/secundare.",
@@ -5844,10 +5844,10 @@
   "tip": "Cotă 10",
   "cota": 9.18,
   "sansa": 0.1142,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "",
   "selectii": "22:00 Olympique Lyon – Royale Union SG: Peste 8.5 cornere (1.55) · 22:00 Sint-Truiden – Ajax Amsterdam: Peste 2.5 (1.56) · 22:00 Hearts – Borac Banja Luka: Peste 2.5 (1.58) · 22:00 AGF Aarhus – Twente: Peste 2.5 (1.58) · 22:00 AC Milan – Sunderland: Sunderland peste 0.5 goluri (1.52)",
-  "rezultat": "",
+  "rezultat": "Olympique Lyon–Royale Union SG 2-2 (11 cornere) · Sint-Truiden–Ajax Amsterdam 2-0 · Hearts–Borac Banja Luka 1-0 · AGF Aarhus–Twente 1-0 · AC Milan–Sunderland 3-0",
   "motive": [
    "Olympique Lyon – Royale Union SG: piață 0.599, formă 0.71 → p 0.655; absențe neverificate/secundare.",
    "Sint-Truiden – Ajax Amsterdam: piață 0.608, formă 0.70 → p 0.654; absențe neverificate/secundare.",
