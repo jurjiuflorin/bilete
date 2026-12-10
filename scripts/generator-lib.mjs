@@ -4,6 +4,9 @@
 export const MAX_LEG_ODDS = 3.0;
 
 // ---- piețe de goluri: hit(meci) -> bool ----
+// reprizele unui meci: [prima, a doua] ca [gazde, oaspeți]; wonHalf(m, own): echipa din istoric (own=true) sau adversara (own=false) câștigă cel puțin o repriză
+const halves = m => [[m.ht[0], m.ht[1]], [m.ft[0] - m.ht[0], m.ft[1] - m.ht[1]]];
+const wonHalf = (m, own) => halves(m).some(h => { const a = m.home ? h[0] : h[1], b = m.home ? h[1] : h[0]; return own ? a > b : b > a; });
 const tg = m => (m.home ? m.ft[0] : m.ft[1]), og = m => (m.home ? m.ft[1] : m.ft[0]); // goluri marcate / primite de echipa respectivă
 export const MARKETS = {
   first_half_over_0_5: { label: 'Peste 0.5 goluri la pauză', hit: m => m.ht[0] + m.ht[1] >= 1, default: true },
@@ -23,12 +26,25 @@ export const MARKETS = {
   dc_1x: { label: 'Șansă dublă 1X', hit: m => tg(m) >= og(m), hitA: m => tg(m) <= og(m), settle: m => m.ft[0] >= m.ft[1], default: false, aux: true },
   dc_x2: { label: 'Șansă dublă X2', hit: m => tg(m) <= og(m), hitA: m => tg(m) >= og(m), settle: m => m.ft[0] <= m.ft[1], default: false, aux: true },
   dc_12: { label: 'Șansă dublă 12', hit: m => tg(m) !== og(m), settle: m => m.ft[0] !== m.ft[1], default: false, aux: true },
+  // GG sau 3+ goluri / GG și 3+ goluri (Superbet: „GG sau Peste 2.5 goluri”, „GG & Peste 2.5 goluri”)
+  gg_or_o25: { label: 'GG sau 3+ goluri', hit: m => (m.ft[0] >= 1 && m.ft[1] >= 1) || m.ft[0] + m.ft[1] >= 3, default: false, aux: true },
+  gg_and_o25: { label: 'GG & 3+ goluri', hit: m => m.ft[0] >= 1 && m.ft[1] >= 1 && m.ft[0] + m.ft[1] >= 3, default: false, aux: true },
+  // „Câștigă oricare repriză” 1 / X / 2: 1 = gazda câștigă cel puțin o repriză, 2 = oaspeții, X = nicio repriză câștigată (ambele egale).
+  // hit: echipa din istoric câștigă cel puțin o repriză; hitA (oaspeți): adversara lor a câștigat cel puțin una
+  win_half_home: { label: 'Gazdă câștigă oricare repriză (1)', hit: m => wonHalf(m, true), hitA: m => wonHalf(m, false), settle: m => halves(m).some(h => h[0] > h[1]), default: false, aux: true },
+  win_half_draw: { label: 'Nicio repriză câștigată (X)', hit: m => !wonHalf(m, true) && !wonHalf(m, false), settle: m => !halves(m).some(h => h[0] !== h[1]), default: false, aux: true },
+  win_half_away: { label: 'Oaspeți câștigă oricare repriză (2)', hit: m => wonHalf(m, false), hitA: m => wonHalf(m, true), settle: m => halves(m).some(h => h[0] < h[1]), default: false, aux: true },
 };
 // piețe de cornere: nu avem cornere pe ultimele meciuri, deci semnalul vine din media pe sezon (Poisson), nu din 5/5
 export const CORNER_LINES = [7.5, 8.5, 9.5, 10.5, 11.5];
 export const cornerType = L => 'corners_over_' + String(L).replace('.', '_');
-export const isCornerType = t => /^corners_over_/.test(t);
-export const typeLabel = t => MARKETS[t] ? MARKETS[t].label : isCornerType(t) ? 'Peste ' + t.replace('corners_over_', '').replace('_', '.') + ' cornere' : t;
+// cornere pe echipă („Total cornere <echipa>”): medie pe sezon a echipei (Poisson); gazdă = tcorners_h_*, oaspeți = tcorners_a_*; decontare manuală
+export const TEAM_CORNER_LINES = [3.5, 4.5, 5.5];
+export const teamCornerType = (side, L) => 'tcorners_' + side + '_' + String(L).replace('.', '_');
+export const isTeamCorner = t => /^tcorners_[ha]_/.test(t);
+export const isCornerType = t => /^corners_over_/.test(t) || isTeamCorner(t);
+export const isAux = t => !!(MARKETS[t] && MARKETS[t].aux) || isTeamCorner(t);
+export const typeLabel = t => MARKETS[t] ? MARKETS[t].label : isTeamCorner(t) ? (t[9] === 'h' ? 'Gazdă' : 'Oaspeți') + ' peste ' + t.slice(11).replace('_', '.') + ' cornere' : isCornerType(t) ? 'Peste ' + t.replace('corners_over_', '').replace('_', '.') + ' cornere' : t;
 export const DEFAULT_TYPES = [...Object.keys(MARKETS).filter(t => MARKETS[t].default), cornerType(8.5)];
 
 // ---- scoruri din feedul Scorealarm ----
@@ -66,7 +82,10 @@ export function analyzeMatch(inp, opts = {}) {
       const p = pois(inp.corners.lam, L);
       markets.push({ type, odds: inp.corners.odds[type] ?? null, hitHome: null, hitAway: null, sampleSize: null, percentage: Math.round(p * 100), signal: p >= thr, model: 'medie ' + inp.corners.lam.toFixed(1) + ' cornere/meci' }); }
   }
-  const signals = markets.filter(m => m.signal).length;
+  for (const side of ['h', 'a']) { const tc = inp.teamCorners && inp.teamCorners[side]; if (!tc || !(tc.lam > 0)) continue;
+    for (const L of TEAM_CORNER_LINES) { const type = teamCornerType(side, L); if (opts.types && !opts.types.includes(type)) continue;
+      const p = pois(tc.lam, L); markets.push({ type, odds: (tc.odds || {})[type] ?? null, hitHome: null, hitAway: null, sampleSize: null, percentage: Math.round(p * 100), signal: p >= thr, model: 'medie ' + tc.lam.toFixed(1) + ' cornere/meci echipă' }); } }
+  const signals = markets.filter(m => m.signal && !isAux(m.type)).length;
   return { matchId: inp.matchId, kickoff: inp.kickoff, league: inp.league, home: inp.home, away: inp.away, markets, signals, vulnerable: signals >= minSignals };
 }
 
@@ -168,6 +187,7 @@ export function swapSelection(ticket, index, matches, { filters = {}, random = M
 // ---- decontare: scor final -> won/lost/void pe selecție și pe bilet ----
 export function judgeSelection(sel, res) {
   if (!res) return null;
+  if (isTeamCorner(sel.type)) return null;   // cornere pe echipă: fără statistică per echipă în rezultate -> manual
   if (isCornerType(sel.type)) return res.corners == null ? null : (res.corners > parseFloat(sel.type.replace('corners_over_', '').replace('_', '.')) ? 'won' : 'lost');
   if (res.void) return 'void';
   const def = MARKETS[sel.type]; if (!def) return null; return (def.settle || def.hit)(res) ? 'won' : 'lost';

@@ -1,4 +1,4 @@
-import { MODES, MARKETS, CORNER_LINES, cornerType, isCornerType, typeLabel, DEFAULT_TYPES, generateTicket, swapSelection, judgeSelection, judgeTicket, ticketOdds } from './scripts/generator-lib.mjs?v=2';
+import { MODES, MARKETS, CORNER_LINES, TEAM_CORNER_LINES, teamCornerType, isAux, cornerType, isCornerType, typeLabel, DEFAULT_TYPES, generateTicket, swapSelection, judgeSelection, judgeTicket, ticketOdds } from './scripts/generator-lib.mjs?v=3';
 
 const $ = s => document.querySelector(s);
 const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
@@ -46,7 +46,7 @@ function renderModes() {
   $('#modes').innerHTML = Object.keys(MODES).map(k => `<button type="button" class="g-mode" data-m="${k}" aria-pressed="${k === mode}"><b>${k === 'custom' ? 'N+' : k}</b><span>${k === 'custom' ? 'Personalizat · 2–30 meciuri' : MODE_INFO[k]}</span></button>`).join('');
   renderCust();
 }
-function allTypes() { return [...Object.keys(MARKETS).filter(t => !MARKETS[t].optional), ...CORNER_LINES.map(cornerType), ...Object.keys(MARKETS).filter(t => MARKETS[t].optional)]; }
+function allTypes() { return [...Object.keys(MARKETS).filter(t => !MARKETS[t].optional), ...CORNER_LINES.map(cornerType), ...['h', 'a'].flatMap(sd => TEAM_CORNER_LINES.map(L => teamCornerType(sd, L))), ...Object.keys(MARKETS).filter(t => MARKETS[t].optional)]; }
 function renderTypes() {
   $('#types').innerHTML = allTypes().map(t => `<button type="button" data-t="${t}" aria-pressed="${types.has(t)}">${esc(typeLabel(t))}${MARKETS[t] && MARKETS[t].optional ? ' (nerecomandat)' : ''}</button>`).join('');
   const def = types.size === DEFAULT_TYPES.length && DEFAULT_TYPES.every(t => types.has(t)) && !minO && !maxO && !leagues.size && kmin === 4 && !days.size;
@@ -59,7 +59,7 @@ $('#minO').addEventListener('input', e => { minO = e.target.value; LS.set('gen_m
 $('#maxO').addEventListener('input', e => { maxO = e.target.value; LS.set('gen_maxO', maxO); renderTypes(); });
 $('#reset').addEventListener('click', () => { days = new Set(); LS.set('gen_days', []); renderDays(); kmin = 4; LS.set('gen_k', 4); renderK(); renderVul(); sub(); leagues = new Set(); LS.set('gen_leagues', []); renderLeagues(); types = new Set(DEFAULT_TYPES); minO = maxO = ''; $('#minO').value = $('#maxO').value = ''; LS.set('gen_types', [...types]); LS.set('gen_minO', ''); LS.set('gen_maxO', ''); renderTypes(); });
 // recalculează semnalele după pragul ales (x din 5); piețele de cornere (model) folosesc x·20%
-const withKAll = k => DATA.matches.map(m => { const markets = m.markets.map(x => ({ ...x, signal: x.sampleSize ? (x.hitHome >= k && x.hitAway >= k) : x.percentage >= k * 20 })); const signals = markets.filter(x => x.signal && !(MARKETS[x.type] && MARKETS[x.type].aux)).length; return { ...m, markets, signals, vulnerable: signals >= 2 }; });
+const withKAll = k => DATA.matches.map(m => { const markets = m.markets.map(x => ({ ...x, signal: x.sampleSize ? (x.hitHome >= k && x.hitAway >= k) : x.percentage >= k * 20 })); const signals = markets.filter(x => x.signal && !isAux(x.type)).length; return { ...m, markets, signals, vulnerable: signals >= 2 }; });
 const withK = k => withKAll(k).filter(m => !days.size || days.has(dayKey(m.kickoff)));
 const dayKey = iso => new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'Europe/Bucharest' });
 const dayLbl = k => { const t = dayKey(new Date()), tm = dayKey(Date.now() + 864e5); const d = new Date(k + 'T12:00:00Z'); const w = d.toLocaleDateString('ro-RO', { weekday: 'short', timeZone: 'UTC' }), dm = d.toLocaleDateString('ro-RO', { day: '2-digit', month: '2-digit', timeZone: 'UTC' }); return (k === t ? 'Azi' : k === tm ? 'Mâine' : w.charAt(0).toUpperCase() + w.slice(1)) + ' ' + dm; };

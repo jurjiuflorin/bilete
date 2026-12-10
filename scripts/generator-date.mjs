@@ -2,7 +2,7 @@
 // Scrie generator/azi.json (meciuri analizate), generator/arhiva.json (meciuri văzute) și generator/scoruri.json (scoruri finale, pentru decontarea biletelor salvate).
 // Sursa e înlocuibilă: DataProvider = { fixtures(from,to), form(match), odds(match), result(id) }. Implementarea de mai jos folosește Superbet + Scorealarm.
 import fs from 'node:fs';
-import { analyzeMatch, lastFinished, scoresOf, DEFAULT_TYPES, CORNER_LINES, cornerType } from './generator-lib.mjs';
+import { analyzeMatch, lastFinished, scoresOf, DEFAULT_TYPES, CORNER_LINES, cornerType, TEAM_CORNER_LINES, teamCornerType } from './generator-lib.mjs';
 
 const OB = 'https://production-superbet-offer-ro.freetls.fastly.net';
 const SA = 'https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/overview/rosuperbetsport/ro-RO?fixture-id=ax%3Amatch%3A';
@@ -133,12 +133,16 @@ const analyze = async m => {
     over_1_5_ft: price(mk, 'Total goluri', 'Peste 1.5'), over_2_5_ft: price(mk, 'Total goluri', 'Peste 2.5'), btts_yes: price(mk, 'Ambele echipe marchează (GG)', 'Da'),
     win_home: price(mk, 'Final', '1'), draw: price(mk, 'Final', 'X'), win_away: price(mk, 'Final', '2'),
     dc_1x: price(mk, 'Șansă dublă', '1X'), dc_x2: price(mk, 'Șansă dublă', 'X2'), dc_12: price(mk, 'Șansă dublă', '12'),
+    gg_or_o25: price(mk, 'GG sau Peste 2.5 goluri', 'Da'), gg_and_o25: price(mk, 'GG & Peste 2.5 goluri', 'Da'),
+    win_half_home: price(mk, 'Câștigă oricare repriză', m.home), win_half_draw: price(mk, 'Câștigă oricare repriză', 'Egalitate'), win_half_away: price(mk, 'Câștigă oricare repriză', m.away),
     under_2_5_ft: price(mk, 'Total goluri', 'Sub 2.5'), under_3_5_ft: price(mk, 'Total goluri', 'Sub 3.5'), btts_no: price(mk, 'Ambele echipe marchează (GG)', 'Nu'),
   };
   const S = {}; (st.prematch_stats || []).forEach(x => { try { S[x.text.args[0].split('.').pop()] = [parseFloat(x.team1), parseFloat(x.team2)]; } catch (e) {} });
   const k = S.average_corners; let corners = null;
   if (k && isFinite(k[0]) && isFinite(k[1])) { const co = {}; for (const L of CORNER_LINES) co[cornerType(L)] = price(mk, 'Total cornere', 'Peste ' + L); corners = { lam: k[0] + k[1], odds: co }; }
-  const a = analyzeMatch({ matchId: m.id, kickoff: m.when.toISOString(), league: m.league, home: m.home, away: m.away, homeLast, awayLast, odds, corners }, { types: [...Object.keys(odds), ...CORNER_LINES.map(cornerType)] });
+  let teamCorners = null;
+  if (k && isFinite(k[0]) && isFinite(k[1])) { teamCorners = {}; [['h', k[0], m.home], ['a', k[1], m.away]].forEach(([sd, lam, nm]) => { const co = {}; for (const L of TEAM_CORNER_LINES) co[teamCornerType(sd, L)] = price(mk, 'Total cornere ' + nm, 'Peste ' + L); teamCorners[sd] = { lam, odds: co }; }); }
+  const a = analyzeMatch({ matchId: m.id, kickoff: m.when.toISOString(), league: m.league, home: m.home, away: m.away, homeLast, awayLast, odds, corners, teamCorners }, { types: [...Object.keys(odds), ...CORNER_LINES.map(cornerType), ...['h', 'a'].flatMap(sd => TEAM_CORNER_LINES.map(L => teamCornerType(sd, L)))] });
   if (!a) return null;
   const lite = L => L.map(x => ({ opp: x.opp, home: x.home, ft: x.ft, ht: x.ht }));
   return { ...a, ...(noOdds ? { noOdds: true } : {}), last5: { home: lite(homeLast), away: lite(awayLast) } };
