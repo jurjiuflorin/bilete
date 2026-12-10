@@ -29,10 +29,10 @@ export const MARKETS = {
   // GG sau 3+ goluri / GG și 3+ goluri (Superbet: „GG sau Peste 2.5 goluri”, „GG & Peste 2.5 goluri”)
   gg_or_o25: { label: 'GG sau 3+ goluri', hit: m => (m.ft[0] >= 1 && m.ft[1] >= 1) || m.ft[0] + m.ft[1] >= 3, default: false, aux: true },
   gg_and_o25: { label: 'GG & 3+ goluri', hit: m => m.ft[0] >= 1 && m.ft[1] >= 1 && m.ft[0] + m.ft[1] >= 3, default: false, aux: true },
-  // „Câștigă oricare repriză” 1 / X / 2: 1 = gazda câștigă cel puțin o repriză, 2 = oaspeții, X = nicio repriză câștigată (ambele egale).
+  // „Câștigă oricare repriză” 1 / X / 2 (Superbet): 1 = gazda câștigă cel puțin o repriză, 2 = oaspeții, X = cel puțin o repriză se termină egal (rezultatele se pot suprapune).
   // hit: echipa din istoric câștigă cel puțin o repriză; hitA (oaspeți): adversara lor a câștigat cel puțin una
   win_half_home: { label: 'Gazdă câștigă oricare repriză (1)', hit: m => wonHalf(m, true), hitA: m => wonHalf(m, false), settle: m => halves(m).some(h => h[0] > h[1]), default: false, aux: true },
-  win_half_draw: { label: 'Nicio repriză câștigată (X)', hit: m => !wonHalf(m, true) && !wonHalf(m, false), settle: m => !halves(m).some(h => h[0] !== h[1]), default: false, aux: true },
+  win_half_draw: { label: 'Egalitate în oricare repriză (X)', hit: m => halves(m).some(h => h[0] === h[1]), settle: m => halves(m).some(h => h[0] === h[1]), default: false, aux: true },
   win_half_away: { label: 'Oaspeți câștigă oricare repriză (2)', hit: m => wonHalf(m, false), hitA: m => wonHalf(m, true), settle: m => halves(m).some(h => h[0] < h[1]), default: false, aux: true },
 };
 // piețe de cornere: nu avem cornere pe ultimele meciuri, deci semnalul vine din media pe sezon (Poisson), nu din 5/5
