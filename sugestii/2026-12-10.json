@@ -12,7 +12,9 @@
     "sel": "Peste 1.5 goluri",
     "od": 1.37,
     "p": 0.752,
-    "why": "Kairat Almaty dă 1,4 și primește 1,5 goluri pe meci; Universitatea Craiova dă 2,3 și primește 0,9."
+    "why": "Kairat Almaty dă 1,4 și primește 1,5 goluri pe meci; Universitatea Craiova dă 2,3 și primește 0,9.",
+    "rez": "won",
+    "scor": "0-3"
    },
    {
     "id": 15036094,
@@ -22,7 +24,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.36,
     "p": 0.724,
-    "why": "Bayer Leverkusen dă 2,3 și primește 1,6 goluri pe meci; Besiktas dă 2,4 și primește 1,5."
+    "why": "Bayer Leverkusen dă 2,3 și primește 1,6 goluri pe meci; Besiktas dă 2,4 și primește 1,5.",
+    "rez": "won",
+    "scor": "4-0"
    },
    {
     "id": 15034805,
@@ -32,7 +36,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.52,
     "p": 0.688,
-    "why": "Rennes dă 1,9 și primește 2,3 goluri pe meci; Dinamo Zagreb dă 2,4 și primește 1,2."
+    "why": "Rennes dă 1,9 și primește 2,3 goluri pe meci; Dinamo Zagreb dă 2,4 și primește 1,2.",
+    "rez": "won",
+    "scor": "2-1"
    },
    {
     "id": 15036087,
@@ -42,7 +48,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.58,
     "p": 0.687,
-    "why": "Hearts dă 3 și primește 1,7 goluri pe meci; Borac Banja Luka dă 2,3 și primește 1,1."
+    "why": "Hearts dă 3 și primește 1,7 goluri pe meci; Borac Banja Luka dă 2,3 și primește 1,1.",
+    "rez": "lost",
+    "scor": "1-0"
    },
    {
     "id": 15034810,
@@ -52,7 +60,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.49,
     "p": 0.665,
-    "why": "AZ Alkmaar dă 2,2 și primește 1,6 goluri pe meci; Sturm Graz dă 1,4 și primește 1,9."
+    "why": "AZ Alkmaar dă 2,2 și primește 1,6 goluri pe meci; Sturm Graz dă 1,4 și primește 1,9.",
+    "rez": "lost",
+    "scor": "1-0"
    }
   ],
   "gg": [
@@ -64,7 +74,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.5,
     "p": 0.685,
-    "why": "Bayer Leverkusen marchează 2,3 și primește 1,6 pe meci; Besiktas marchează 2,4 și primește 1,5."
+    "why": "Bayer Leverkusen marchează 2,3 și primește 1,6 pe meci; Besiktas marchează 2,4 și primește 1,5.",
+    "rez": "lost",
+    "scor": "4-0"
    },
    {
     "id": 15034805,
@@ -74,7 +86,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.54,
     "p": 0.67,
-    "why": "Rennes marchează 1,9 și primește 2,3 pe meci; Dinamo Zagreb marchează 2,4 și primește 1,2."
+    "why": "Rennes marchează 1,9 și primește 2,3 pe meci; Dinamo Zagreb marchează 2,4 și primește 1,2.",
+    "rez": "won",
+    "scor": "2-1"
    },
    {
     "id": 15036099,
@@ -84,7 +98,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.51,
     "p": 0.658,
-    "why": "Sint-Truiden marchează 2,1 și primește 1,5 pe meci; Ajax Amsterdam marchează 3 și primește 0,7."
+    "why": "Sint-Truiden marchează 2,1 și primește 1,5 pe meci; Ajax Amsterdam marchează 3 și primește 0,7.",
+    "rez": "lost",
+    "scor": "2-0"
    },
    {
     "id": 15036095,
@@ -94,7 +110,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.48,
     "p": 0.656,
-    "why": "RB Salzburg marchează 2,6 și primește 1,4 pe meci; Sparta Praga marchează 1,5 și primește 1,7."
+    "why": "RB Salzburg marchează 2,6 și primește 1,4 pe meci; Sparta Praga marchează 1,5 și primește 1,7.",
+    "rez": "lost",
+    "scor": "1-0"
    },
    {
     "id": 15036086,
@@ -104,7 +122,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.52,
     "p": 0.651,
-    "why": "Thun marchează 2,2 și primește 2,4 pe meci; Gent marchează 1,1 și primește 1,2."
+    "why": "Thun marchează 2,2 și primește 2,4 pe meci; Gent marchează 1,1 și primește 1,2.",
+    "rez": "won",
+    "scor": "2-3"
    }
   ],
   "cornere": [
@@ -116,7 +136,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.35,
     "p": 0.825,
-    "why": "Media cornerelor: Brighton 8,7, Monaco 4,5, adică 13,2 pe meci."
+    "why": "Media cornerelor: Brighton 8,7, Monaco 4,5, adică 13,2 pe meci.",
+    "rez": "lost",
+    "scor": "2-2",
+    "total": 7
    },
    {
     "id": 15034798,
@@ -126,7 +149,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.5,
     "p": 0.79,
-    "why": "Media cornerelor: Freiburg 6,2, Panathinaikos 7, adică 13,2 pe meci."
+    "why": "Media cornerelor: Freiburg 6,2, Panathinaikos 7, adică 13,2 pe meci.",
+    "rez": "lost",
+    "scor": "2-1",
+    "total": 5
    },
    {
     "id": 15036102,
@@ -136,7 +162,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.45,
     "p": 0.776,
-    "why": "Media cornerelor: AC Milan 3,8, Sunderland 8, adică 11,8 pe meci."
+    "why": "Media cornerelor: AC Milan 3,8, Sunderland 8, adică 11,8 pe meci.",
+    "rez": "lost",
+    "scor": "3-0",
+    "total": 6
    },
    {
     "id": 15034804,
@@ -146,7 +175,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.5,
     "p": 0.767,
-    "why": "Media cornerelor: Anderlecht 4,9, Hoffenheim 8,2, adică 13,1 pe meci."
+    "why": "Media cornerelor: Anderlecht 4,9, Hoffenheim 8,2, adică 13,1 pe meci.",
+    "rez": "won",
+    "scor": "1-4",
+    "total": 11
    },
    {
     "id": 15034808,
@@ -156,7 +188,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.52,
     "p": 0.753,
-    "why": "Media cornerelor: Riga FC 6,2, Atalanta 6,5, adică 12,7 pe meci."
+    "why": "Media cornerelor: Riga FC 6,2, Atalanta 6,5, adică 12,7 pe meci.",
+    "rez": "lost",
+    "scor": "1-6",
+    "total": 8
    }
   ],
   "sub": [
@@ -168,7 +203,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.44,
     "p": 0.727,
-    "why": "Brighton dă 1 și primește 0,7 goluri pe meci; Monaco dă 1,7 și primește 1,1. Se urmărește doar pentru statistică."
+    "why": "Brighton dă 1 și primește 0,7 goluri pe meci; Monaco dă 1,7 și primește 1,1. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "2-2"
    },
    {
     "id": 15036085,
@@ -178,7 +215,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.55,
     "p": 0.716,
-    "why": "Benfica dă 2,8 și primește 1,1 goluri pe meci; OFI Crete dă 1,1 și primește 0,8. Se urmărește doar pentru statistică."
+    "why": "Benfica dă 2,8 și primește 1,1 goluri pe meci; OFI Crete dă 1,1 și primește 0,8. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "6-1"
    },
    {
     "id": 15036091,
@@ -188,7 +227,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.44,
     "p": 0.695,
-    "why": "Real Sociedad dă 1,7 și primește 2 goluri pe meci; SCU Torreense dă 1,3 și primește 1,8. Se urmărește doar pentru statistică."
+    "why": "Real Sociedad dă 1,7 și primește 2 goluri pe meci; SCU Torreense dă 1,3 și primește 1,8. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "3-2"
    },
    {
     "id": 15034806,
@@ -198,7 +239,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.42,
     "p": 0.684,
-    "why": "Getafe dă 0,6 și primește 1,8 goluri pe meci; Inter Escaldes dă 1,5 și primește 1,5. Se urmărește doar pentru statistică."
+    "why": "Getafe dă 0,6 și primește 1,8 goluri pe meci; Inter Escaldes dă 1,5 și primește 1,5. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "4-1"
    },
    {
     "id": 15034800,
@@ -208,7 +251,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.38,
     "p": 0.682,
-    "why": "Olympique Marseille dă 2 și primește 1 goluri pe meci; Celta Vigo dă 1 și primește 1,6. Se urmărește doar pentru statistică."
+    "why": "Olympique Marseille dă 2 și primește 1 goluri pe meci; Celta Vigo dă 1 și primește 1,6. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-1"
    }
   ]
  }
