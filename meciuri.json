@@ -1,218 +1,390 @@
 {
- "data": "2026-12-09",
- "actualizat": "2026-12-09T06:09:28Z",
+ "data": "2026-12-10",
+ "actualizat": "2026-12-10T06:14:18Z",
  "meciuri": [
   {
-   "data": "2026-12-09",
+   "data": "2026-12-10",
    "ora": "19:45",
-   "liga": "Champions League",
-   "gazde": "Real Betis",
-   "oaspeti": "Como",
-   "absenti_gazde": [
-    "Bellerín (fundaș) – accidentat",
-    "Lo Celso (mijlocaș) – accidentat"
-   ],
-   "absenti_oaspeti": [
-    "Kean (accidentat)",
-    "Milla (accidentat)"
-   ],
-   "nota": "Betis a câștigat 4 din 5 meciuri în faza ligii; Como are 20 de goluri marcate în 5 meciuri."
+   "liga": "Europa League",
+   "gazde": "AZ Alkmaar",
+   "oaspeti": "Sturm Graz",
+   "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-09",
+   "data": "2026-12-10",
    "ora": "19:45",
-   "liga": "Champions League",
-   "gazde": "Slovan Bratislava",
-   "oaspeti": "Șahtior Donețk",
-   "forma_gazde": "IIIII",
-   "absenti_gazde": [
-    "Mustafic (accidentat)",
-    "Sporar (atacant) – accidentat",
-    "Yirajang (accidentat)",
-    "Wimmer (incert, accidentat)"
-   ],
-   "absenti_oaspeti": [
-    "Kaua Elias (accidentat)"
-   ],
-   "nota": "Slovan a pierdut toate cele 5 meciuri din faza ligii (1 gol marcat, 19 primite)."
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "22:00",
-   "liga": "Champions League",
-   "gazde": "Arsenal",
-   "oaspeti": "Real Madrid",
-   "absenti_gazde": [
-    "Saka (atacant) – accidentat (cvadriceps)",
-    "Zubimendi (mijlocaș) – accidentat (ischiogambieri)"
-   ],
-   "absenti_oaspeti": [
-    "Rodrygo (atacant) – accidentat (genunchi)",
-    "Asencio (fundaș) – accidentat (fractură de stres)",
-    "Mbappé (atacant) – mare incertitudine (coapsă)",
-    "Konaté (fundaș) – mare incertitudine (gambă)"
-   ],
-   "nota": "Arsenal: 5 meciuri fără victorie; loc 7 în faza ligii (11 p). Real Madrid: lider în faza ligii (15 p, 5 victorii din 5)."
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "22:00",
-   "liga": "Champions League",
-   "gazde": "Dortmund",
-   "oaspeti": "Inter",
-   "marcatori_gazde": "Guirassy (4 goluri în UCL)",
-   "marcatori_oaspeti": "Lautaro Martínez (3 goluri în UCL)",
-   "absenti_gazde": [
-    "Emre Can (mijlocaș) – accidentat",
-    "Konstantelias (accidentat)",
-    "Karetsas (accidentat)",
-    "Reggiani (accidentat)",
-    "Inacio (accidentat)",
-    "Lerma (accidentat)"
-   ],
-   "absenti_oaspeti": [
-    "Bastoni (fundaș) – accidentat",
-    "Calhanoglu (mijlocaș) – accidentat"
-   ],
-   "nota": "Guirassy: 4 goluri în 5 meciuri de Champions League; Lautaro Martínez: 3 goluri în 3 meciuri de Champions League."
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "22:00",
-   "liga": "Champions League",
-   "gazde": "LASK Linz",
-   "oaspeti": "Fenerbahce",
-   "absenti_gazde": [
-    "Andrade (accidentat)",
-    "Jungwirth (portar) – incert"
-   ],
-   "absenti_oaspeti": [
-    "Asensio (accidentat)"
-   ],
-   "nota": "Doar 2 puncte diferență între echipe în clasamentul fazei ligii."
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "22:00",
-   "liga": "Champions League",
-   "gazde": "Liverpool",
-   "oaspeti": "FC Porto",
-   "absenti_gazde": [
-    "Gakpo (atacant) – accidentat",
-    "Gravenberch (mijlocaș) – accidentat",
-    "Ekitike (atacant) – accidentat",
-    "Leoni (fundaș) – accidentat",
-    "Frimpong (fundaș) – incert",
-    "Barcola (atacant) – eliminat în meciul cu Chelsea, situație suspendare neclară"
-   ],
-   "absenti_oaspeti": [
-    "Smalling (fundaș) – accidentat",
-    "Vasco Sousa (mijlocaș) – accidentat"
-   ],
-   "nota": "Liverpool a pierdut cu 0-3 la Chelsea în ultimul meci; loc 5 în faza ligii. Porto: loc 22."
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "22:00",
-   "liga": "Champions League",
-   "gazde": "PSV Eindhoven",
-   "oaspeti": "Atletico Madrid",
-   "absenti_gazde": [
-    "Pléa (atacant) – accidentat",
-    "Schouten (mijlocaș) – accidentat",
-    "Nagalo (fundaș) – accidentat",
-    "Ouaissa (accidentat)",
-    "Mauro Júnior (accidentat)",
-    "Mijnans (mijlocaș) – accidentat"
-   ],
-   "absenti_oaspeti": [
-    "Lookman (atacant) – accidentat",
-    "Sørloth (atacant) – accidentat"
-   ],
-   "nota": "Atletico vine după două înfrângeri în LaLiga (inclusiv 5-6 cu Betis)."
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "22:00",
-   "liga": "Champions League",
-   "gazde": "Lens",
-   "oaspeti": "Bodo/Glimt",
-   "absenti_gazde": [
-    "Édouard (atacant) – accidentat"
-   ],
-   "absenti_oaspeti": [
-    "Evjen (accidentat)",
-    "Mikkelsen (accidentat)",
-    "Kitolano (incert, accidentat)"
-   ],
-   "nota": "Lens a pierdut 4 meciuri la rând în Champions League (inclusiv 1-9 cu Como)."
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "22:00",
-   "liga": "Champions League",
-   "gazde": "Stuttgart",
-   "oaspeti": "Lille",
-   "absenti_gazde": [
-    "Chabot (fundaș) – accidentat",
-    "Spalt (accidentat)",
-    "Jeltsch (incert)",
-    "Mittelstädt (incert)"
-   ],
-   "absenti_oaspeti": [
-    "Nianzou (fundaș) – accidentat",
-    "Tiago Santos (fundaș) – accidentat"
-   ],
-   "nota": "Lille a bătut Bayern Munchen cu 2-1 în ultimul meci de Champions League."
-  },
-  {
-   "data": "2026-12-09",
-   "ora": "21:00",
-   "liga": "LaLiga",
-   "gazde": "Rayo Vallecano",
-   "oaspeti": "Athletic Bilbao",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
+   "liga": "Europa League",
+   "gazde": "Ararat Armenia",
+   "oaspeti": "NEC Nijmegen",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-09",
-   "ora": "21:45",
-   "liga": "Championship",
-   "gazde": "Derby County",
-   "oaspeti": "Bristol City",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Europa League",
+   "gazde": "Hapoel Beer Sheva",
+   "oaspeti": "Juventus",
+   "absenti_gazde": [
+    "Biton (atacant) – probleme cardiace",
+    "Ventura (mijlocaș) – accidentat",
+    "Marciano (portar) – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Thuram (mijlocaș) – genunchi",
+    "Yildiz (atacant) – accidentat la picior",
+    "Locatelli (mijlocaș) – genunchi",
+    "Cabal (fundaș) – coapsă",
+    "Grabara (portar) – ligamente încrucișate",
+    "Kelly (fundaș) – incert, gleznă"
+   ],
+   "nota": "Absențe din surse secundare (disponibilitate raportată, neconfirmată). Meci jucat la București (Giulești)."
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Europa League",
+   "gazde": "Jagiellonia Bialystok",
+   "oaspeti": "Crystal Palace",
+   "absenti_gazde": [
+    "Sylla (atacant) – incert"
+   ],
+   "absenti_oaspeti": [
+    "Pino (mijlocaș) – suspendat",
+    "Sarr (atacant) – accidentat la vintre",
+    "Tomiyasu (fundaș) – accidentat la gambă",
+    "Riad (fundaș) – accidentat",
+    "Mitchell (mijlocaș) – incert"
+   ],
+   "nota": "Absențe din surse secundare (disponibilitate raportată, neconfirmată)."
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Europa League",
+   "gazde": "Olympique Marseille",
+   "oaspeti": "Celta Vigo",
+   "absenti_gazde": [
+    "Emerson (fundaș) – genunchi",
+    "Cornelius (fundaș) – șold",
+    "Kondogbia (mijlocaș) – incert, tendon"
+   ],
+   "absenti_oaspeti": [
+    "Aspas (atacant, vârf de lance) – accidentat muscular",
+    "Román (mijlocaș) – genunchi",
+    "Núñez (mijlocaș) – operat",
+    "Dotor (mijlocaș) – muscular",
+    "González (atacant) – muscular",
+    "Iglesias (atacant) – incert"
+   ],
+   "nota": "Absențe din surse secundare (disponibilitate raportată, neconfirmată)."
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Europa League",
+   "gazde": "Omonia Nicosia",
+   "oaspeti": "Celtic",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-09",
-   "ora": "21:45",
-   "liga": "Championship",
-   "gazde": "Lincoln City",
-   "oaspeti": "Stoke City",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Europa League",
+   "gazde": "Anderlecht",
+   "oaspeti": "Hoffenheim",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-09",
-   "ora": "21:45",
-   "liga": "Championship",
-   "gazde": "Preston North End",
-   "oaspeti": "Portsmouth",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Europa League",
+   "gazde": "Rennes",
+   "oaspeti": "Dinamo Zagreb",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-09",
+   "data": "2026-12-10",
    "ora": "22:00",
-   "liga": "Championship",
-   "gazde": "Southampton",
-   "oaspeti": "Burnley",
-   "absenti_gazde": [],
+   "liga": "Europa League",
+   "gazde": "AC Milan",
+   "oaspeti": "Sunderland",
+   "absenti_gazde": [
+    "Rabiot (mijlocaș) – coapsă",
+    "Modric (mijlocaș) – coapsă",
+    "Gabbia (fundaș) – coapsă",
+    "Gila (fundaș) – genunchi",
+    "Loftus-Cheek (mijlocaș) – coapsă",
+    "Perera (fundaș) – suspendat"
+   ],
+   "absenti_oaspeti": [
+    "Xhaka (mijlocaș) – gambă",
+    "Mundle (atacant) – genunchi",
+    "Le Fée (mijlocaș) – muscular",
+    "Ballard (fundaș) – muscular",
+    "Brobbey (atacant) – incert, muscular",
+    "Diarra (mijlocaș) – incert, muscular"
+   ],
+   "nota": "Absențe din surse secundare (disponibilitate raportată, neconfirmată). Listele pot fi incomplete."
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Europa League",
+   "gazde": "Bournemouth",
+   "oaspeti": "Viktoria Plzen",
+   "absenti_gazde": [
+    "Diakite (fundaș) – suspendat (cartonaș roșu)",
+    "Araujo (fundaș) – coapsă",
+    "Sanchez (fundaș) – gleznă",
+    "Toth (mijlocaș) – muscular"
+   ],
+   "absenti_oaspeti": [
+    "Jemelka (fundaș) – genunchi"
+   ],
+   "nota": "Absențe din surse secundare (disponibilitate raportată, neconfirmată). Kluivert revine din suspendare."
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Europa League",
+   "gazde": "Bayer Leverkusen",
+   "oaspeti": "Besiktas",
+   "absenti_gazde": [
+    "Andrich (mijlocaș) – gambă",
+    "Terrier (atacant) – muscular",
+    "Eichhorn (mijlocaș) – boală",
+    "Vazquez (fundaș) – accidentat"
+   ],
    "absenti_oaspeti": [],
+   "nota": "Absențe din surse secundare (disponibilitate raportată, neconfirmată)."
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Europa League",
+   "gazde": "Benfica",
+   "oaspeti": "OFI",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Europa League",
+   "gazde": "Celje",
+   "oaspeti": "Olympiakos",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Europa League",
+   "gazde": "Lech Poznan",
+   "oaspeti": "Ferencvaros",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Europa League",
+   "gazde": "Levski Sofia",
+   "oaspeti": "Lillestrom",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Europa League",
+   "gazde": "Olympique Lyon",
+   "oaspeti": "Union Saint-Gilloise",
+   "absenti_gazde": [
+    "Openda (atacant) – accidentat la picior",
+    "Ouedraogo (fundaș) – ligamente încrucișate",
+    "Diarra (portar) – accidentat",
+    "Bidstrup (mijlocaș) – picior",
+    "Morton (mijlocaș) – vintre",
+    "Mata (fundaș) – muscular"
+   ],
+   "absenti_oaspeti": [
+    "Biondic (atacant) – genunchi",
+    "Mac Allister (fundaș) – ligamente încrucișate"
+   ],
+   "nota": "Absențe din surse secundare (disponibilitate raportată, neconfirmată)."
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Europa League",
+   "gazde": "Real Sociedad",
+   "oaspeti": "Torreense",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Europa League",
+   "gazde": "Salzburg",
+   "oaspeti": "Sparta Praga",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "17:30",
+   "liga": "Conference League",
+   "gazde": "Kairat Almaty",
+   "oaspeti": "U Craiova",
+   "nota": "Absențe neverificate. Meci cu echipă românească."
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Conference League",
+   "gazde": "Copenhaga",
+   "oaspeti": "Lugano",
+   "nota": "Lugano era neînvinsă în 23 de meciuri la startul sezonului, apoi a pierdut de două ori în noiembrie. Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Conference League",
+   "gazde": "Iberia Tbilisi",
+   "oaspeti": "Crvena Zvezda",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Conference League",
+   "gazde": "Getafe",
+   "oaspeti": "Inter Escaldes",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Conference League",
+   "gazde": "KuPS Kuopio",
+   "oaspeti": "CSKA Sofia",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Conference League",
+   "gazde": "Lincoln Red Imps",
+   "oaspeti": "Midtjylland",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Conference League",
+   "gazde": "Riga",
+   "oaspeti": "Atalanta",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Conference League",
+   "gazde": "Freiburg",
+   "oaspeti": "Panathinaikos",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Conference League",
+   "gazde": "Brann",
+   "oaspeti": "Braga",
+   "nota": "Absențe neverificate",
+   "marcatori_gazde": "Niklas Castro (4 goluri în Conference League)"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "19:45",
+   "liga": "Conference League",
+   "gazde": "Trabzonspor",
+   "oaspeti": "Jablonec",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Aarhus",
+   "oaspeti": "Twente",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Brighton",
+   "oaspeti": "Monaco",
+   "absenti_gazde": [
+    "Dunk (fundaș) – șold",
+    "Ferguson (atacant) – gleznă",
+    "O'Riley (atacant) – gleznă",
+    "Tzimas (atacant) – genunchi",
+    "Yalcouye (mijlocaș) – genunchi",
+    "Mitoma (atacant) – incert, ischiogambier"
+   ],
+   "absenti_oaspeti": [
+    "Golovin (mijlocaș) – gambă",
+    "Fati (atacant) – ischiogambier",
+    "Brunner (atacant) – muscular",
+    "Salisu (fundaș) – genunchi",
+    "Kohn (portar) – muscular",
+    "Idumbo-Muzambo (mijlocaș) – incert, vintre"
+   ],
+   "nota": "Absențe din surse secundare (disponibilitate raportată, neconfirmată). Brighton fără gol primit în primele 4 etape; Monaco are 100% victorii în faza ligii."
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Thun",
+   "oaspeti": "Gent",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Hearts",
+   "oaspeti": "Borac Banja Luka",
+   "nota": "Hearts, lot afectat de accidentări (fără nume confirmate); 1 punct în faza ligii. Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Hajduk Split",
+   "oaspeti": "Nordsjaelland",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Sint-Truiden",
+   "oaspeti": "Ajax",
+   "nota": "Ajax e cea mai bună atacantă din faza ligii (13 goluri). Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Egnatia",
+   "oaspeti": "Kauno Zalgiris",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-10",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Mjallby",
+   "oaspeti": "Pafos",
    "nota": "Absențe neverificate"
   }
  ]
