@@ -131,6 +131,8 @@ const analyze = async m => {
   const odds = {
     first_half_over_0_5: price(mk, 'Prima repriză - Total goluri', 'Peste 0.5'), first_half_over_1_5: price(mk, 'Prima repriză - Total goluri', 'Peste 1.5'),
     over_1_5_ft: price(mk, 'Total goluri', 'Peste 1.5'), over_2_5_ft: price(mk, 'Total goluri', 'Peste 2.5'), btts_yes: price(mk, 'Ambele echipe marchează (GG)', 'Da'),
+    win_home: price(mk, 'Final', '1'), draw: price(mk, 'Final', 'X'), win_away: price(mk, 'Final', '2'),
+    dc_1x: price(mk, 'Șansă dublă', '1X'), dc_x2: price(mk, 'Șansă dublă', 'X2'), dc_12: price(mk, 'Șansă dublă', '12'),
     under_2_5_ft: price(mk, 'Total goluri', 'Sub 2.5'), under_3_5_ft: price(mk, 'Total goluri', 'Sub 3.5'), btts_no: price(mk, 'Ambele echipe marchează (GG)', 'Nu'),
   };
   const S = {}; (st.prematch_stats || []).forEach(x => { try { S[x.text.args[0].split('.').pop()] = [parseFloat(x.team1), parseFloat(x.team2)]; } catch (e) {} });

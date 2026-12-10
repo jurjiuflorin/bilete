@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 const REPO = 'jurjiuflorin/bilete', OWNER = 'jurjiuflorin';
 const gh = (...a) => execFileSync('gh', a, { encoding: 'utf8' });
-const TYPES = new Set(['first_half_over_0_5', 'first_half_over_1_5', 'over_1_5_ft', 'over_2_5_ft', 'btts_yes', 'under_2_5_ft', 'under_3_5_ft', 'btts_no', 'corners_over_7_5', 'corners_over_8_5', 'corners_over_9_5', 'corners_over_10_5', 'corners_over_11_5']);
+const TYPES = new Set(['win_home', 'draw', 'win_away', 'dc_1x', 'dc_x2', 'dc_12', 'first_half_over_0_5', 'first_half_over_1_5', 'over_1_5_ft', 'over_2_5_ft', 'btts_yes', 'under_2_5_ft', 'under_3_5_ft', 'btts_no', 'corners_over_7_5', 'corners_over_8_5', 'corners_over_9_5', 'corners_over_10_5', 'corners_over_11_5']);
 const a = process.argv.slice(2);
 if (a[0] === '--done') {
   const [, issue, tid, code, odds] = a; if (!/^[0-9A-Z]{4}-[0-9A-Z]{6}$/.test(code || '')) { console.error('cod invalid'); process.exit(1); }
