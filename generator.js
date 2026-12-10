@@ -106,7 +106,7 @@ function generate() {
   if (mode === 'custom') applyCustom();
   const t = generateTicket({ matches: M(), mode, filters: filters(), recentSignatures: recent() });
   $('#again').hidden = false;
-  if (t.error === 'not_enough_matches') { ticket = null; $('#out').innerHTML = '<div class="g-msg"><b>Prea puține meciuri vulnerabile</b> pentru filtrele alese. Încearcă să bifezi mai multe piețe sau să lărgești intervalul de cote.</div>'; return; }
+  if (t.error === 'not_enough_matches') { ticket = null; const vv = M().filter(m => m.vulnerable), nn = vv.filter(m => m.noOdds).length; $('#out').innerHTML = '<div class="g-msg"><b>Prea puține meciuri vulnerabile cu cotă</b> pentru filtrele alese.' + (nn ? ` Dintre cele ${vv.length} meciuri vulnerabile, ${nn} nu au cotă Superbet în datele de acum (se completează la următoarea actualizare) și nu pot intra pe bilet.` : '') + ' Încearcă să bifezi mai multe piețe, să scazi pragul sau să adaugi mai multe ligi/zile.</div>'; return; }
   if (t.error === 'target_odds_unreachable') { ticket = null; const p = t.partial; ticket = { ...p, id: Date.now(), generatedAt: new Date().toISOString(), partial: true }; outMsg = `<div class="g-msg"><b>Nu se poate atinge ținta ${p.targetOdds}x${mode === 'custom' ? ' cu ' + cLegs + ' meciuri' : ''}</b> cu meciurile de azi: cea mai bună combinație dă doar ${p.totalOdds}. Încearcă un mod mai mic sau mai multe piețe. Îl poți salva oricum.</div>`; showT(); return; }
   ticket = { ...t, id: Date.now() }; remember(t.signature);
   if (t.shortBy) outMsg = `<div class="g-msg"><b>Doar ${t.selections.length} meciuri disponibile</b> din ${t.selections.length + t.shortBy} cerute. Am pus tot ce se potrivește filtrelor.</div>`;

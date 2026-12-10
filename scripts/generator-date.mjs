@@ -145,8 +145,15 @@ const analyze = async m => {
 };
 const res = await pool(list, 3, analyze);
 // a doua trecere, mai lent, doar pentru meciurile la care cotele nu s-au putut citi (limitare de ritm din partea serverului)
-const failed = list.filter((m, k) => !res[k]).sort((a, b) => a.when - b.when).slice(0, 120);
-if (failed.length) { console.log('a doua trecere pentru', failed.length, 'meciuri'); await new Promise(r => setTimeout(r, 20000)); const r2 = await pool(failed, 1, async m => { await new Promise(r => setTimeout(r, 1200)); return analyze(m); }); failed.forEach((m, k) => { if (r2[k]) res[list.indexOf(m)] = r2[k]; }); }
+// (și pentru cele marcate noOdds: cotele lipseau tot din cauza limitării de ritm, dar rezultatul nu e null, deci înainte nu se reîncercau)
+const needRetry = () => list.map((m, k) => ({ m, k })).filter(x => !res[x.k] || res[x.k].noOdds).sort((a, b) => a.m.when - b.m.when);
+for (let pass = 1; pass <= 3; pass++) {
+  const failed = needRetry().slice(0, 300); if (!failed.length) break;
+  console.log('trecerea', pass + 1, 'pentru', failed.length, 'meciuri fără cote/statistici'); await new Promise(r => setTimeout(r, 20000 * pass));
+  const r2 = await pool(failed, 1, async x => { await new Promise(r => setTimeout(r, 1500)); return analyze(x.m); });
+  failed.forEach((x, i) => { if (r2[i] && (!res[x.k] || !r2[i].noOdds)) res[x.k] = r2[i]; });
+}
+console.log('rămase fără cote după reîncercări:', needRetry().length);
 const matches = res.filter(Boolean).filter(m => m.markets.some(x => x.sampleSize ? Math.min(x.hitHome, x.hitAway) >= 3 : x.percentage >= 60)).sort((a, b) => (b.signals - a.signals) || (new Date(a.kickoff) - new Date(b.kickoff)));
 fs.writeFileSync('generator/azi.json', JSON.stringify({ generatedAt: now.toISOString(), day: key, analyzed: res.filter(Boolean).length, defaultTypes: DEFAULT_TYPES, matches }) + '\n');
 console.log('analizate', res.filter(Boolean).length, 'păstrate (≥3/5 la o piață)', matches.length, 'vulnerabile', matches.filter(m => m.vulnerable).length);
