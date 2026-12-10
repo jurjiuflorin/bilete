@@ -85,19 +85,21 @@ export function buildPool(matches, mode, filters = {}, now = Date.now(), overrid
   const cfg = { ...MODES[mode], ...overrides }; const types = filters.marketTypes || DEFAULT_TYPES; const pool = [];
   for (const m of matches) {
     if (!m.vulnerable || new Date(m.kickoff).getTime() <= now) continue;
-    let cand = m.markets.filter(x => x.signal && x.odds > 1 && x.odds <= MAX_LEG_ODDS && types.includes(x.type)
+    const free = mode === 'custom' && !cfg.targetOdds;   // bilet fără cotă țintă: intră și piețele fără cotă Superbet (informativ, cota 1)
+    let cand = m.markets.filter(x => x.signal && ((x.odds > 1 && x.odds <= MAX_LEG_ODDS) || (free && !(x.odds > 1))) && types.includes(x.type)
       && (!filters.leagues || !filters.leagues.length || filters.leagues.includes(m.league))
-      && (filters.minLineOdds == null || x.odds >= filters.minLineOdds) && (filters.maxLineOdds == null || x.odds <= filters.maxLineOdds)
+      && (!(x.odds > 1) || ((filters.minLineOdds == null || x.odds >= filters.minLineOdds) && (filters.maxLineOdds == null || x.odds <= filters.maxLineOdds)))
       && !(isCornerType(x.type) && (mode === '25x' || mode === '50x') && !(x.odds > 1.8)));
     if (!cand.length) continue;
-    cand = cand.sort((a, b) => a.odds - b.odds);
+    if (free && cand.some(x => x.odds > 1)) cand = cand.filter(x => x.odds > 1);   // meci cu cote: doar piețele cu cotă; altfel, cea mai sigură din statistică
+    cand = free && !cand[0].odds ? cand.sort((a, b) => b.percentage - a.percentage) : cand.sort((a, b) => a.odds - b.odds);
     const pick = cfg.strategy === 'lowest' ? cand[0] : cfg.strategy === 'second_lowest' ? (cand[1] || cand[0]) : cand[cand.length - 1];
     pool.push({ match: m, market: pick });
   }
   return pool;
 }
 
-const selOf = s => ({ matchId: s.match.matchId, kickoff: s.match.kickoff, league: s.match.league, home: s.match.home, away: s.match.away, type: s.market.type, odds: s.market.odds,
+const selOf = s => ({ matchId: s.match.matchId, kickoff: s.match.kickoff, league: s.match.league, home: s.match.home, away: s.match.away, type: s.market.type, odds: s.market.odds > 1 ? s.market.odds : 1, ...(s.market.odds > 1 ? {} : { noOdds: true }),
   hitHome: s.market.hitHome, hitAway: s.market.hitAway, sampleSize: s.market.sampleSize, percentage: s.market.percentage, model: s.market.model || null });
 const mk = (arr, prod, extra) => ({ ...extra, totalOdds: r2(prod), selections: arr.map(selOf), generatedAt: new Date().toISOString(), signature: arr.map(s => s.match.matchId + ':' + s.market.type).sort().join('|') });
 export function generateTicket({ matches, mode, filters = {}, recentSignatures = [], random = Math.random, now = Date.now(), overrides = {} }) {
@@ -108,8 +110,8 @@ export function generateTicket({ matches, mode, filters = {}, recentSignatures =
   if (mode === 'custom') {   // N meciuri (2–30); fără cotă țintă = cele mai sigure N selecții după formă
     const N = Math.max(2, Math.min(30, Math.round(cfg.legs || 5))); const T = cfg.targetOdds ? +cfg.targetOdds : null;
     if (!T) {
-      const arr = pool.map(p => ({ p, k: p.market.percentage + random() * 2 - p.market.odds * 0.3 })).sort((a, b) => b.k - a.k).slice(0, N).map(x => x.p);
-      const prod = arr.reduce((q, x) => q * x.market.odds, 1);
+      const arr = pool.map(p => ({ p, k: p.market.percentage + random() * 2 - (p.market.odds > 1 ? p.market.odds : 1) * 0.3 })).sort((a, b) => b.k - a.k).slice(0, N).map(x => x.p);
+      const prod = arr.reduce((q, x) => q * (x.market.odds > 1 ? x.market.odds : 1), 1);
       return mk(arr, prod, { mode, legs: N, targetOdds: null, shortBy: Math.max(0, N - arr.length) });
     }
     cfg.preferredLegs = [N, N]; cfg.maxLegs = N; cfg.minAccept = T * 0.88; cfg.maxAccept = T * 1.12;

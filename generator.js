@@ -1,4 +1,4 @@
-import { MODES, MARKETS, CORNER_LINES, cornerType, isCornerType, typeLabel, DEFAULT_TYPES, generateTicket, swapSelection, judgeSelection, judgeTicket, ticketOdds } from './scripts/generator-lib.mjs';
+import { MODES, MARKETS, CORNER_LINES, cornerType, isCornerType, typeLabel, DEFAULT_TYPES, generateTicket, swapSelection, judgeSelection, judgeTicket, ticketOdds } from './scripts/generator-lib.mjs?v=2';
 
 const $ = s => document.querySelector(s);
 const LS = { get(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
