@@ -241,3 +241,7 @@ body.gpage .gmain{padding-bottom:90px}
 .g-lg{align-items:center}
 .g-lg button small{opacity:.65;font-size:11px}
 .g-lg .g-more{border-style:dashed;color:var(--ac)}
+
+.g-sg button.g-all{font:inherit;font-size:12px;font-weight:700;padding:6px 12px;border-radius:999px;background:transparent;border:1px solid var(--ac);color:var(--ac);cursor:pointer;margin-right:4px}
+.g-sg button.g-all:hover{background:rgba(246,226,74,.14)}
+.g-sg button.g-all[aria-pressed=true]{background:var(--ac);color:var(--ac-i)}
