@@ -12,7 +12,9 @@
     "sel": "Peste 1.5 goluri",
     "od": 1.38,
     "p": 0.735,
-    "why": "Bolton Wanderers dă 1,6 și primește 1,9 goluri pe meci; Wrexham dă 1,2 și primește 1,1."
+    "why": "Bolton Wanderers dă 1,6 și primește 1,9 goluri pe meci; Wrexham dă 1,2 și primește 1,1.",
+    "rez": "lost",
+    "scor": "1-0"
    },
    {
     "id": 16124956,
@@ -22,7 +24,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.55,
     "p": 0.648,
-    "why": "Austria Lustenau dă 1,3 și primește 2,5 goluri pe meci; TSV Hartberg dă 1,7 și primește 1,5."
+    "why": "Austria Lustenau dă 1,3 și primește 2,5 goluri pe meci; TSV Hartberg dă 1,7 și primește 1,5.",
+    "rez": "won",
+    "scor": "0-5"
    },
    {
     "id": 14980477,
@@ -32,7 +36,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.59,
     "p": 0.639,
-    "why": "Udinese dă 1 și primește 2,1 goluri pe meci; Frosinone dă 2,3 și primește 1,7."
+    "why": "Udinese dă 1 și primește 2,1 goluri pe meci; Frosinone dă 2,3 și primește 1,7.",
+    "rez": "won",
+    "scor": "2-3"
    },
    {
     "id": 14995717,
@@ -42,7 +48,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.8,
     "p": 0.606,
-    "why": "Corum FK dă 1,6 și primește 2,1 goluri pe meci; Amedspor dă 2,2 și primește 1,4."
+    "why": "Corum FK dă 1,6 și primește 2,1 goluri pe meci; Amedspor dă 2,2 și primește 1,4.",
+    "rez": "won",
+    "scor": "0-4"
    },
    {
     "id": 14966698,
@@ -52,7 +60,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.6,
     "p": 0.594,
-    "why": "Genk dă 1,8 și primește 1,4 goluri pe meci; Leuven dă 1,1 și primește 1,5."
+    "why": "Genk dă 1,8 și primește 1,4 goluri pe meci; Leuven dă 1,1 și primește 1,5.",
+    "rez": "lost",
+    "scor": "0-2"
    }
   ],
   "gg": [
@@ -64,7 +74,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.5,
     "p": 0.652,
-    "why": "Udinese marchează 1 și primește 2,1 pe meci; Frosinone marchează 2,3 și primește 1,7."
+    "why": "Udinese marchează 1 și primește 2,1 pe meci; Frosinone marchează 2,3 și primește 1,7.",
+    "rez": "won",
+    "scor": "2-3"
    },
    {
     "id": 16124956,
@@ -74,7 +86,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.51,
     "p": 0.651,
-    "why": "Austria Lustenau marchează 1,3 și primește 2,5 pe meci; TSV Hartberg marchează 1,7 și primește 1,5."
+    "why": "Austria Lustenau marchează 1,3 și primește 2,5 pe meci; TSV Hartberg marchează 1,7 și primește 1,5.",
+    "rez": "lost",
+    "scor": "0-5"
    },
    {
     "id": 14995717,
@@ -84,7 +98,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.63,
     "p": 0.629,
-    "why": "Corum FK marchează 1,6 și primește 2,1 pe meci; Amedspor marchează 2,2 și primește 1,4."
+    "why": "Corum FK marchează 1,6 și primește 2,1 pe meci; Amedspor marchează 2,2 și primește 1,4.",
+    "rez": "lost",
+    "scor": "0-4"
    },
    {
     "id": 14980536,
@@ -94,7 +110,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.67,
     "p": 0.607,
-    "why": "Auxerre marchează 1,2 și primește 2,2 pe meci; Toulouse marchează 1,5 și primește 1,5."
+    "why": "Auxerre marchează 1,2 și primește 2,2 pe meci; Toulouse marchează 1,5 și primește 1,5.",
+    "rez": "won",
+    "scor": "1-1"
    },
    {
     "id": 14980442,
@@ -104,7 +122,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.6,
     "p": 0.592,
-    "why": "Hamburger marchează 1 și primește 2,1 pe meci; Schalke marchează 0,5 și primește 1,7."
+    "why": "Hamburger marchează 1 și primește 2,1 pe meci; Schalke marchează 0,5 și primește 1,7.",
+    "rez": "won",
+    "scor": "1-3"
    }
   ],
   "cornere": [
@@ -116,7 +136,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.35,
     "p": 0.75,
-    "why": "Media cornerelor: Udinese 4,2, Frosinone 7,2, adică 11,4 pe meci."
+    "why": "Media cornerelor: Udinese 4,2, Frosinone 7,2, adică 11,4 pe meci.",
+    "rez": "won",
+    "scor": "2-3",
+    "total": 12
    },
    {
     "id": 14995717,
@@ -126,7 +149,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.39,
     "p": 0.705,
-    "why": "Media cornerelor: Corum FK 3,9, Amedspor 5,6, adică 9,5 pe meci."
+    "why": "Media cornerelor: Corum FK 3,9, Amedspor 5,6, adică 9,5 pe meci.",
+    "rez": "won",
+    "scor": "0-4",
+    "total": 10
    },
    {
     "id": 14966702,
@@ -136,7 +162,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.46,
     "p": 0.657,
-    "why": "Media cornerelor: Bolton Wanderers 5,2, Wrexham 4,8, adică 10 pe meci."
+    "why": "Media cornerelor: Bolton Wanderers 5,2, Wrexham 4,8, adică 10 pe meci.",
+    "rez": "lost",
+    "scor": "1-0",
+    "total": 7
    },
    {
     "id": 14995764,
@@ -146,7 +175,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.44,
     "p": 0.654,
-    "why": "Media cornerelor: Elche 5,1, Sevilla 3,7, adică 8,8 pe meci."
+    "why": "Media cornerelor: Elche 5,1, Sevilla 3,7, adică 8,8 pe meci.",
+    "rez": "lost",
+    "scor": "0-0",
+    "total": 7
    },
    {
     "id": 14980536,
@@ -156,7 +188,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.4,
     "p": 0.651,
-    "why": "Media cornerelor: Auxerre 4,4, Toulouse 4,2, adică 8,6 pe meci."
+    "why": "Media cornerelor: Auxerre 4,4, Toulouse 4,2, adică 8,6 pe meci.",
+    "rez": "won",
+    "scor": "1-1",
+    "total": 12
    }
   ],
   "sub": [
@@ -168,7 +203,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.36,
     "p": 0.739,
-    "why": "Academico Viseu dă 1,3 și primește 1,4 goluri pe meci; Arouca dă 1,2 și primește 0,8. Se urmărește doar pentru statistică."
+    "why": "Academico Viseu dă 1,3 și primește 1,4 goluri pe meci; Arouca dă 1,2 și primește 0,8. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-1"
    },
    {
     "id": 14980480,
@@ -178,7 +215,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.43,
     "p": 0.665,
-    "why": "U Cluj dă 1,8 și primește 1,3 goluri pe meci; CFR Cluj dă 1,3 și primește 1,3. Se urmărește doar pentru statistică."
+    "why": "U Cluj dă 1,8 și primește 1,3 goluri pe meci; CFR Cluj dă 1,3 și primește 1,3. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "2-0"
    },
    {
     "id": 14980442,
@@ -188,7 +227,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.44,
     "p": 0.657,
-    "why": "Hamburger dă 1 și primește 2,1 goluri pe meci; Schalke dă 0,5 și primește 1,7. Se urmărește doar pentru statistică."
+    "why": "Hamburger dă 1 și primește 2,1 goluri pe meci; Schalke dă 0,5 și primește 1,7. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "1-3"
    },
    {
     "id": 14966698,
@@ -198,7 +239,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.53,
     "p": 0.621,
-    "why": "Genk dă 1,8 și primește 1,4 goluri pe meci; Leuven dă 1,1 și primește 1,5. Se urmărește doar pentru statistică."
+    "why": "Genk dă 1,8 și primește 1,4 goluri pe meci; Leuven dă 1,1 și primește 1,5. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "0-2"
    },
    {
     "id": 14980536,
@@ -208,7 +251,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.42,
     "p": 0.62,
-    "why": "Auxerre dă 1,2 și primește 2,2 goluri pe meci; Toulouse dă 1,5 și primește 1,5. Se urmărește doar pentru statistică."
+    "why": "Auxerre dă 1,2 și primește 2,2 goluri pe meci; Toulouse dă 1,5 și primește 1,5. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-1"
    }
   ]
  }
