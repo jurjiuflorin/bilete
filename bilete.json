@@ -5863,5 +5863,45 @@
    15036102
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-11-challenge",
+  "data": "2026-12-11",
+  "tip": "Challenge 1.40",
+  "cota": 1.38,
+  "sansa": 0.774,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "21:30 Hamburger SV – Schalke 04: 1X (1.38)",
+  "rezultat": "",
+  "motive": [
+   "Hamburger SV – Schalke 04: piață 0.685, formă 0.75, H2H 1.00 → p 0.774; absent doar Omari (probabil), Lokonga și Torunarigha revin."
+  ],
+  "ids": [
+   14980442
+  ],
+  "sport": "fotbal",
+  "ciclu": 10,
+  "pas": 1
+ },
+ {
+  "id": "2026-12-11-cota2",
+  "data": "2026-12-11",
+  "tip": "Cotă 2",
+  "cota": 1.86,
+  "sansa": 0.605,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "22:00 Elche – Sevilla: Peste 1.5 goluri (1.29) · 22:00 Bolton Wanderers – Wrexham: X2 (1.44)",
+  "rezultat": "",
+  "motive": [
+   "Elche – Sevilla: piață 0.736, formă 0.80, H2H 1.00 → p 0.814; absențe parțiale (Elche Boayar; Sevilla González, Carmona, Sierra).",
+   "Bolton Wanderers – Wrexham: piață 0.657, formă 0.70, H2H 1.00 → p 0.743; Wrexham fără Kabore, O'Hare, Sam Smith (accidentați), roluri neconfirmate."
+  ],
+  "ids": [
+   14995764,
+   14966702
+  ],
+  "sport": "fotbal"
  }
 ]
