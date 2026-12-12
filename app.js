@@ -10,6 +10,7 @@ const SA = 'https://scorealarm-stats.freetls.fastly.net/v2/soccer/fixtures/overv
 const OFFER = 'https://production-superbet-offer-ro.freetls.fastly.net/v3/ro-RO/events?events=';
 let rows = [], tab = 'p', tip = '', q = '', now = new Date(), liveOnly = false;
 // tickets already lost live (a match is certainly lost) but not yet settled by the nightly task
+try { if (localStorage.getItem('lwV') !== '3') { localStorage.removeItem('lostNow'); localStorage.removeItem('wonNow'); localStorage.setItem('lwV', '3'); } } catch (e) {}
 const lostNow = new Map(Object.entries((() => { try { return JSON.parse(localStorage.getItem('lostNow') || '{}'); } catch (e) { return {}; } })()));
 const PEND = 'în așteptare';
 let LEGS = {}, nevOnly = false;   // LEGS: rezultatul fiecărei selecții (legs.json), nevOnly: filtru „Nevalidate” în Istoric
