@@ -1,5 +1,1593 @@
 [
  {
+  "id": "2026-12-12-rezumat",
+  "data": "2026-12-12",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 12 decembrie: 1 câștigate, 12 pierdute",
+  "intro": "Pariul zilei pierdut · Challenge 1.40 câștigat · Cotă 2 pierdut · Cotă 5 pierdut · Cotă 10 pierdut · Generator pierdut · Generator pierdut · Generator pierdut · Generator pierdut · Generator pierdut · Generator pierdut · Generator pierdut · Generator pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Pariul zilei: Fulham – Brentford Fulham–Brentford 0-2 (1X)",
+     "Cotă 2: Angers – Strasbourg Angers–Strasbourg 1-0 (Peste 1.5)",
+     "Cotă 5: Borussia Monchengladbach – Eintracht Frankfurt Borussia Monchengladbach–Eintracht Frankfurt 2-2 (X2); Stoke City – West Bromwich Albion Stoke City–West Bromwich Albion 1-0 (West Bromwich Albion peste 0.5 goluri); WSG Tirol – SCR Altach WSG Tirol–SCR Altach 0-3 (X2); Kilmarnock – Dundee FC Kilmarnock–Dundee FC 3-1 (GG)",
+     "Cotă 10: PSG – Paris FC PSG–Paris FC 2-0 (Peste 7.5 cornere); Manchester City – Chelsea Manchester City–Chelsea 3-3 (Peste 8.5 cornere); West Ham – Bristol City West Ham–Bristol City 2-0 (Peste 9.5 cornere); Kilmarnock – Dundee FC Kilmarnock–Dundee FC 3-1 (Peste 2.5)",
+     "Generator: Ballymena United – Limavady United Ballymena United–Limavady United 2-2 (Peste 0.5 goluri la pauză); Ballymena United – Limavady United Ballymena United–Limavady United 2-2 (Peste 1.5 goluri); Dundee United – St. Mirren Dundee United–St. Mirren 0-2 (Peste 0.5 goluri la pauză); Dundee United – St. Mirren Dundee United–St. Mirren 0-2 (Peste 1.5 goluri); Peterborough United – Barnsley Peterborough United–Barnsley 0-0 (Peste 0.5 goluri la pauză); Peterborough United – Barnsley Peterborough United–Barnsley 0-0 (Peste 1.5 goluri); Cesena – Palermo Cesena–Palermo 0-1 (Peste 0.5 goluri la pauză); Cesena – Palermo Cesena–Palermo 0-1 (Peste 1.5 goluri)",
+     "Generator: Fulham – Brentford Fulham–Brentford 0-2 (GG sau 3+ goluri)",
+     "Generator: Fulham – Brentford Fulham–Brentford 0-2 (GG sau 3+ goluri)",
+     "Generator: Liverpool – Leeds United Liverpool–Leeds United 0-0 (Șansă dublă 12); Liverpool – Leeds United Liverpool–Leeds United 0-0 (Gazdă peste 3.5 cornere)",
+     "Generator: Dundee United – St. Mirren Dundee United–St. Mirren 0-2 (Peste 2.5 goluri)",
+     "Generator: Malaga – Barcelona Malaga–Barcelona 0-6 (Ambele marchează (GG))",
+     "Generator: Dundee United – St. Mirren Dundee United–St. Mirren 0-2 (Peste 2.5 goluri)",
+     "Generator: Brest – Troyes Brest–Troyes 0-1 (Peste 0.5 goluri la pauză)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 15."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "11 bilete câștigate din 40 validate (28%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 1.67,
+    "sansa": 70.9,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Fulham – Brentford",
+      "liga": "Premier League",
+      "selectie": "1X",
+      "cota": 1.67,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Fulham dă 1,0 și primește 1,1 goluri pe meci; Brentford dă 1,8 și primește 1,2.",
+       "Diferența de goluri pe meci: Fulham -0,1, Brentford 0,6.",
+       "Meciuri directe analizate: 5.",
+       "Fulham – Brentford: piață 0.572, formă 0.70, H2H 1.00 → p 0.709; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 57,
+      "pf": 70,
+      "ph": 100,
+      "val": 11,
+      "rezultat": "Fulham–Brentford 0-2"
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.42,
+    "sansa": 76.6,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Borussia Monchengladbach – Eintracht Frankfurt",
+      "liga": "Bundesliga",
+      "selectie": "X2",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Borussia Monchengladbach dă 1,3 și primește 1,6 goluri pe meci; Eintracht Frankfurt dă 1,9 și primește 1,6.",
+       "Diferența de goluri pe meci: Borussia Monchengladbach -0,3, Eintracht Frankfurt 0,3.",
+       "Meciuri directe analizate: 5.",
+       "Borussia Monchengladbach – Eintracht Frankfurt: piață 0.665, formă 0.75, H2H 1.00 → p 0.766; absențe neverificate."
+      ],
+      "p": 77,
+      "pm": 67,
+      "pf": 75,
+      "ph": 100,
+      "val": 6,
+      "rezultat": "Borussia Monchengladbach–Eintracht Frankfurt 2-2"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.88,
+    "sansa": 57.9,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Angers – Strasbourg",
+      "liga": "Ligue 1",
+      "selectie": "Peste 1.5",
+      "cota": 1.22,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Angers dă 0,8 și primește 2,5 goluri pe meci; Strasbourg dă 1,3 și primește 1,9.",
+       "Meciurile Angers au în medie 3,3 goluri, cele ale Strasbourg 3,2.",
+       "Meciuri directe analizate: 5.",
+       "Angers – Strasbourg: piață 0.777, formă 0.85, H2H 1.00 → p 0.850; absențe neverificate."
+      ],
+      "p": 85,
+      "pm": 78,
+      "pf": 85,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "Angers–Strasbourg 1-0"
+     },
+     {
+      "ora": "19:00",
+      "meci": "Lecce – Sassuolo",
+      "liga": "Serie A",
+      "selectie": "Peste 1.5",
+      "cota": 1.26,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lecce dă 0,9 și primește 2,0 goluri pe meci; Sassuolo dă 0,9 și primește 2,6.",
+       "Meciurile Lecce au în medie 2,9 goluri, cele ale Sassuolo 3,5.",
+       "Meciuri directe analizate: 5.",
+       "Lecce – Sassuolo: piață 0.751, formă 0.90, H2H 0.80 → p 0.820; absențe neverificate."
+      ],
+      "p": 82,
+      "pm": 75,
+      "pf": 90,
+      "ph": 80,
+      "val": 3
+     },
+     {
+      "ora": "21:45",
+      "meci": "Brest – Troyes",
+      "liga": "Ligue 1",
+      "selectie": "Peste 1.5",
+      "cota": 1.22,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Brest dă 1,9 și primește 1,2 goluri pe meci; Troyes dă 1,0 și primește 1,7.",
+       "Meciurile Brest au în medie 3,1 goluri, cele ale Troyes 2,7.",
+       "Meciuri directe analizate: 5.",
+       "Brest – Troyes: piață 0.775, formă 0.80, H2H 1.00 → p 0.830; absențe neverificate."
+      ],
+      "p": 83,
+      "pm": 78,
+      "pf": 80,
+      "ph": 100,
+      "val": 1
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.61,
+    "sansa": 29.1,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Borussia Monchengladbach – Eintracht Frankfurt",
+      "liga": "Bundesliga",
+      "selectie": "X2",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Borussia Monchengladbach dă 1,3 și primește 1,6 goluri pe meci; Eintracht Frankfurt dă 1,9 și primește 1,6.",
+       "Diferența de goluri pe meci: Borussia Monchengladbach -0,3, Eintracht Frankfurt 0,3.",
+       "Meciuri directe analizate: 5.",
+       "Borussia Monchengladbach – Eintracht Frankfurt: piață 0.665, formă 0.75, H2H 1.00 → p 0.766; absențe neverificate."
+      ],
+      "p": 77,
+      "pm": 67,
+      "pf": 75,
+      "ph": 100,
+      "val": 6,
+      "rezultat": "Borussia Monchengladbach–Eintracht Frankfurt 2-2"
+     },
+     {
+      "ora": "14:30",
+      "meci": "Stoke City – West Bromwich Albion",
+      "liga": "Championship",
+      "selectie": "West Bromwich Albion peste 0.5 goluri",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Stoke City dă 1,1 și primește 0,6 goluri pe meci; West Bromwich Albion dă 2,0 și primește 0,9.",
+       "West Bromwich Albion marchează 2,0 pe meci, iar Stoke City primește 0,6.",
+       "Meciuri directe analizate: 5.",
+       "Stoke City – West Bromwich Albion: piață 0.690, formă 0.75, H2H 0.80 → p 0.736; WBA fără Price, Diakite, Galves (mijlocași/neprecizat), Stoke fără Smit (suspendat), Soumare."
+      ],
+      "p": 74,
+      "pm": 69,
+      "pf": 75,
+      "ph": 80,
+      "val": 0,
+      "rezultat": "Stoke City–West Bromwich Albion 1-0"
+     },
+     {
+      "ora": "18:00",
+      "meci": "WSG Tirol – SCR Altach",
+      "liga": "Bundesliga (Austria)",
+      "selectie": "X2",
+      "cota": 1.54,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): WSG Tirol dă 1,7 și primește 1,3 goluri pe meci; SCR Altach dă 2,0 și primește 1,7.",
+       "Diferența de goluri pe meci: WSG Tirol 0,4, SCR Altach 0,3.",
+       "Meciuri directe analizate: 5.",
+       "WSG Tirol – SCR Altach: piață 0.601, formă 0.70, H2H 1.00 → p 0.720; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 60,
+      "pf": 70,
+      "ph": 100,
+      "val": 7,
+      "rezultat": "WSG Tirol–SCR Altach 0-3"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Kilmarnock – Dundee FC",
+      "liga": "Premiership (Scoția)",
+      "selectie": "GG",
+      "cota": 1.56,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Kilmarnock dă 1,5 și primește 2,1 goluri pe meci; Dundee FC dă 1,2 și primește 2,3.",
+       "Ambele echipe marchează doar dacă atacurile (1,5 și 1,2) trec de apărările adverse (2,3 și 2,1).",
+       "Meciuri directe analizate: 5.",
+       "Kilmarnock – Dundee FC: piață 0.596, formă 0.70, H2H 1.00 → p 0.718; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 60,
+      "pf": 70,
+      "ph": 100,
+      "val": 8,
+      "rezultat": "Kilmarnock–Dundee FC 3-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.5,
+    "sansa": 14.4,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "18:15",
+      "meci": "PSG – Paris FC",
+      "liga": "Ligue 1",
+      "selectie": "Peste 7.5 cornere",
+      "cota": 1.39,
+      "linii": [
+       "Meciuri directe analizate: 4.",
+       "Media cornerelor pe meci: 10,3 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "PSG – Paris FC: piață 0.668, formă 0.81, H2H n/a → p 0.737; absențe neverificate."
+      ],
+      "p": 74,
+      "pm": 67,
+      "pf": 81,
+      "ph": null,
+      "val": 2,
+      "rezultat": "PSG–Paris FC 2-0"
+     },
+     {
+      "ora": "19:45",
+      "meci": "Heerenveen – Go Ahead Eagles",
+      "liga": "Eredivisie",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.35,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,2 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Heerenveen – Go Ahead Eagles: piață 0.682, formă 0.79, H2H n/a → p 0.734; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 68,
+      "pf": 79,
+      "ph": null,
+      "val": -1
+     },
+     {
+      "ora": "19:30",
+      "meci": "Manchester City – Chelsea",
+      "liga": "Premier League",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.4,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,4 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Manchester City – Chelsea: piață 0.663, formă 0.80, H2H n/a → p 0.732; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 66,
+      "pf": 80,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Manchester City–Chelsea 3-3"
+     },
+     {
+      "ora": "17:00",
+      "meci": "West Ham – Bristol City",
+      "liga": "Championship",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.45,
+      "linii": [
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Media cornerelor pe meci: 12,3 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "West Ham – Bristol City: piață 0.635, formă 0.78, H2H n/a → p 0.709; West Ham fără Bowen, Walker-Peters; Bristol fără McNally, Tolaj."
+      ],
+      "p": 71,
+      "pm": 64,
+      "pf": 78,
+      "ph": null,
+      "val": 2,
+      "rezultat": "West Ham–Bristol City 2-0"
+     },
+     {
+      "ora": "20:00",
+      "meci": "Maritimo – Rio Ave",
+      "liga": "Liga Portugal",
+      "selectie": "Rio Ave peste 0.5 goluri",
+      "cota": 1.52,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Maritimo dă 0,9 și primește 2,1 goluri pe meci; Rio Ave dă 1,0 și primește 1,6.",
+       "Rio Ave marchează 1,0 pe meci, iar Maritimo primește 2,1.",
+       "Meciuri directe analizate: 5.",
+       "Maritimo – Rio Ave: piață 0.612, formă 0.70, H2H 0.80 → p 0.685; absențe neverificate."
+      ],
+      "p": 69,
+      "pm": 61,
+      "pf": 70,
+      "ph": 80,
+      "val": 3
+     },
+     {
+      "ora": "17:00",
+      "meci": "Kilmarnock – Dundee FC",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 2.5",
+      "cota": 1.64,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Kilmarnock dă 1,5 și primește 2,1 goluri pe meci; Dundee FC dă 1,2 și primește 2,3.",
+       "Meciurile Kilmarnock au în medie 3,6 goluri, cele ale Dundee FC 3,5.",
+       "Meciuri directe analizate: 5.",
+       "Kilmarnock – Dundee FC: piață 0.578, formă 0.80, H2H 1.00 → p 0.751; absențe neverificate."
+      ],
+      "p": 75,
+      "pm": 58,
+      "pf": 80,
+      "ph": 100,
+      "val": 14,
+      "rezultat": "Kilmarnock–Dundee FC 3-1"
+     }
+    ]
+   },
+   {
+    "tip": "Generator",
+    "cota": 3.3,
+    "sansa": 30.3,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Ballymena United – Limavady United",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.25,
+      "linii": [],
+      "rezultat": "Ballymena United–Limavady United 2-2"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Ballymena United – Limavady United",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.16,
+      "linii": [],
+      "rezultat": "Ballymena United–Limavady United 2-2"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Dundee United – St. Mirren",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.23,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Dundee United dă 1,9 și primește 1,7 goluri pe meci; St. Mirren dă 1,0 și primește 2,7.",
+       "Meciuri directe analizate: 5."
+      ],
+      "rezultat": "Dundee United–St. Mirren 0-2"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Dundee United – St. Mirren",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.13,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Dundee United dă 1,9 și primește 1,7 goluri pe meci; St. Mirren dă 1,0 și primește 2,7.",
+       "Meciurile Dundee United au în medie 3,6 goluri, cele ale St. Mirren 3,7.",
+       "Meciuri directe analizate: 5."
+      ],
+      "rezultat": "Dundee United–St. Mirren 0-2"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Peterborough United – Barnsley",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.23,
+      "linii": [],
+      "rezultat": "Peterborough United–Barnsley 0-0"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Peterborough United – Barnsley",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.13,
+      "linii": [],
+      "rezultat": "Peterborough United–Barnsley 0-0"
+     },
+     {
+      "ora": "18:15",
+      "meci": "Cesena – Palermo",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.33,
+      "linii": [],
+      "rezultat": "Cesena–Palermo 0-1"
+     },
+     {
+      "ora": "18:15",
+      "meci": "Cesena – Palermo",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.24,
+      "linii": [],
+      "rezultat": "Cesena–Palermo 0-1"
+     }
+    ]
+   },
+   {
+    "tip": "Generator",
+    "cota": 182.55,
+    "sansa": 0.6,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Shrewsbury Town – Port Vale",
+      "selectie": "GG sau 3+ goluri",
+      "cota": 1.59,
+      "linii": []
+     },
+     {
+      "ora": "17:30",
+      "meci": "Iraklis FC – Aris Salonic",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.39,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Fulham – Brentford",
+      "liga": "Premier League",
+      "selectie": "GG sau 3+ goluri",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Fulham dă 1,0 și primește 1,1 goluri pe meci; Brentford dă 1,8 și primește 1,2.",
+       "Ambele echipe marchează doar dacă atacurile (1,0 și 1,8) trec de apărările adverse (1,2 și 1,1).",
+       "Meciuri directe analizate: 5."
+      ],
+      "rezultat": "Fulham–Brentford 0-2"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Carrick Rangers – Dungannon Swifts",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.49,
+      "linii": []
+     },
+     {
+      "ora": "18:30",
+      "meci": "Foggia – Team Altamura",
+      "selectie": "Șansă dublă X2",
+      "cota": 1.55,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Ballymena United – Limavady United",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.54,
+      "linii": []
+     },
+     {
+      "ora": "19:00",
+      "meci": "Zurich – Grasshopper",
+      "liga": "Super League (Elveția)",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.43,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zurich dă 2,0 și primește 1,6 goluri pe meci; Grasshopper dă 1,8 și primește 1,9.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "17:00",
+      "meci": "Milton Keynes Dons – Cambridge United",
+      "selectie": "Oaspeți peste 4.5 cornere",
+      "cota": 1.63,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Peterborough United – Barnsley",
+      "selectie": "Oaspeți peste 4.5 cornere",
+      "cota": 1.5,
+      "linii": []
+     },
+     {
+      "ora": "19:30",
+      "meci": "Al Nassr – Al Shabab",
+      "selectie": "Oaspeți peste 3.5 cornere",
+      "cota": 1.87,
+      "linii": []
+     },
+     {
+      "ora": "16:00",
+      "meci": "Mantova – Benevento",
+      "selectie": "Peste 7.5 cornere",
+      "cota": 1.36,
+      "linii": []
+     },
+     {
+      "ora": "20:00",
+      "meci": "Lusitania – Tondela",
+      "selectie": "Oaspeți peste 3.5 cornere",
+      "cota": 1.5,
+      "linii": []
+     }
+    ]
+   },
+   {
+    "tip": "Generator",
+    "cota": 402.34,
+    "sansa": 0.3,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "20:00",
+      "meci": "Lusitania – Tondela",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.4,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Shrewsbury Town – Port Vale",
+      "selectie": "GG sau 3+ goluri",
+      "cota": 1.59,
+      "linii": []
+     },
+     {
+      "ora": "19:30",
+      "meci": "Al Nassr – Al Shabab",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.38,
+      "linii": []
+     },
+     {
+      "ora": "16:00",
+      "meci": "Pisa – Ascoli Calcio",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.45,
+      "linii": []
+     },
+     {
+      "ora": "19:00",
+      "meci": "Zurich – Grasshopper",
+      "liga": "Super League (Elveția)",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.43,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zurich dă 2,0 și primește 1,6 goluri pe meci; Grasshopper dă 1,8 și primește 1,9.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "17:00",
+      "meci": "Carrick Rangers – Dungannon Swifts",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.49,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Ballymena United – Limavady United",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.54,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Fulham – Brentford",
+      "liga": "Premier League",
+      "selectie": "GG sau 3+ goluri",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Fulham dă 1,0 și primește 1,1 goluri pe meci; Brentford dă 1,8 și primește 1,2.",
+       "Ambele echipe marchează doar dacă atacurile (1,0 și 1,8) trec de apărările adverse (1,2 și 1,1).",
+       "Meciuri directe analizate: 5."
+      ],
+      "rezultat": "Fulham–Brentford 0-2"
+     },
+     {
+      "ora": "17:30",
+      "meci": "Iraklis FC – Aris Salonic",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.39,
+      "linii": []
+     },
+     {
+      "ora": "18:30",
+      "meci": "Foggia – Team Altamura",
+      "selectie": "Șansă dublă X2",
+      "cota": 1.55,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Barnet – Northampton Town",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.38,
+      "linii": []
+     },
+     {
+      "ora": "16:00",
+      "meci": "Mantova – Benevento",
+      "selectie": "Peste 7.5 cornere",
+      "cota": 1.36,
+      "linii": []
+     },
+     {
+      "ora": "16:00",
+      "meci": "Juve Stabia – Padova",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.77,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Cheltenham Town – Crewe Alexandra",
+      "selectie": "Șansă dublă X2",
+      "cota": 1.47,
+      "linii": []
+     },
+     {
+      "ora": "18:30",
+      "meci": "Motor Lublin – Widzew Lodz",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.57,
+      "linii": []
+     }
+    ]
+   },
+   {
+    "tip": "Generator",
+    "cota": 1174.78,
+    "sansa": 0.1,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "16:30",
+      "meci": "Borussia Dortmund – Augsburg",
+      "liga": "Bundesliga",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.19,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Borussia Dortmund dă 1,7 și primește 1,5 goluri pe meci; Augsburg dă 2,4 și primește 1,8.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "16:30",
+      "meci": "Borussia Dortmund – Augsburg",
+      "liga": "Bundesliga",
+      "selectie": "GG sau 3+ goluri",
+      "cota": 1.22,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Borussia Dortmund dă 1,7 și primește 1,5 goluri pe meci; Augsburg dă 2,4 și primește 1,8.",
+       "Ambele echipe marchează doar dacă atacurile (1,7 și 2,4) trec de apărările adverse (1,8 și 1,5).",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "16:30",
+      "meci": "Stuttgart – Union Berlin",
+      "liga": "Bundesliga",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.2,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Stuttgart dă 1,2 și primește 1,5 goluri pe meci; Union Berlin dă 0,6 și primește 2,0.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "16:30",
+      "meci": "Stuttgart – Union Berlin",
+      "liga": "Bundesliga",
+      "selectie": "Gazdă peste 3.5 cornere",
+      "cota": 1.09,
+      "linii": [
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "16:30",
+      "meci": "FC Koln – RB Leipzig",
+      "liga": "Bundesliga",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.2,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): FC Koln dă 1,7 și primește 1,3 goluri pe meci; RB Leipzig dă 2,8 și primește 2,1.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "16:30",
+      "meci": "FC Koln – RB Leipzig",
+      "liga": "Bundesliga",
+      "selectie": "GG sau 3+ goluri",
+      "cota": 1.23,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): FC Koln dă 1,7 și primește 1,3 goluri pe meci; RB Leipzig dă 2,8 și primește 2,1.",
+       "Ambele echipe marchează doar dacă atacurile (1,7 și 2,8) trec de apărările adverse (2,1 și 1,3).",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "17:00",
+      "meci": "Liverpool – Leeds United",
+      "liga": "Premier League",
+      "selectie": "Șansă dublă 12",
+      "cota": 1.28,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Liverpool dă 1,7 și primește 1,3 goluri pe meci; Leeds United dă 1,2 și primește 0,9.",
+       "Meciuri directe analizate: 5."
+      ],
+      "rezultat": "Liverpool–Leeds United 0-0"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Liverpool – Leeds United",
+      "liga": "Premier League",
+      "selectie": "Gazdă peste 3.5 cornere",
+      "cota": 1.18,
+      "linii": [
+       "Meciuri directe analizate: 5."
+      ],
+      "rezultat": "Liverpool–Leeds United 0-0"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Ipswich – Newcastle",
+      "liga": "Premier League",
+      "selectie": "Șansă dublă X2",
+      "cota": 1.31,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Ipswich dă 1,1 și primește 1,8 goluri pe meci; Newcastle dă 1,0 și primește 1,4.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare."
+      ]
+     },
+     {
+      "ora": "17:15",
+      "meci": "Villarreal – Rayo Vallecano",
+      "liga": "LaLiga",
+      "selectie": "Șansă dublă 12",
+      "cota": 1.23,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Villarreal dă 2,1 și primește 1,5 goluri pe meci; Rayo Vallecano dă 1,2 și primește 1,7.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "17:15",
+      "meci": "Villarreal – Rayo Vallecano",
+      "liga": "LaLiga",
+      "selectie": "Gazdă peste 3.5 cornere",
+      "cota": 1.15,
+      "linii": [
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "17:30",
+      "meci": "Iraklis FC – Aris Salonic",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.39,
+      "linii": []
+     },
+     {
+      "ora": "17:30",
+      "meci": "Estoril Praia – Santa Clara",
+      "liga": "Liga Portugal",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.33,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Estoril Praia dă 0,7 și primește 2,0 goluri pe meci; Santa Clara dă 1,5 și primește 1,1.",
+       "Meciurile Estoril Praia au în medie 2,7 goluri, cele ale Santa Clara 2,6.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "18:00",
+      "meci": "Eyupspor – Galatasaray",
+      "liga": "Süper Lig",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.17,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Eyupspor dă 0,7 și primește 2,4 goluri pe meci; Galatasaray dă 2,6 și primește 1,3.",
+       "Meciuri directe analizate: 4."
+      ]
+     },
+     {
+      "ora": "18:00",
+      "meci": "Eyupspor – Galatasaray",
+      "liga": "Süper Lig",
+      "selectie": "Oaspeți peste 3.5 cornere",
+      "cota": 1.1,
+      "linii": [
+       "Meciuri directe analizate: 4."
+      ]
+     },
+     {
+      "ora": "19:00",
+      "meci": "Lecce – Sassuolo",
+      "liga": "Serie A",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.25,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lecce dă 0,9 și primește 2,0 goluri pe meci; Sassuolo dă 0,9 și primește 2,6.",
+       "Meciurile Lecce au în medie 2,9 goluri, cele ale Sassuolo 3,5.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "19:00",
+      "meci": "Lecce – Sassuolo",
+      "liga": "Serie A",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lecce dă 0,9 și primește 2,0 goluri pe meci; Sassuolo dă 0,9 și primește 2,6.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "19:00",
+      "meci": "St. Gallen – Vaduz",
+      "liga": "Super League (Elveția)",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.32,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): St. Gallen dă 1,9 și primește 1,3 goluri pe meci; Vaduz dă 3,2 și primește 1,7.",
+       "Meciurile St. Gallen au în medie 3,2 goluri, cele ale Vaduz 4,9.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "19:00",
+      "meci": "Zurich – Grasshopper",
+      "liga": "Super League (Elveția)",
+      "selectie": "GG sau 3+ goluri",
+      "cota": 1.27,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zurich dă 2,0 și primește 1,6 goluri pe meci; Grasshopper dă 1,8 și primește 1,9.",
+       "Ambele echipe marchează doar dacă atacurile (2,0 și 1,8) trec de apărările adverse (1,9 și 1,6).",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Real Oviedo – Real Sociedad B",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.27,
+      "linii": []
+     },
+     {
+      "ora": "19:30",
+      "meci": "Real Oviedo – Real Sociedad B",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.37,
+      "linii": []
+     },
+     {
+      "ora": "19:30",
+      "meci": "Malaga – Barcelona",
+      "liga": "LaLiga",
+      "selectie": "Oaspeți peste 3.5 cornere",
+      "cota": 1.12,
+      "linii": [
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Malaga – Barcelona",
+      "liga": "LaLiga",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.12,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Malaga dă 1,5 și primește 2,2 goluri pe meci; Barcelona dă 3,2 și primește 1,1.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Malaga – Barcelona",
+      "liga": "LaLiga",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.05,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Malaga dă 1,5 și primește 2,2 goluri pe meci; Barcelona dă 3,2 și primește 1,1.",
+       "Meciurile Malaga au în medie 3,7 goluri, cele ale Barcelona 4,3.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Malaga – Barcelona",
+      "liga": "LaLiga",
+      "selectie": "Victorie oaspeți (2)",
+      "cota": 1.13,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Malaga dă 1,5 și primește 2,2 goluri pe meci; Barcelona dă 3,2 și primește 1,1.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Manchester City – Chelsea",
+      "liga": "Premier League",
+      "selectie": "GG sau 3+ goluri",
+      "cota": 1.27,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Manchester City dă 1,5 și primește 1,6 goluri pe meci; Chelsea dă 1,8 și primește 1,3.",
+       "Ambele echipe marchează doar dacă atacurile (1,5 și 1,8) trec de apărările adverse (1,3 și 1,6).",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "FCSB – Sepsi Sfantu Gheorghe",
+      "liga": "SuperLiga",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.25,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): FCSB dă 1,6 și primește 0,6 goluri pe meci; Sepsi Sfantu Gheorghe dă 0,8 și primește 1,8.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "20:00",
+      "meci": "FCSB – Sepsi Sfantu Gheorghe",
+      "liga": "SuperLiga",
+      "selectie": "Gazdă peste 3.5 cornere",
+      "cota": 1.12,
+      "linii": [
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "21:30",
+      "meci": "Dynamo Dresden – Energie Cottbus",
+      "selectie": "GG sau 3+ goluri",
+      "cota": 1.26,
+      "linii": []
+     },
+     {
+      "ora": "21:45",
+      "meci": "Como – Bologna",
+      "liga": "Serie A",
+      "selectie": "Gazdă peste 3.5 cornere",
+      "cota": 1.22,
+      "linii": [
+       "Meciuri directe analizate: 4."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Zulte Waregem – Standard Liege",
+      "liga": "Pro League",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.33,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zulte Waregem dă 1,2 și primește 1,9 goluri pe meci; Standard Liege dă 1,4 și primește 1,0.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Zulte Waregem – Standard Liege",
+      "liga": "Pro League",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.72,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zulte Waregem dă 1,2 și primește 1,9 goluri pe meci; Standard Liege dă 1,4 și primește 1,0.",
+       "Meciurile Zulte Waregem au în medie 3,1 goluri, cele ale Standard Liege 2,4.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Le Havre – Le Mans",
+      "liga": "Ligue 1",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.29,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Le Havre dă 1,6 și primește 2,5 goluri pe meci; Le Mans dă 1,2 și primește 1,6.",
+       "Meciurile Le Havre au în medie 4,1 goluri, cele ale Le Mans 2,8.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Angers – Strasbourg",
+      "liga": "Ligue 1",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.2,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Angers dă 0,8 și primește 2,5 goluri pe meci; Strasbourg dă 1,3 și primește 1,9.",
+       "Meciurile Angers au în medie 3,3 goluri, cele ale Strasbourg 3,2.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "21:45",
+      "meci": "Nice – Lens",
+      "liga": "Ligue 1",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.18,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Nice dă 2,0 și primește 1,3 goluri pe meci; Lens dă 1,5 și primește 2,3.",
+       "Meciurile Nice au în medie 3,3 goluri, cele ale Lens 3,8.",
+       "Meciuri directe analizate: 5."
+      ]
+     }
+    ]
+   },
+   {
+    "tip": "Generator",
+    "cota": 317.52,
+    "sansa": 0.3,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "20:00",
+      "meci": "Lusitania – Tondela",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.4,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Carrick Rangers – Dungannon Swifts",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.49,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Shrewsbury Town – Port Vale",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 2.02,
+      "linii": []
+     },
+     {
+      "ora": "19:00",
+      "meci": "Zurich – Grasshopper",
+      "liga": "Super League (Elveția)",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.43,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zurich dă 2,0 și primește 1,6 goluri pe meci; Grasshopper dă 1,8 și primește 1,9.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "17:30",
+      "meci": "Iraklis FC – Aris Salonic",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.39,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Ballymena United – Limavady United",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.54,
+      "linii": []
+     },
+     {
+      "ora": "21:45",
+      "meci": "Le Havre – Le Mans",
+      "liga": "Ligue 1",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Le Havre dă 1,6 și primește 2,5 goluri pe meci; Le Mans dă 1,2 și primește 1,6.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "16:30",
+      "meci": "Skalica – Komarno",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.37,
+      "linii": []
+     },
+     {
+      "ora": "19:00",
+      "meci": "Lecce – Sassuolo",
+      "liga": "Serie A",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lecce dă 0,9 și primește 2,0 goluri pe meci; Sassuolo dă 0,9 și primește 2,6.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "18:30",
+      "meci": "Casarano – Cosenza",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.38,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Bristol Rovers – Accrington Stanley",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.35,
+      "linii": []
+     },
+     {
+      "ora": "21:30",
+      "meci": "Dynamo Dresden – Energie Cottbus",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.46,
+      "linii": []
+     },
+     {
+      "ora": "19:30",
+      "meci": "Real Oviedo – Real Sociedad B",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.37,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Dundee United – St. Mirren",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Dundee United dă 1,9 și primește 1,7 goluri pe meci; St. Mirren dă 1,0 și primește 2,7.",
+       "Meciurile Dundee United au în medie 3,6 goluri, cele ale St. Mirren 3,7.",
+       "Meciuri directe analizate: 5."
+      ],
+      "rezultat": "Dundee United–St. Mirren 0-2"
+     },
+     {
+      "ora": "17:30",
+      "meci": "Estoril Praia – Santa Clara",
+      "liga": "Liga Portugal",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Estoril Praia dă 0,7 și primește 2,0 goluri pe meci; Santa Clara dă 1,5 și primește 1,1.",
+       "Meciuri directe analizate: 5."
+      ]
+     }
+    ]
+   },
+   {
+    "tip": "Generator",
+    "cota": 1066.8,
+    "sansa": 0.1,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Shrewsbury Town – Port Vale",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.78,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Carrick Rangers – Dungannon Swifts",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.49,
+      "linii": []
+     },
+     {
+      "ora": "19:00",
+      "meci": "Zurich – Grasshopper",
+      "liga": "Super League (Elveția)",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.43,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zurich dă 2,0 și primește 1,6 goluri pe meci; Grasshopper dă 1,8 și primește 1,9.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "17:00",
+      "meci": "Salford City – Colchester United",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.7,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Falkirk – Aberdeen",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.63,
+      "linii": []
+     },
+     {
+      "ora": "18:30",
+      "meci": "Motor Lublin – Widzew Lodz",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.5,
+      "linii": []
+     },
+     {
+      "ora": "16:30",
+      "meci": "FC Koln – RB Leipzig",
+      "liga": "Bundesliga",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): FC Koln dă 1,7 și primește 1,3 goluri pe meci; RB Leipzig dă 2,8 și primește 2,1.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Malaga – Barcelona",
+      "liga": "LaLiga",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.8,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Malaga dă 1,5 și primește 2,2 goluri pe meci; Barcelona dă 3,2 și primește 1,1.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare."
+      ],
+      "rezultat": "Malaga–Barcelona 0-6"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Cheltenham Town – Crewe Alexandra",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.59,
+      "linii": []
+     },
+     {
+      "ora": "16:30",
+      "meci": "Stuttgart – Union Berlin",
+      "liga": "Bundesliga",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.54,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Stuttgart dă 1,2 și primește 1,5 goluri pe meci; Union Berlin dă 0,6 și primește 2,0.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Borussia Monchengladbach – Eintracht Frankfurt",
+      "liga": "Bundesliga",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.37,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Borussia Monchengladbach dă 1,3 și primește 1,6 goluri pe meci; Eintracht Frankfurt dă 1,9 și primește 1,6.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "17:00",
+      "meci": "Inverness – Queen's Park",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 2.12,
+      "linii": []
+     },
+     {
+      "ora": "18:00",
+      "meci": "Bodrumspor – Igdir",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.78,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Peterborough United – Barnsley",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.42,
+      "linii": []
+     },
+     {
+      "ora": "20:00",
+      "meci": "Lusitania – Tondela",
+      "selectie": "Ambele marchează (GG)",
+      "cota": 1.75,
+      "linii": []
+     }
+    ]
+   },
+   {
+    "tip": "Generator",
+    "cota": 1910.64,
+    "sansa": 0.1,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Ballymena United – Limavady United",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.54,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Shrewsbury Town – Port Vale",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 2.02,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Cheltenham Town – Crewe Alexandra",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.73,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Inverness – Queen's Park",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.66,
+      "linii": []
+     },
+     {
+      "ora": "21:30",
+      "meci": "Dynamo Dresden – Energie Cottbus",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.46,
+      "linii": []
+     },
+     {
+      "ora": "21:45",
+      "meci": "Zulte Waregem – Standard Liege",
+      "liga": "Pro League",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.72,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zulte Waregem dă 1,2 și primește 1,9 goluri pe meci; Standard Liege dă 1,4 și primește 1,0.",
+       "Meciurile Zulte Waregem au în medie 3,1 goluri, cele ale Standard Liege 2,4.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "19:45",
+      "meci": "Heerenveen – Go Ahead Eagles",
+      "liga": "Eredivisie",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Heerenveen dă 2,5 și primește 1,0 goluri pe meci; Go Ahead Eagles dă 1,9 și primește 2,0.",
+       "Meciurile Heerenveen au în medie 3,5 goluri, cele ale Go Ahead Eagles 3,9.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "17:00",
+      "meci": "Dundee United – St. Mirren",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Dundee United dă 1,9 și primește 1,7 goluri pe meci; St. Mirren dă 1,0 și primește 2,7.",
+       "Meciurile Dundee United au în medie 3,6 goluri, cele ale St. Mirren 3,7.",
+       "Meciuri directe analizate: 5."
+      ],
+      "rezultat": "Dundee United–St. Mirren 0-2"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Huddersfield Town – Leyton Orient",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.5,
+      "linii": []
+     },
+     {
+      "ora": "18:30",
+      "meci": "Motor Lublin – Widzew Lodz",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.57,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Charlton Athletic – Swansea City",
+      "liga": "Championship",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.9,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Charlton Athletic dă 1,0 și primește 1,6 goluri pe meci; Swansea City dă 1,7 și primește 1,9.",
+       "Meciurile Charlton Athletic au în medie 2,6 goluri, cele ale Swansea City 3,6.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "19:30",
+      "meci": "Manchester City – Chelsea",
+      "liga": "Premier League",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Manchester City dă 1,5 și primește 1,6 goluri pe meci; Chelsea dă 1,8 și primește 1,3.",
+       "Meciurile Manchester City au în medie 3,1 goluri, cele ale Chelsea 3,1.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "16:30",
+      "meci": "Austria Viena II – Wacker Innsbruck",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.66,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Ayr United – Livingston",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.85,
+      "linii": []
+     },
+     {
+      "ora": "19:00",
+      "meci": "Zurich – Grasshopper",
+      "liga": "Super League (Elveția)",
+      "selectie": "Peste 2.5 goluri",
+      "cota": 1.46,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Zurich dă 2,0 și primește 1,6 goluri pe meci; Grasshopper dă 1,8 și primește 1,9.",
+       "Meciurile Zurich au în medie 3,6 goluri, cele ale Grasshopper 3,7.",
+       "Meciuri directe analizate: 5."
+      ]
+     }
+    ]
+   },
+   {
+    "tip": "Generator",
+    "cota": 101.53,
+    "sansa": 1,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "20:00",
+      "meci": "Lusitania – Tondela",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.4,
+      "linii": []
+     },
+     {
+      "ora": "19:00",
+      "meci": "APOEL Nicosia – AEK Larnaca",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.38,
+      "linii": []
+     },
+     {
+      "ora": "21:45",
+      "meci": "Brest – Troyes",
+      "liga": "Ligue 1",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Brest dă 1,9 și primește 1,2 goluri pe meci; Troyes dă 1,0 și primește 1,7.",
+       "Meciuri directe analizate: 5."
+      ],
+      "rezultat": "Brest–Troyes 0-1"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Ayr United – Livingston",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.36,
+      "linii": []
+     },
+     {
+      "ora": "16:30",
+      "meci": "Skalica – Komarno",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.37,
+      "linii": []
+     },
+     {
+      "ora": "21:45",
+      "meci": "Le Havre – Le Mans",
+      "liga": "Ligue 1",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Le Havre dă 1,6 și primește 2,5 goluri pe meci; Le Mans dă 1,2 și primește 1,6.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "18:30",
+      "meci": "AlbinoLeffe – Lecco",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.36,
+      "linii": []
+     },
+     {
+      "ora": "20:30",
+      "meci": "Sampdoria – Vicenza",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.43,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Bristol Rovers – Accrington Stanley",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.35,
+      "linii": []
+     },
+     {
+      "ora": "17:00",
+      "meci": "Portsmouth – Birmingham City",
+      "liga": "Championship",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Portsmouth dă 1,0 și primește 0,9 goluri pe meci; Birmingham City dă 1,9 și primește 1,3.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "19:00",
+      "meci": "Lecce – Sassuolo",
+      "liga": "Serie A",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lecce dă 0,9 și primește 2,0 goluri pe meci; Sassuolo dă 0,9 și primește 2,6.",
+       "Meciuri directe analizate: 5."
+      ]
+     },
+     {
+      "ora": "18:30",
+      "meci": "Casarano – Cosenza",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.38,
+      "linii": []
+     },
+     {
+      "ora": "18:30",
+      "meci": "Foggia – Team Altamura",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.45,
+      "linii": []
+     },
+     {
+      "ora": "17:30",
+      "meci": "Estoril Praia – Santa Clara",
+      "liga": "Liga Portugal",
+      "selectie": "Peste 0.5 goluri la pauză",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Estoril Praia dă 0,7 și primește 2,0 goluri pe meci; Santa Clara dă 1,5 și primește 1,1.",
+       "Meciuri directe analizate: 5."
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-11-rezumat",
   "data": "2026-12-11",
   "tip": "rezumat",
