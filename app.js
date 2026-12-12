@@ -15,7 +15,7 @@ const PEND = 'în așteptare';
 let LEGS = {}, nevOnly = false;   // LEGS: rezultatul fiecărei selecții (legs.json), nevOnly: filtru „Nevalidate” în Istoric
 function legRes(r, i, l) {
   const a = LEGS[r.id]; if (a && a[i] && a[i].res) return a[i].res;
-  if (a && a[i] && a[i].sc) { const [h, g] = a[i].sc.split('-').map(Number); const v = judge(l.sel, l.meci, { state: 2, h, a: g, corners: a[i].cor != null ? [a[i].cor, 0] : null, yellow: null }); if (v === 'won' || v === 'lost') return v; }
+  if (a && a[i] && a[i].sc) { const [h, g] = a[i].sc.split('-').map(Number); const v = judge(l.sel, l.meci, { state: 2, h, a: g, corners: a[i].cor != null ? [a[i].cor, null] : null, yellow: null }); if (v === 'won' || v === 'lost') return v; }
   if (!r.rezultat) return null; const sc = rezScore(r.rezultat, l.meci); return sc ? judge(l.sel, l.meci, sc) : null;
 }
 function nevCount(r) { if (eff(r) === PEND) return 0; const L = parseLegs(r); return L.filter((l, i) => { const v = legRes(r, i, l); return v !== 'won' && v !== 'lost' && v !== 'void'; }).length; }
@@ -68,14 +68,14 @@ function rezScore(rez, meci) {
   for (const part of rez.split(/ · /)) {
     const m = part.match(/^(.+?)\s*[–-]\s*(.+?)\s+(\d+)\s*-\s*(\d+)(?:\s*\((\d+) cornere\))?/); if (!m) continue;
     const ph = nrm(m[1]), pa = nrm(m[2]);
-    if (key(h) && ph.includes(key(h)) && key(a) && pa.includes(key(a))) return { state: 2, h: +m[3], a: +m[4], corners: m[5] ? [+m[5], 0] : null, yellow: null };
+    if (key(h) && ph.includes(key(h)) && key(a) && pa.includes(key(a))) return { state: 2, h: +m[3], a: +m[4], corners: m[5] ? [+m[5], null] : null, yellow: null };
   }
   // formate scrise greșit, citite totuși: „Spania 2-3 Anglia” și „Flamengo 2-1” (echipa numită primește primul scor)
   for (const part of rez.split(/ · /)) {
     let m = part.includes('–') ? null : part.match(/^(.+?)\s+(\d+)\s*-\s*(\d+)\s+([^\d(].*?)(?:\s*\((\d+) cornere\))?$/);
-    if (m && key(h) && nrm(m[1]).includes(key(h)) && key(a) && nrm(m[4]).includes(key(a))) return { state: 2, h: +m[2], a: +m[3], corners: m[5] ? [+m[5], 0] : null, yellow: null };
+    if (m && key(h) && nrm(m[1]).includes(key(h)) && key(a) && nrm(m[4]).includes(key(a))) return { state: 2, h: +m[2], a: +m[3], corners: m[5] ? [+m[5], null] : null, yellow: null };
     m = part.includes('–') ? null : part.match(/^(.+?)\s+(\d+)\s*-\s*(\d+)(?:\s*\((\d+) cornere\))?\s*$/);
-    if (m) { const t = nrm(m[1]); if (key(h) && t.includes(key(h))) return { state: 2, h: +m[2], a: +m[3], corners: m[4] ? [+m[4], 0] : null, yellow: null }; if (key(a) && t.includes(key(a))) return { state: 2, h: +m[3], a: +m[2], corners: m[4] ? [+m[4], 0] : null, yellow: null }; }
+    if (m) { const t = nrm(m[1]); if (key(h) && t.includes(key(h))) return { state: 2, h: +m[2], a: +m[3], corners: m[4] ? [+m[4], null] : null, yellow: null }; if (key(a) && t.includes(key(a))) return { state: 2, h: +m[3], a: +m[2], corners: m[4] ? [+m[4], null] : null, yellow: null }; }
   }
   return null;
 }
@@ -866,6 +866,9 @@ async function getMatch(id, sport) {
     live.cache[id] = m; return m;
   } catch (e) { return c || null; }
 }
+// echipa unei selecții de cornere: „gazda”/„oaspeti” sau numele echipei din meci
+function cornerSide(t, meci) { t = nrm(t).trim(); if (t === 'gazda') return 'h'; if (t === 'oaspeti') return 'a'; const [hn, an] = (meci || '').split(' – ').map(y => nrm(y)), w = y => y.split(/\s+/).filter(z => z.length > 2);
+  if (hn && (hn.includes(t) || t.includes(hn) || w(t).some(y => hn.includes(y)))) return 'h'; if (an && (an.includes(t) || t.includes(an) || w(t).some(y => an.includes(y)))) return 'a'; return null; }
 // result of one selection: 'won' | 'lost' | 'ok' | 'no' | null
 function judge(sel, meci, m, inBB) {
   if (!sel || !m || m.h == null || m.state === 0) return null;
@@ -883,6 +886,8 @@ function judge(sel, meci, m, inBB) {
   }
   if ((x = s.match(/^(peste|sub) (\d+(?:\.\d)?)(?: goluri| puncte)?$/))) { const L = +x[2]; return x[1] === 'peste' ? done(T > L, T > L) : done(T < L, false, T > L); }
   if ((x = s.match(/^(.+?) peste (\d+(?:\.\d)?) goluri$/))) { const hm = nrm(meci.split(' – ')[0]); const t = nrm(x[1]); const G = (hm.includes(t) || t.includes(hm.split(' ')[0])) ? H : A; const L = +x[2]; return done(G > L, G > L); }
+  if ((x = s.match(/^(.+?) peste (\d+(?:\.\d)?) cornere$/)) && x[1] !== 'peste') {   // cornere pe echipă: „Gazdă/Oaspeți peste 3.5 cornere” sau „<echipa> peste …”
+    const side = cornerSide(x[1], meci); if (!side || !m.corners || m.corners[1] == null) return null; const C = m.corners[side === 'h' ? 0 : 1], L = +x[2]; return done(C > L, C > L); }
   if ((x = s.match(/cornere (peste|sub) (\d+(?:\.\d)?)/) || s.match(/(peste|sub) (\d+(?:\.\d)?) cornere/))) { if (!m.corners) return null; const C = m.corners[0] + m.corners[1], L = +x[2]; return x[1] === 'peste' ? done(C > L, C > L) : done(C < L, false, C > L); }
   if ((x = s.match(/(peste|sub) (\d+(?:\.\d)?) (?:galbene|cartonase)/))) { if (!m.yellow) return null; const Y = m.yellow[0] + m.yellow[1], L = +x[2]; return x[1] === 'peste' ? done(Y > L, Y > L) : done(Y < L, false, Y > L); }
   { const [hn, an] = (meci || '').split(' – ').map(t => nrm(t)); const side = t => { t = nrm(t).trim(); const w = x => x.split(/\s+/).filter(y => y.length > 2); if (hn && (hn.includes(t) || t.includes(hn) || w(t).some(y => hn.includes(y)))) return 'h'; if (an && (an.includes(t) || t.includes(an) || w(t).some(y => an.includes(y)))) return 'a'; return null; };
@@ -956,7 +961,8 @@ async function liveTick() {
       if (r) li.dataset.res = r; else li.removeAttribute('data-res');
       if (m.state === 1) checkSA(li, m);
       if (m.state === 2 && (r === 'won' || r === 'lost')) legDone(li, m, r);
-      const corn = m.corners && /corner/.test(nrm(li._sel)) ? (m.corners[0] + m.corners[1]) + ' cornere' : '';
+      const csel = nrm(li._sel), tm = csel.match(/^(.+?) peste \d+(?:\.\d)? cornere$/), cs = tm && tm[1] !== 'peste' ? cornerSide(tm[1], li._meci) : null;
+      const corn = m.corners && /corner/.test(csel) ? (cs ? (m.corners[1] == null ? '' : m.corners[cs === 'h' ? 0 : 1] + ' cornere ' + (cs === 'h' ? 'gazdă' : 'oaspeți')) : (m.corners[0] + (m.corners[1] || 0)) + ' cornere') : '';
       if (m.state === 1) {
         liveSeen.add(li.dataset.id);
         if (!counted.has(li.dataset.id)) { counted.add(li.dataset.id); liveCount++; tick.push({ id: li.dataset.id, meci: li._meci, m }); }
