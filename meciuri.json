@@ -1,178 +1,642 @@
 {
- "data": "2026-12-11",
- "actualizat": "2026-12-11T06:19:28Z",
+ "data": "2026-12-12",
+ "actualizat": "2026-12-12T06:21:34Z",
  "meciuri": [
   {
-   "data": "2026-12-11",
-   "ora": "19:00",
+   "data": "2026-12-12",
+   "ora": "12:30",
    "liga": "Turkey Süper Lig",
-   "gazde": "Corum",
-   "oaspeti": "Amedspor",
-   "loc_oaspeti": 4,
-   "absenti_gazde": [],
-   "absenti_oaspeti": [
-    "Dia Saba (suspendat – cartonașe)",
-    "Furkan Soyalp (suspendat – cartonașe)"
-   ],
-   "nota": "Amedspor: 8 jucători pe un galben de suspendare; absențe Çorum neconfirmate."
-  },
-  {
-   "data": "2026-12-11",
-   "ora": "19:30",
-   "liga": "2. Bundesliga",
-   "gazde": "Arminia Bielefeld",
-   "oaspeti": "Kaiserslautern",
+   "gazde": "Erzurumspor",
+   "oaspeti": "Kasimpasa",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-11",
-   "ora": "19:30",
+   "data": "2026-12-12",
+   "ora": "14:00",
    "liga": "2. Bundesliga",
-   "gazde": "Magdeburg",
-   "oaspeti": "Nurnberg",
-   "forma_gazde": "EVVVV",
-   "forma_oaspeti": "VVIII",
-   "loc_gazde": 2,
-   "loc_oaspeti": 4,
-   "absenti_gazde": [
-    "Musonda (ruptură tendon Ahile)",
-    "Müsel (tendon Ahile)",
-    "Nadjombe (fundaș dreapta, accidentat)",
-    "T. Müller (incert, coapsă)"
-   ],
-   "absenti_oaspeti": [
-    "Fernández (mijlocaș defensiv, suspendat – roșu)",
-    "Kalogeropoulos (fundaș central, suspendat – 5 galbene)",
-    "Zoma (atacant, accidentat umăr)",
-    "Becker (accidentat genunchi)",
-    "Grimaldi (accidentat genunchi)"
-   ],
-   "marcatori_gazde": "Iyoha 8 goluri"
+   "gazde": "Hertha Berlin",
+   "oaspeti": "Darmstadt",
+   "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-12",
+   "ora": "14:00",
+   "liga": "2. Bundesliga",
+   "gazde": "Holstein Kiel",
+   "oaspeti": "Hannover",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "14:00",
+   "liga": "2. Bundesliga",
+   "gazde": "Braunschweig",
+   "oaspeti": "Karlsruher SC",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "14:30",
+   "liga": "Romania SuperLiga",
+   "gazde": "Csikszereda",
+   "oaspeti": "Farul",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "14:30",
+   "liga": "Championship",
+   "gazde": "Preston",
+   "oaspeti": "Middlesbrough",
+   "loc_gazde": 24,
+   "loc_oaspeti": 2,
+   "absenti_gazde": [
+    "Johnny Kenny (atacant) – accidentat",
+    "Alistair McCann – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Luke Ayling – accidentat",
+    "Riley McGree – accidentat",
+    "Rokas Pukstas – accidentat",
+    "Alfie Jones – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "14:30",
+   "liga": "Championship",
+   "gazde": "QPR",
+   "oaspeti": "Watford",
+   "loc_gazde": 9,
+   "loc_oaspeti": 21,
+   "absenti_gazde": [
+    "Amadou Mbengue – accidentat",
+    "Kwame Poku – accidentat",
+    "Dennis Cirkin – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Marc Bola – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "14:30",
+   "liga": "Championship",
+   "gazde": "Stoke",
+   "oaspeti": "West Bromwich",
+   "loc_gazde": 4,
+   "loc_oaspeti": 3,
+   "absenti_gazde": [
+    "Milan Smit – suspendat (cartonașe)",
+    "Djibril Soumare – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Isaac Price – accidentat",
+    "Ousmane Diakite – accidentat",
+    "Nolan Galves – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "15:00",
+   "liga": "LaLiga",
+   "gazde": "Levante",
+   "oaspeti": "Alaves",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "15:00",
+   "liga": "Turkey Süper Lig",
+   "gazde": "Alanyaspor",
+   "oaspeti": "Samsunspor",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "15:00",
+   "liga": "Czech First League",
+   "gazde": "Zlin",
+   "oaspeti": "Plzen",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "15:00",
+   "liga": "Czech First League",
+   "gazde": "Teplice",
+   "oaspeti": "Sparta Praga",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:00",
+   "liga": "Serie A",
+   "gazde": "Cagliari",
+   "oaspeti": "Venezia",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:00",
+   "liga": "Czech First League",
+   "gazde": "Artis Brno",
+   "oaspeti": "Banik Ostrava",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:00",
+   "liga": "Czech First League",
+   "gazde": "Mlada Boleslav",
+   "oaspeti": "Pardubice",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:30",
+   "liga": "Bundesliga",
+   "gazde": "Dortmund",
+   "oaspeti": "Augsburg",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:30",
+   "liga": "Bundesliga",
+   "gazde": "Stuttgart",
+   "oaspeti": "Union Berlin",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:30",
+   "liga": "Bundesliga",
+   "gazde": "Koln",
+   "oaspeti": "RB Leipzig",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "16:30",
+   "liga": "Bundesliga",
+   "gazde": "Paderborn",
+   "oaspeti": "Elversberg",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Romania SuperLiga",
+   "gazde": "Corvinul",
+   "oaspeti": "Botosani",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Premier League",
+   "gazde": "Fulham",
+   "oaspeti": "Brentford",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Premier League",
+   "gazde": "Ipswich",
+   "oaspeti": "Newcastle",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Premier League",
+   "gazde": "Liverpool",
+   "oaspeti": "Leeds",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Blackburn",
+   "oaspeti": "Derby County",
+   "loc_gazde": 12,
+   "loc_oaspeti": 23,
+   "absenti_gazde": [
+    "Oladapo Afolayan (atacant) – accidentat",
+    "Adam Forshaw (mijlocaș) – accidentat",
+    "Scott Wharton – accidentat",
+    "Hayden Carter – accidentat",
+    "Lewis Miller – accidentat",
+    "Balazs Toth (portar) – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Derry Murkin – accidentat",
+    "Craig Forsyth – accidentat",
+    "S. Klingen Langaas – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Cardiff",
+   "oaspeti": "Southampton",
+   "loc_gazde": 18,
+   "loc_oaspeti": 7,
+   "absenti_gazde": [
+    "Calum Chambers (fundaș) – accidentat",
+    "Gabriel Osho (fundaș) – accidentat",
+    "Perry Ng (fundaș) – accidentat",
+    "Isaak Davies – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Flynn Downes (mijlocaș) – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Charlton",
+   "oaspeti": "Swansea",
+   "loc_gazde": 16,
+   "loc_oaspeti": 6,
+   "absenti_gazde": [
+    "Nathaniel Chalobah (mijlocaș) – accidentat",
+    "Will Mannion – accidentat",
+    "Harvey Knibbs – accidentat",
+    "Zach Mitchell – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Adam Idah (atacant) – accidentat",
+    "Cameron Burgess (fundaș) – accidentat",
+    "Goncalo Franco – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Portsmouth",
+   "oaspeti": "Birmingham",
+   "loc_gazde": 11,
+   "loc_oaspeti": 5,
+   "absenti_gazde": [
+    "Colby Bishop (atacant) – accidentat",
+    "Keshi Anderson (atacant) – accidentat",
+    "Marko Milovanovic – accidentat",
+    "Mark Kosznovszky – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Ethan Laird (fundaș) – accidentat",
+    "Marc Leonard (mijlocaș) – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Sheffield United",
+   "oaspeti": "Burnley",
+   "loc_gazde": 8,
+   "loc_oaspeti": 22,
+   "absenti_gazde": [
+    "Joe Rothwell (mijlocaș) – accidentat",
+    "Femi Seriki (fundaș) – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Armando Broja (atacant) – accidentat",
+    "Hannibal Mejbri (mijlocaș) – accidentat",
+    "Ashley Barnes (atacant) – accidentat",
+    "Jacob Bruun Larsen (atacant) – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "West Ham",
+   "oaspeti": "Bristol City",
+   "loc_gazde": 13,
+   "loc_oaspeti": 20,
+   "absenti_gazde": [
+    "Jarrod Bowen (atacant) – accidentat",
+    "Kyle Walker-Peters (fundaș) – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Luke McNally (fundaș) – accidentat",
+    "Lorent Tolaj (atacant) – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Wolves",
+   "oaspeti": "Millwall",
+   "loc_gazde": 1,
+   "loc_oaspeti": 17,
+   "absenti_gazde": [
+    "Raul Jimenez (atacant) – accidentat",
+    "Ghislain Konan (fundaș) – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Jordi Osei-Tutu (fundaș) – accidentat",
+    "B. Baker-Boaitey (atacant) – accidentat"
+   ],
+   "nota": "Absențe din lista de accidentări (sportsgambler, 10-11 dec); formă și marcatori neverificați."
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Belgium Pro League",
+   "gazde": "Kortrijk",
+   "oaspeti": "Lommel",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Scotland Premiership",
+   "gazde": "Dundee United",
+   "oaspeti": "St Mirren",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Scotland Premiership",
+   "gazde": "Kilmarnock",
+   "oaspeti": "Dundee",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:00",
+   "liga": "Greece Super League",
+   "gazde": "Kalamata",
+   "oaspeti": "Panetolikos",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:15",
+   "liga": "LaLiga",
+   "gazde": "Villarreal",
+   "oaspeti": "Rayo Vallecano",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:30",
+   "liga": "Eredivisie",
+   "gazde": "Utrecht",
+   "oaspeti": "Fortuna Sittard",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:30",
+   "liga": "Liga Portugal",
+   "gazde": "Estoril",
+   "oaspeti": "Santa Clara",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "17:30",
+   "liga": "Greece Super League",
+   "gazde": "Iraklis",
+   "oaspeti": "Aris",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:00",
+   "liga": "Turkey Süper Lig",
+   "gazde": "Eyupspor",
+   "oaspeti": "Galatasaray",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:00",
+   "liga": "Austria Bundesliga",
+   "gazde": "WSG Tirol",
+   "oaspeti": "Altach",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:15",
+   "liga": "Ligue 1",
+   "gazde": "PSG",
+   "oaspeti": "Paris FC",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "18:30",
+   "liga": "Greece Super League",
+   "gazde": "Levadiakos",
+   "oaspeti": "Asteras Tripolis",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "19:00",
+   "liga": "Serie A",
+   "gazde": "Lecce",
+   "oaspeti": "Sassuolo",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "19:00",
+   "liga": "Switzerland Super League",
+   "gazde": "Zurich",
+   "oaspeti": "Grasshopper",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "19:00",
+   "liga": "Czech First League",
+   "gazde": "Hradec Kralove",
+   "oaspeti": "Zbrojovka Brno",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "19:15",
+   "liga": "Belgium Pro League",
+   "gazde": "La Louviere",
+   "oaspeti": "Antwerp",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "19:30",
+   "liga": "Premier League",
+   "gazde": "Manchester City",
+   "oaspeti": "Chelsea",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "19:30",
+   "liga": "LaLiga",
+   "gazde": "Malaga",
+   "oaspeti": "Barcelona",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "19:30",
+   "liga": "Bundesliga",
+   "gazde": "Monchengladbach",
+   "oaspeti": "Eintracht Frankfurt",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "19:45",
+   "liga": "Eredivisie",
+   "gazde": "Heerenveen",
+   "oaspeti": "Go Ahead Eagles",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
    "ora": "20:00",
    "liga": "Romania SuperLiga",
-   "gazde": "U Cluj",
-   "oaspeti": "CFR Cluj",
-   "absenti_gazde": [
-    "Macalou (atacant titular, accidentat umăr – absent până la finalul lui 2026)"
-   ],
-   "absenti_oaspeti": [],
-   "nota": "Se raportează 6 jucători CFR cu probleme medicale/virus (fără nume, neconfirmat)."
+   "gazde": "FCSB",
+   "oaspeti": "Sepsi",
+   "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-12",
+   "ora": "20:00",
+   "liga": "Liga Portugal",
+   "gazde": "Maritimo",
+   "oaspeti": "Rio Ave",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
    "ora": "20:30",
    "liga": "Austria Bundesliga",
-   "gazde": "Austria Lustenau",
-   "oaspeti": "Hartberg",
+   "gazde": "Rapid Wien",
+   "oaspeti": "Ried",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-12",
    "ora": "21:30",
-   "liga": "Bundesliga",
-   "gazde": "Hamburger SV",
-   "oaspeti": "Schalke 04",
-   "absenti_gazde": [
-    "Omari (accidentat la picior, probabil lipsește)"
-   ],
-   "absenti_oaspeti": [],
-   "nota": "Lokonga și Torunarigha revin la HSV."
+   "liga": "2. Bundesliga",
+   "gazde": "Dynamo Dresden",
+   "oaspeti": "Energie Cottbus",
+   "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-11",
-   "ora": "21:45",
-   "liga": "Ligue 1",
-   "gazde": "Auxerre",
-   "oaspeti": "Toulouse",
-   "forma_gazde": "IIEIE",
-   "forma_oaspeti": "IVEVI",
-   "loc_gazde": 15,
-   "loc_oaspeti": 12,
-   "absenti_gazde": [
-    "Faivre (accidentat – ischiogambieri, incert)",
-    "Danois (accidentat)",
-    "Sy (menisc)",
-    "Loader (atacant, accidentat gleznă, incert)",
-    "Diousse (ligamente încrucișate, lungă durată)",
-    "Okoh (ligamente încrucișate, lungă durată)"
-   ],
-   "absenti_oaspeti": [
-    "Nicolaisen (fundaș, accidentat genunchi, incert)",
-    "Messali (accidentat, probabil lipsește)"
-   ],
-   "marcatori_gazde": "Archer 7 goluri"
+   "data": "2026-12-12",
+   "ora": "21:30",
+   "liga": "Switzerland Super League",
+   "gazde": "Young Boys",
+   "oaspeti": "Lausanne",
+   "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-12",
    "ora": "21:45",
    "liga": "Serie A",
-   "gazde": "Udinese",
-   "oaspeti": "Frosinone",
-   "absenti_gazde": [
-    "Davis (atacant, absent pe termen lung)"
-   ],
-   "absenti_oaspeti": [],
-   "nota": "Lista absențelor Frosinone neconfirmată."
-  },
-  {
-   "data": "2026-12-11",
-   "ora": "21:45",
-   "liga": "Belgium Pro League",
-   "gazde": "Genk",
-   "oaspeti": "OH Leuven",
+   "gazde": "Como",
+   "oaspeti": "Bologna",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-12",
+   "ora": "21:45",
+   "liga": "Ligue 1",
+   "gazde": "Angers",
+   "oaspeti": "Strasbourg",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "21:45",
+   "liga": "Ligue 1",
+   "gazde": "Brest",
+   "oaspeti": "Troyes",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "21:45",
+   "liga": "Ligue 1",
+   "gazde": "Le Havre",
+   "oaspeti": "Le Mans",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "21:45",
+   "liga": "Ligue 1",
+   "gazde": "Nice",
+   "oaspeti": "Lens",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "21:45",
+   "liga": "Belgium Pro League",
+   "gazde": "Zulte Waregem",
+   "oaspeti": "Standard Liege",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
+   "ora": "21:45",
+   "liga": "Belgium Pro League",
+   "gazde": "Beveren",
+   "oaspeti": "Cercle Brugge",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-12",
    "ora": "22:00",
    "liga": "LaLiga",
-   "gazde": "Elche",
-   "oaspeti": "Sevilla",
-   "absenti_gazde": [
-    "A. Boayar (accidentat)"
-   ],
-   "absenti_oaspeti": [
-    "A. González (accidentat)",
-    "J. Carmona (accidentat)",
-    "M. Sierra (accidentat)"
-   ],
-   "nota": "Absențe parțiale, roluri neconfirmate."
+   "gazde": "Betis",
+   "oaspeti": "Racing Santander",
+   "nota": "Absențe neverificate; unele surse dau meciul pe 13.12, ora de verificat."
   },
   {
-   "data": "2026-12-11",
+   "data": "2026-12-12",
    "ora": "22:00",
-   "liga": "Championship",
-   "gazde": "Bolton",
-   "oaspeti": "Wrexham",
-   "forma_gazde": "EIVVV",
-   "forma_oaspeti": "VEVEV",
-   "loc_gazde": 14,
-   "loc_oaspeti": 10,
-   "absenti_gazde": [],
-   "absenti_oaspeti": [
-    "Kabore (accidentat)",
-    "O'Hare (accidentat)",
-    "Sam Smith (accidentat)"
-   ]
+   "liga": "Eredivisie",
+   "gazde": "PEC Zwolle",
+   "oaspeti": "Excelsior",
+   "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-11",
-   "ora": "22:15",
+   "data": "2026-12-12",
+   "ora": "22:30",
    "liga": "Liga Portugal",
-   "gazde": "Academico Viseu",
-   "oaspeti": "Arouca",
-   "forma_gazde": "IVIII",
-   "forma_oaspeti": "VIIEI",
-   "loc_gazde": 8,
-   "loc_oaspeti": 5,
-   "absenti_gazde": [],
-   "absenti_oaspeti": [
-    "Puche (accidentat)",
-    "Galović (accidentat)"
-   ]
+   "gazde": "Gil Vicente",
+   "oaspeti": "Sporting",
+   "nota": "Absențe neverificate"
   }
  ]
 }
