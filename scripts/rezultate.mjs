@@ -23,7 +23,8 @@ async function match(id) {
     const j = await getJ(SA + id);
     if (!j) cache[id] = null;
     else { const sc = (j.scores || []).find(x => x.type === 6) || (j.scores || []).find(x => x.type === 0);
-      cache[id] = { state: j.match_state, h: sc ? Number(sc.team1) || 0 : 0, a: sc ? Number(sc.team2) || 0 : 0, corners: statOf(j, 'corner_kicks'), yellow: statOf(j, 'yellow_cards'), sa: false }; }
+      const hp = (j.scores || []).find(x => x.type === 1);   // scor la pauză
+      cache[id] = { state: j.match_state, h: sc ? Number(sc.team1) || 0 : 0, a: sc ? Number(sc.team2) || 0 : 0, ht: hp ? [Number(hp.team1) || 0, Number(hp.team2) || 0] : null, corners: statOf(j, 'corner_kicks'), yellow: statOf(j, 'yellow_cards'), sa: false }; }
   }
   return cache[id];
 }
@@ -43,6 +44,10 @@ function judge(sel, meci, m, inBB) {
     if (!win && s !== 'x' && !inBB) return null;   // poate fi SuperAvantaj (2 goluri avans): îl verifică sarcina cu verificare manuală
     return R(win);
   }
+  if (s === 'gg sau 3+ goluri') return R((H > 0 && A > 0) || T >= 3); if (s === 'gg & 3+ goluri') return R(H > 0 && A > 0 && T >= 3);
+  if ((x = s.match(/^peste (\d+(?:\.\d)?) goluri la pauza$/))) { if (!m.ht) return null; return R(m.ht[0] + m.ht[1] > +x[1]); }
+  if (/^victorie (gazda|oaspeti)\b/.test(s)) { const win = /gazda/.test(s) ? H > A : A > H; if (!win && !inBB) return null; return R(win); }
+  if (/^(gazda|oaspeti) peste \d+(\.\d)? cornere/.test(s)) return null;   // cornere pe echipă: fără statistică per echipă, rămâne pentru verificare manuală
   if (s === '1x') return R(H >= A); if (s === 'x2') return R(A >= H); if (s === '12') return R(H !== A);
   if (s === 'gg') return R(H > 0 && A > 0); if (s === 'ng') return R(!(H > 0 && A > 0));
   if ((x = s.match(/^(peste|sub) (\d+(?:\.\d)?)(?: goluri)?$/))) { const L = +x[2]; return R(x[1] === 'peste' ? T > L : T < L); }
