@@ -1,4 +1,3 @@
 prea devreme pentru lista zilei 0
 prea devreme 0
-judecat 2026-12-12.json
 index 45 zile
