@@ -881,7 +881,9 @@ function judge(sel, meci, m, inBB) {
   if (s === 'gg sau 3+ goluri') { const w = (H > 0 && A > 0) || T >= 3; return done(w, w); }   // odată adevărat nu se mai schimbă
   if (s === 'gg & 3+ goluri') { const w = H > 0 && A > 0 && T >= 3; return done(w, w); }
   if ((x = s.match(/^peste (\d+(?:\.\d)?) goluri la pauza$/))) { const L = +x[1];   // doar prima repriză: scorul la pauză, sau scorul curent cât timp e prima repriză
-    if (m.ht) return m.ht[0] + m.ht[1] > L ? 'won' : 'lost'; if (m.state === 1 && m.min != null && m.min <= 45) return done(T > L, T > L); return null; }
+    // scorul „la pauză” din feed e și cel curent cât timp se joacă prima repriză: îl socotesc final doar după ce a început a doua (min ≥ 46) sau la final
+    if (m.ht && (m.state === 2 || (m.state === 1 && m.min != null && m.min >= 46))) return m.ht[0] + m.ht[1] > L ? 'won' : 'lost';
+    if (m.state === 1 && m.min != null && m.min <= 45) return done(T > L, T > L); return null; }
   if (/^victorie (gazda|oaspeti)\b/.test(s)) return done(/gazda/.test(s) ? H > A : A > H);
   if (s === 'gg') return done(H > 0 && A > 0, H > 0 && A > 0); if (s === 'ng') return done(!(H > 0 && A > 0), false, H > 0 && A > 0);
   if ((x = s.match(/^(.+?) handicap ([+-]?\d+(?:\.\d)?)$/))) {   // handicap 3 căi: egalitate după handicap = pierdut
