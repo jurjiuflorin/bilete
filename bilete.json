@@ -5903,5 +5903,117 @@
    14966702
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-12-challenge",
+  "data": "2026-12-12",
+  "tip": "Challenge 1.40",
+  "cota": 1.42,
+  "sansa": 0.766,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "19:30 Borussia Monchengladbach – Eintracht Frankfurt: X2 (1.42)",
+  "rezultat": "",
+  "motive": [
+   "Borussia Monchengladbach – Eintracht Frankfurt: piață 0.665, formă 0.75, H2H 1.00 → p 0.766; absențe neverificate."
+  ],
+  "ids": [
+   14980441
+  ],
+  "sport": "fotbal",
+  "ciclu": 11,
+  "pas": 1
+ },
+ {
+  "id": "2026-12-12-cota2",
+  "data": "2026-12-12",
+  "tip": "Cotă 2",
+  "cota": 1.88,
+  "sansa": 0.5785,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "21:45 Angers – Strasbourg: Peste 1.5 (1.22) · 19:00 Lecce – Sassuolo: Peste 1.5 (1.26) · 21:45 Brest – Troyes: Peste 1.5 (1.22)",
+  "rezultat": "",
+  "motive": [
+   "Angers – Strasbourg: piață 0.777, formă 0.85, H2H 1.00 → p 0.850; absențe neverificate.",
+   "Lecce – Sassuolo: piață 0.751, formă 0.90, H2H 0.80 → p 0.820; absențe neverificate.",
+   "Brest – Troyes: piață 0.775, formă 0.80, H2H 1.00 → p 0.830; absențe neverificate."
+  ],
+  "ids": [
+   14980535,
+   14980474,
+   14980537
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-12-pariu",
+  "data": "2026-12-12",
+  "tip": "Pariul zilei",
+  "cota": 1.67,
+  "sansa": 0.709,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "17:00 Fulham – Brentford: 1X (1.67)",
+  "rezultat": "",
+  "motive": [
+   "Fulham – Brentford: piață 0.572, formă 0.70, H2H 1.00 → p 0.709; absențe neverificate."
+  ],
+  "ids": [
+   14980499
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-12-cota5",
+  "data": "2026-12-12",
+  "tip": "Cotă 5",
+  "cota": 4.61,
+  "sansa": 0.2914,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "19:30 Borussia Monchengladbach – Eintracht Frankfurt: X2 (1.42) · 14:30 Stoke City – West Bromwich Albion: West Bromwich Albion peste 0.5 goluri (1.35) · 18:00 WSG Tirol – SCR Altach: X2 (1.54) · 17:00 Kilmarnock – Dundee FC: GG (1.56)",
+  "rezultat": "",
+  "motive": [
+   "Borussia Monchengladbach – Eintracht Frankfurt: piață 0.665, formă 0.75, H2H 1.00 → p 0.766; absențe neverificate.",
+   "Stoke City – West Bromwich Albion: piață 0.690, formă 0.75, H2H 0.80 → p 0.736; WBA fără Price, Diakite, Galves (mijlocași/neprecizat), Stoke fără Smit (suspendat), Soumare.",
+   "WSG Tirol – SCR Altach: piață 0.601, formă 0.70, H2H 1.00 → p 0.720; absențe neverificate.",
+   "Kilmarnock – Dundee FC: piață 0.596, formă 0.70, H2H 1.00 → p 0.718; absențe neverificate."
+  ],
+  "ids": [
+   14980441,
+   14980467,
+   16141266,
+   16140939
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-12-cota10",
+  "data": "2026-12-12",
+  "tip": "Cotă 10",
+  "cota": 9.5,
+  "sansa": 0.1444,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "18:15 PSG – Paris FC: Peste 7.5 cornere (1.39) · 19:45 Heerenveen – Go Ahead Eagles: Peste 8.5 cornere (1.35) · 19:30 Manchester City – Chelsea: Peste 8.5 cornere (1.40) · 17:00 West Ham – Bristol City: Peste 9.5 cornere (1.45) · 20:00 Maritimo – Rio Ave: Rio Ave peste 0.5 goluri (1.52) · 17:00 Kilmarnock – Dundee FC: Peste 2.5 (1.64)",
+  "rezultat": "",
+  "motive": [
+   "PSG – Paris FC: piață 0.668, formă 0.81, H2H n/a → p 0.737; absențe neverificate.",
+   "Heerenveen – Go Ahead Eagles: piață 0.682, formă 0.79, H2H n/a → p 0.734; absențe neverificate.",
+   "Manchester City – Chelsea: piață 0.663, formă 0.80, H2H n/a → p 0.732; absențe neverificate.",
+   "West Ham – Bristol City: piață 0.635, formă 0.78, H2H n/a → p 0.709; West Ham fără Bowen, Walker-Peters; Bristol fără McNally, Tolaj.",
+   "Maritimo – Rio Ave: piață 0.612, formă 0.70, H2H 0.80 → p 0.685; absențe neverificate.",
+   "Kilmarnock – Dundee FC: piață 0.578, formă 0.80, H2H 1.00 → p 0.751; absențe neverificate."
+  ],
+  "ids": [
+   14980541,
+   14980530,
+   14980503,
+   14980512,
+   14995686,
+   16140939
+  ],
+  "sport": "fotbal"
  }
 ]
