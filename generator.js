@@ -53,11 +53,11 @@ function renderTypes() {
   $('#adv-sum').textContent = def ? 'Piețe implicite, toate ligile' : days.size && !leagues.size ? days.size + ' zile selectate' : kmin !== 4 && !leagues.size ? 'Semnal ' + kmin + ' din 5' : leagues.size ? 'Ligi: ' + leagues.size + ' selectate' : 'Filtre personalizate';
 }
 $('#modes').addEventListener('click', e => { const b = e.target.closest('.g-mode'); if (!b) return; mode = b.dataset.m; LS.set('gen_mode', mode); renderModes(); });
-$('#types').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const t = b.dataset.t; types.has(t) ? types.delete(t) : types.add(t); LS.set('gen_types', [...types]); renderTypes(); });
+$('#types').addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const t = b.dataset.t; types.has(t) ? types.delete(t) : types.add(t); LS.set('gen_types', [...types]); renderTypes(); renderVul(); });
 $('#minO').value = minO; $('#maxO').value = maxO;
-$('#minO').addEventListener('input', e => { minO = e.target.value; LS.set('gen_minO', minO); renderTypes(); });
-$('#maxO').addEventListener('input', e => { maxO = e.target.value; LS.set('gen_maxO', maxO); renderTypes(); });
-$('#reset').addEventListener('click', () => { days = new Set(); LS.set('gen_days', []); renderDays(); kmin = 4; LS.set('gen_k', 4); renderK(); renderVul(); sub(); leagues = new Set(); LS.set('gen_leagues', []); renderLeagues(); types = new Set(DEFAULT_TYPES); minO = maxO = ''; $('#minO').value = $('#maxO').value = ''; LS.set('gen_types', [...types]); LS.set('gen_minO', ''); LS.set('gen_maxO', ''); renderTypes(); });
+$('#minO').addEventListener('input', e => { minO = e.target.value; LS.set('gen_minO', minO); renderTypes(); renderVul(); });
+$('#maxO').addEventListener('input', e => { maxO = e.target.value; LS.set('gen_maxO', maxO); renderTypes(); renderVul(); });
+$('#reset').addEventListener('click', () => { days = new Set(); LS.set('gen_days', []); renderDays(); kmin = 4; LS.set('gen_k', 4); renderK(); renderVul(); sub(); leagues = new Set(); LS.set('gen_leagues', []); renderLeagues(); types = new Set(DEFAULT_TYPES); minO = maxO = ''; $('#minO').value = $('#maxO').value = ''; LS.set('gen_types', [...types]); LS.set('gen_minO', ''); LS.set('gen_maxO', ''); renderTypes(); renderVul(); });
 // recalculează semnalele după pragul ales (x din 5); piețele de cornere (model) folosesc x·20%
 const withKAll = k => DATA.matches.map(m => { const markets = m.markets.map(x => ({ ...x, signal: x.sampleSize ? (x.hitHome >= k && x.hitAway >= k) : x.percentage >= k * 20 })); const signals = markets.filter(x => x.signal && !isAux(x.type)).length; return { ...m, markets, signals, vulnerable: signals >= 2 }; });
 const withK = k => withKAll(k).filter(m => !days.size || days.has(dayKey(m.kickoff)));
@@ -178,14 +178,15 @@ function renderVul() {
   const shown = vLgOpen ? lgs : lgs.slice(0, 10);
   $('#vleagues').innerHTML = lgs.length > 1 || leagues.size ? `<button type="button" data-a="all" aria-pressed="${!leagues.size}">Toate ligile <small>· ${lgBase.length}</small></button>` + shown.map(l => `<button type="button" data-l="${esc(l)}" aria-pressed="${leagues.has(l)}">${esc(l)} <small>· ${lgCnt[l]}</small></button>`).join('') + (lgs.length > 10 ? `<button type="button" class="g-more" data-a="more">${vLgOpen ? 'Mai puține ▴' : 'Toate ligile (' + lgs.length + ') ▾'}</button>` : '') : '';
   const up = leagues.size ? upAll.filter(m => leagues.has(m.league)) : upAll;
-  const nv = up.filter(m => m.vulnerable).length;
-  const V = vAll ? up : up.filter(m => m.vulnerable);
+  const hasChip = m => m.markets.some(x => okMk(x) && x.signal);
+  const nv = up.filter(m => m.vulnerable && hasChip(m)).length;
+  const V = vAll ? up : up.filter(m => m.vulnerable && hasChip(m));
   $('#vcnt').textContent = V.length ? `(${V.length})` : '';
   $('#vmode').innerHTML = `<button type="button" data-a="0" aria-pressed="${!vAll}">Vulnerabile <small>· ${nv}</small></button><button type="button" data-a="1" aria-pressed="${vAll}">Toate meciurile analizate <small>· ${up.length}</small></button>`;
   const chips = m => { const A5 = all5(m), allOn = A5.length > 1 && A5.every(x => draft.some(d => d.matchId === m.matchId && d.type === x.type));
     const head = A5.length > 1 ? `<button type="button" class="g-all" data-mid="${esc(String(m.matchId))}" aria-pressed="${allOn}">${allOn ? '✓ ' : '+ '}Toate 5/5 (${A5.length}) → Bet Builder</button>` : '';
     return head + chips0(m); };
-  const chips0 = m => { const L = m.markets.filter(x => vAll && !m.vulnerable ? (x.sampleSize ? x.hitHome + x.hitAway >= 6 : x.percentage >= 60) : x.signal); return L.length ? L.map(x => { const on = draft.some(d => d.matchId === m.matchId && d.type === x.type), can = x.odds > 1; return `<button type="button" class="g-pk" data-mid="${esc(String(m.matchId))}" data-t="${esc(x.type)}" aria-pressed="${on}" ${can ? '' : 'data-off="1" title="Fără cotă Superbet, nu se poate adăuga pe bilet"'}>${on ? '✓ ' : can ? '+ ' : ''}${esc(typeLabel(x.type))}${x.odds ? ` @${x.odds.toFixed(2)}` : ''}<em>${x.sampleSize ? `${x.hitHome}/${x.sampleSize} · ${x.hitAway}/${x.sampleSize}` : x.percentage + '%'}</em></button>`; }).join('') : '<span>Fără semnal puternic<em>statistică informativă</em></span>'; };
+  const chips0 = m => { const L = m.markets.filter(x => okMk(x) && (vAll && !m.vulnerable ? (x.sampleSize ? x.hitHome + x.hitAway >= 6 : x.percentage >= 60) : x.signal)); return L.length ? L.map(x => { const on = draft.some(d => d.matchId === m.matchId && d.type === x.type), can = x.odds > 1; return `<button type="button" class="g-pk" data-mid="${esc(String(m.matchId))}" data-t="${esc(x.type)}" aria-pressed="${on}" ${can ? '' : 'data-off="1" title="Fără cotă Superbet, nu se poate adăuga pe bilet"'}>${on ? '✓ ' : can ? '+ ' : ''}${esc(typeLabel(x.type))}${x.odds ? ` @${x.odds.toFixed(2)}` : ''}<em>${x.sampleSize ? `${x.hitHome}/${x.sampleSize} · ${x.hitAway}/${x.sampleSize}` : x.percentage + '%'}</em></button>`; }).join('') : '<span>Fără semnal puternic<em>statistică informativă</em></span>'; };
   $('#vul').innerHTML = V.length ? V.map(m => `<div class="g-vm"><div class="g-vm-h"><b>${esc(m.home)} – ${esc(m.away)}</b><span>${hhmm(m.kickoff)} · ${esc(m.league)}${m.noOdds ? ' · fără cote Superbet' : ''}${vAll && !m.vulnerable ? ' · nevulnerabil' : ''}</span></div>
     <div class="g-sg">${chips(m)}</div>
     <div class="g-lf"><div><b>${esc(m.home)}, ultimele 5</b>${m.last5.home.map(x => `<p>${x.home ? 'acasă' : 'depl.'} vs ${esc(x.opp)} · ${sc(x)}</p>`).join('')}</div>
@@ -195,7 +196,8 @@ function renderVul() {
 // ---- biletul în lucru: apeși pe o piață din analiza meciului ca să o adaugi ----
 // piețe 5/5 la ambele echipe (fără cele deja incluse de o piață mai strictă: ex. Peste 2.5 include Peste 1.5, 1 include 1X) -> un singur Bet Builder
 const IMPL = { over_2_5_ft: ['over_1_5_ft', 'gg_or_o25'], first_half_over_1_5: ['first_half_over_0_5'], btts_yes: ['gg_or_o25'], gg_and_o25: ['btts_yes', 'over_2_5_ft', 'over_1_5_ft', 'gg_or_o25'], win_home: ['dc_1x', 'dc_12'], win_away: ['dc_x2', 'dc_12'], under_2_5_ft: ['under_3_5_ft'] };
-function all5(m) { const f = m.markets.filter(x => x.sampleSize && x.hitHome === x.sampleSize && x.hitAway === x.sampleSize); const drop = new Set(f.flatMap(x => IMPL[x.type] || [])); return f.filter(x => !drop.has(x.type)); }
+const okMk = x => types.has(x.type) && (!(x.odds > 1) || ((!minO || x.odds >= +minO) && (!maxO || x.odds <= +maxO)));
+function all5(m) { const f = m.markets.filter(x => okMk(x) && x.sampleSize && x.hitHome === x.sampleSize && x.hitAway === x.sampleSize); const drop = new Set(f.flatMap(x => IMPL[x.type] || [])); return f.filter(x => !drop.has(x.type)); }
 let draft = LS.get('gen_draft', []); let draftOpen = false;
 const saveDraft = () => LS.set('gen_draft', draft);
 function renderDraft() {
