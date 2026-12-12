@@ -855,7 +855,7 @@ async function getMatch(id, sport) {
       // before the first goal Superbet sends no score at all: a started match without a score is 0-0
       const started = j.match_state >= 1, num = v => (v == null || v === '' ? null : Number(v));
       const sh = sc ? num(sc.team1) : null, sa = sc ? num(sc.team2) : null;
-      m = { t: Date.now(), state: ET ? 2 : j.match_state, ft90: ET, h: sh != null ? sh : (started ? 0 : null), a: sa != null ? sa : (started ? 0 : null), min, corners: statOf(j, 'corner_kicks'), yellow: statOf(j, 'yellow_cards') };
+      m = { t: Date.now(), state: ET ? 2 : j.match_state, ft90: ET, h: sh != null ? sh : (started ? 0 : null), a: sa != null ? sa : (started ? 0 : null), min, corners: statOf(j, 'corner_kicks'), yellow: statOf(j, 'yellow_cards'), ht: (() => { const hp = (j.scores || []).find(x => x.type === 1); return hp && hp.team1 != null ? [num(hp.team1) || 0, num(hp.team2) || 0] : null; })() };
     } else {
       const j = await (await fetch(OFFER + id + '&includeOnly=fixture,inPlayStats,inPlayStatsMetadata', { cache: 'no-store' })).json();
       const e = j.events && j.events[0]; if (!e) return c || null;
@@ -878,6 +878,11 @@ function judge(sel, meci, m, inBB) {
   let x;
   if (s === '1') return done(H > A); if (s === 'x') return done(H === A); if (s === '2') return done(A > H);
   if (s === '1x') return done(H >= A); if (s === 'x2') return done(A >= H); if (s === '12') return done(H !== A);
+  if (s === 'gg sau 3+ goluri') { const w = (H > 0 && A > 0) || T >= 3; return done(w, w); }   // odată adevărat nu se mai schimbă
+  if (s === 'gg & 3+ goluri') { const w = H > 0 && A > 0 && T >= 3; return done(w, w); }
+  if ((x = s.match(/^peste (\d+(?:\.\d)?) goluri la pauza$/))) { const L = +x[1];   // doar prima repriză: scorul la pauză, sau scorul curent cât timp e prima repriză
+    if (m.ht) return m.ht[0] + m.ht[1] > L ? 'won' : 'lost'; if (m.state === 1 && m.min != null && m.min <= 45) return done(T > L, T > L); return null; }
+  if (/^victorie (gazda|oaspeti)\b/.test(s)) return done(/gazda/.test(s) ? H > A : A > H);
   if (s === 'gg') return done(H > 0 && A > 0, H > 0 && A > 0); if (s === 'ng') return done(!(H > 0 && A > 0), false, H > 0 && A > 0);
   if ((x = s.match(/^(.+?) handicap ([+-]?\d+(?:\.\d)?)$/))) {   // handicap 3 căi: egalitate după handicap = pierdut
     const [hn, an] = (meci || '').split(' – ').map(t => nrm(t)), t = x[1], w = y => y.split(/\s+/).filter(z => z.length > 2);
