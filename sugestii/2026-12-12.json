@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-12",
+ "salvat": "2026-12-12T10:24:27.589Z",
+ "n": 54,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14995686,
+    "meci": "Maritimo – Rio Ave",
+    "when": "2026-12-12T18:00:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.39,
+    "p": 0.743,
+    "why": "Maritimo dă 1 și primește 2,2 goluri pe meci; Rio Ave dă 0,8 și primește 2."
+   },
+   {
+    "id": 14980469,
+    "meci": "Cagliari – Venezia",
+    "when": "2026-12-12T14:00:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.35,
+    "p": 0.734,
+    "why": "Cagliari dă 0,8 și primește 1,5 goluri pe meci; Venezia dă 0,7 și primește 1,9."
+   },
+   {
+    "id": 14980441,
+    "meci": "Borussia Monchengladbach – Eintracht Frankfurt",
+    "when": "2026-12-12T17:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.37,
+    "p": 0.722,
+    "why": "Borussia Monchengladbach dă 1,3 și primește 2,7 goluri pe meci; Eintracht Frankfurt dă 1,7 și primește 1,9."
+   },
+   {
+    "id": 14980510,
+    "meci": "Portsmouth – Birmingham City",
+    "when": "2026-12-12T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.36,
+    "p": 0.718,
+    "why": "Portsmouth dă 1,1 și primește 1,1 goluri pe meci; Birmingham City dă 1,8 și primește 1,2."
+   },
+   {
+    "id": 14980443,
+    "meci": "FC Koln – RB Leipzig",
+    "when": "2026-12-12T14:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.36,
+    "p": 0.702,
+    "why": "FC Koln dă 1,3 și primește 1,4 goluri pe meci; RB Leipzig dă 2,9 și primește 1,6."
+   }
+  ],
+  "gg": [
+   {
+    "id": 14980441,
+    "meci": "Borussia Monchengladbach – Eintracht Frankfurt",
+    "when": "2026-12-12T17:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.35,
+    "p": 0.717,
+    "why": "Borussia Monchengladbach marchează 1,3 și primește 2,7 pe meci; Eintracht Frankfurt marchează 1,7 și primește 1,9."
+   },
+   {
+    "id": 14980443,
+    "meci": "FC Koln – RB Leipzig",
+    "when": "2026-12-12T14:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.37,
+    "p": 0.695,
+    "why": "FC Koln marchează 1,3 și primește 1,4 pe meci; RB Leipzig marchează 2,9 și primește 1,6."
+   },
+   {
+    "id": 14980528,
+    "meci": "St. Gallen – Vaduz",
+    "when": "2026-12-12T17:00:00.000Z",
+    "liga": "Super League (Elveția)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.43,
+    "p": 0.686,
+    "why": "St. Gallen marchează 1,8 și primește 1,7 pe meci; Vaduz marchează 1,8 și primește 2,1."
+   },
+   {
+    "id": 14995761,
+    "meci": "Betis – Racing Santander",
+    "when": "2026-12-12T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.4,
+    "p": 0.678,
+    "why": "Betis marchează 1,8 și primește 1,5 pe meci; Racing Santander marchează 1,6 și primește 2,3."
+   },
+   {
+    "id": 14980508,
+    "meci": "Cardiff City – Southampton",
+    "when": "2026-12-12T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "GG (ambele marchează)",
+    "od": 1.35,
+    "p": 0.677,
+    "why": "Cardiff City marchează 1,6 și primește 2 pe meci; Southampton marchează 1,8 și primește 1,1."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 14980470,
+    "meci": "Como – Bologna",
+    "when": "2026-12-12T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.36,
+    "p": 0.795,
+    "why": "Media cornerelor: Como 6,6, Bologna 5,1, adică 11,7 pe meci."
+   },
+   {
+    "id": 14980541,
+    "meci": "PSG – Paris FC",
+    "when": "2026-12-12T16:15:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.39,
+    "p": 0.742,
+    "why": "Media cornerelor: PSG 6, Paris FC 4,3, adică 10,3 pe meci."
+   },
+   {
+    "id": 14980530,
+    "meci": "Heerenveen – Go Ahead Eagles",
+    "when": "2026-12-12T17:45:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.35,
+    "p": 0.742,
+    "why": "Media cornerelor: Heerenveen 5,1, Go Ahead Eagles 6,1, adică 11,2 pe meci."
+   },
+   {
+    "id": 14980503,
+    "meci": "Manchester City – Chelsea",
+    "when": "2026-12-12T17:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.4,
+    "p": 0.738,
+    "why": "Media cornerelor: Manchester City 5,8, Chelsea 5,6, adică 11,4 pe meci."
+   },
+   {
+    "id": 14980534,
+    "meci": "SK Beveren – Cercle Brugge",
+    "when": "2026-12-12T19:45:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.44,
+    "p": 0.736,
+    "why": "Media cornerelor: SK Beveren 5,8, Cercle Brugge 5,8, adică 11,6 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 14980437,
+    "meci": "Borussia Dortmund – Augsburg",
+    "when": "2026-12-12T14:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.37,
+    "p": 0.726,
+    "why": "Borussia Dortmund dă 1,6 și primește 0,8 goluri pe meci; Augsburg dă 2,4 și primește 1,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14980508,
+    "meci": "Cardiff City – Southampton",
+    "when": "2026-12-12T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.36,
+    "p": 0.724,
+    "why": "Cardiff City dă 1,6 și primește 2 goluri pe meci; Southampton dă 1,8 și primește 1,1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14995711,
+    "meci": "Eyupspor – Galatasaray",
+    "when": "2026-12-12T16:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.37,
+    "p": 0.714,
+    "why": "Eyupspor dă 0,3 și primește 2,6 goluri pe meci; Galatasaray dă 2,4 și primește 1,4. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14980470,
+    "meci": "Como – Bologna",
+    "when": "2026-12-12T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.42,
+    "p": 0.706,
+    "why": "Como dă 1,6 și primește 0,9 goluri pe meci; Bologna dă 1,3 și primește 1,1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14980499,
+    "meci": "Fulham – Brentford",
+    "when": "2026-12-12T15:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.4,
+    "p": 0.697,
+    "why": "Fulham dă 1,1 și primește 1,3 goluri pe meci; Brentford dă 1,9 și primește 0,9. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
