@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-13",
+ "salvat": "2026-12-13T09:39:29.716Z",
+ "n": 55,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14995680,
+    "meci": "Casa Pia – CD Nacional",
+    "when": "2026-12-13T15:30:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.39,
+    "p": 0.722,
+    "why": "Casa Pia dă 0,7 și primește 1,8 goluri pe meci; CD Nacional dă 1 și primește 1,8."
+   },
+   {
+    "id": 14995688,
+    "meci": "Moreirense – Famalicao",
+    "when": "2026-12-13T15:30:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.41,
+    "p": 0.721,
+    "why": "Moreirense dă 1,2 și primește 1,8 goluri pe meci; Famalicao dă 1,4 și primește 1,5."
+   },
+   {
+    "id": 14995700,
+    "meci": "Groningen – Feyenoord Rotterdam",
+    "when": "2026-12-13T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.44,
+    "p": 0.719,
+    "why": "Groningen dă 2,1 și primește 2,2 goluri pe meci; Feyenoord Rotterdam dă 2,6 și primește 1,5."
+   },
+   {
+    "id": 14980444,
+    "meci": "Werder Bremen – Bayer Leverkusen",
+    "when": "2026-12-13T18:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.38,
+    "p": 0.711,
+    "why": "Werder Bremen dă 2,1 și primește 1,7 goluri pe meci; Bayer Leverkusen dă 2,4 și primește 1,6."
+   },
+   {
+    "id": 14980504,
+    "meci": "Sunderland – Nottingham Forest",
+    "when": "2026-12-13T14:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.47,
+    "p": 0.685,
+    "why": "Sunderland dă 0,7 și primește 1,5 goluri pe meci; Nottingham Forest dă 0,9 și primește 1,3."
+   }
+  ],
+  "gg": [
+   {
+    "id": 14995700,
+    "meci": "Groningen – Feyenoord Rotterdam",
+    "when": "2026-12-13T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.4,
+    "p": 0.716,
+    "why": "Groningen marchează 2,1 și primește 2,2 pe meci; Feyenoord Rotterdam marchează 2,6 și primește 1,5."
+   },
+   {
+    "id": 14995722,
+    "meci": "Lugano – Thun",
+    "when": "2026-12-13T15:30:00.000Z",
+    "liga": "Super League (Elveția)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.4,
+    "p": 0.71,
+    "why": "Lugano marchează 2,6 și primește 1,2 pe meci; Thun marchează 2,1 și primește 2,7."
+   },
+   {
+    "id": 14980444,
+    "meci": "Werder Bremen – Bayer Leverkusen",
+    "when": "2026-12-13T18:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.38,
+    "p": 0.706,
+    "why": "Werder Bremen marchează 2,1 și primește 1,7 pe meci; Bayer Leverkusen marchează 2,4 și primește 1,6."
+   },
+   {
+    "id": 14980498,
+    "meci": "Crystal Palace – Manchester United",
+    "when": "2026-12-13T19:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.46,
+    "p": 0.681,
+    "why": "Crystal Palace marchează 1,3 și primește 2,5 pe meci; Manchester United marchează 1,3 și primește 2,1."
+   },
+   {
+    "id": 14995701,
+    "meci": "Willem II Tilburg – ADO Den Haag",
+    "when": "2026-12-13T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.54,
+    "p": 0.665,
+    "why": "Willem II Tilburg marchează 0,9 și primește 2,9 pe meci; ADO Den Haag marchează 1,4 și primește 2,3."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 14980439,
+    "meci": "Hoffenheim – Bayern Munchen",
+    "when": "2026-12-13T16:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.36,
+    "p": 0.814,
+    "why": "Media cornerelor: Hoffenheim 6,1, Bayern Munchen 7,8, adică 13,9 pe meci."
+   },
+   {
+    "id": 14995724,
+    "meci": "AZ Alkmaar – NEC Nijmegen",
+    "when": "2026-12-13T15:45:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.42,
+    "p": 0.793,
+    "why": "Media cornerelor: AZ Alkmaar 7,4, NEC Nijmegen 6,1, adică 13,5 pe meci."
+   },
+   {
+    "id": 14995726,
+    "meci": "Bodo/Glimt – Sarpsborg 08",
+    "when": "2026-12-13T16:00:00.000Z",
+    "liga": "Eliteserien",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.37,
+    "p": 0.768,
+    "why": "Media cornerelor: Bodo/Glimt 7,3, Sarpsborg 08 5,9, adică 13,2 pe meci."
+   },
+   {
+    "id": 16158336,
+    "meci": "Hearts – Motherwell",
+    "when": "2026-12-13T15:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.37,
+    "p": 0.756,
+    "why": "Media cornerelor: Hearts 6,3, Motherwell 5,4, adică 11,7 pe meci."
+   },
+   {
+    "id": 14980444,
+    "meci": "Werder Bremen – Bayer Leverkusen",
+    "when": "2026-12-13T18:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.43,
+    "p": 0.746,
+    "why": "Media cornerelor: Werder Bremen 4,1, Bayer Leverkusen 7,7, adică 11,8 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 14995728,
+    "meci": "Brann – Aalesund",
+    "when": "2026-12-13T16:00:00.000Z",
+    "liga": "Eliteserien",
+    "sel": "Sub 5.5 goluri",
+    "od": 1.37,
+    "p": 0.741,
+    "why": "Brann dă 1,9 și primește 1,7 goluri pe meci; Aalesund dă 1,8 și primește 2,4. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14995771,
+    "meci": "Real Madrid – Osasuna",
+    "when": "2026-12-13T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.5,
+    "p": 0.711,
+    "why": "Real Madrid dă 2,4 și primește 0,9 goluri pe meci; Osasuna dă 1,1 și primește 1,6. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14980481,
+    "meci": "Rapid Bucuresti – UTA Arad",
+    "when": "2026-12-13T18:30:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.36,
+    "p": 0.701,
+    "why": "Rapid Bucuresti dă 1,8 și primește 0,8 goluri pe meci; UTA Arad dă 1,1 și primește 1,5. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14995734,
+    "meci": "Sandefjord – Valerenga",
+    "when": "2026-12-13T16:00:00.000Z",
+    "liga": "Eliteserien",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.46,
+    "p": 0.7,
+    "why": "Sandefjord dă 1,3 și primește 1,6 goluri pe meci; Valerenga dă 1,7 și primește 2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15755324,
+    "meci": "RB Salzburg – Wolfsberger AC",
+    "when": "2026-12-13T13:30:00.000Z",
+    "liga": "Bundesliga (Austria)",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.44,
+    "p": 0.7,
+    "why": "RB Salzburg dă 2,7 și primește 0,8 goluri pe meci; Wolfsberger AC dă 1 și primește 2,2. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
