@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-14",
+ "salvat": "2026-12-14T09:58:53.878Z",
+ "n": 7,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 14995766,
+    "meci": "Espanyol – Celta Vigo",
+    "when": "2026-12-14T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.37,
+    "p": 0.673,
+    "why": "Espanyol dă 1,1 și primește 1,1 goluri pe meci; Celta Vigo dă 0,9 și primește 1,2."
+   },
+   {
+    "id": 14995691,
+    "meci": "Benfica – Braga",
+    "when": "2026-12-14T20:15:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.47,
+    "p": 0.609,
+    "why": "Benfica dă 2,9 și primește 0,8 goluri pe meci; Braga dă 1,3 și primește 1,1."
+   },
+   {
+    "id": 14995710,
+    "meci": "Gaziantep – Besiktas",
+    "when": "2026-12-14T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.52,
+    "p": 0.607,
+    "why": "Gaziantep dă 0,7 și primește 1,7 goluri pe meci; Besiktas dă 2,4 și primește 1,2."
+   },
+   {
+    "id": 14980468,
+    "meci": "Atalanta – Genoa",
+    "when": "2026-12-14T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.63,
+    "p": 0.599,
+    "why": "Atalanta dă 1,8 și primește 1,9 goluri pe meci; Genoa dă 1,1 și primește 1,6."
+   },
+   {
+    "id": 14980472,
+    "meci": "Juventus – Monza",
+    "when": "2026-12-14T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.71,
+    "p": 0.583,
+    "why": "Juventus dă 1,6 și primește 1,1 goluri pe meci; Monza dă 1,6 și primește 2,1."
+   }
+  ],
+  "gg": [
+   {
+    "id": 14980468,
+    "meci": "Atalanta – Genoa",
+    "when": "2026-12-14T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "GG (ambele marchează)",
+    "od": 1.59,
+    "p": 0.612,
+    "why": "Atalanta marchează 1,8 și primește 1,9 pe meci; Genoa marchează 1,1 și primește 1,6."
+   },
+   {
+    "id": 14995710,
+    "meci": "Gaziantep – Besiktas",
+    "when": "2026-12-14T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "GG (ambele marchează)",
+    "od": 1.61,
+    "p": 0.587,
+    "why": "Gaziantep marchează 0,7 și primește 1,7 pe meci; Besiktas marchează 2,4 și primește 1,2."
+   },
+   {
+    "id": 14995691,
+    "meci": "Benfica – Braga",
+    "when": "2026-12-14T20:15:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "GG (ambele marchează)",
+    "od": 1.64,
+    "p": 0.569,
+    "why": "Benfica marchează 2,9 și primește 0,8 pe meci; Braga marchează 1,3 și primește 1,1."
+   },
+   {
+    "id": 14980472,
+    "meci": "Juventus – Monza",
+    "when": "2026-12-14T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "GG (ambele marchează)",
+    "od": 1.97,
+    "p": 0.546,
+    "why": "Juventus marchează 1,6 și primește 1,1 pe meci; Monza marchează 1,6 și primește 2,1."
+   },
+   {
+    "id": 14980483,
+    "meci": "Otelul Galati – Petrolul Ploiesti",
+    "when": "2026-12-14T17:30:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.74,
+    "p": 0.533,
+    "why": "Otelul Galati marchează 1,1 și primește 1,6 pe meci; Petrolul Ploiesti marchează 1,2 și primește 1,1."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 14995691,
+    "meci": "Benfica – Braga",
+    "when": "2026-12-14T20:15:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.54,
+    "p": 0.756,
+    "why": "Media cornerelor: Benfica 7,4, Braga 5,6, adică 13 pe meci."
+   },
+   {
+    "id": 14980472,
+    "meci": "Juventus – Monza",
+    "when": "2026-12-14T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.43,
+    "p": 0.746,
+    "why": "Media cornerelor: Juventus 8, Monza 3,8, adică 11,8 pe meci."
+   },
+   {
+    "id": 15547035,
+    "meci": "Hull City – Tottenham",
+    "when": "2026-12-14T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.46,
+    "p": 0.711,
+    "why": "Media cornerelor: Hull City 4,2, Tottenham 6,9, adică 11,1 pe meci."
+   },
+   {
+    "id": 14995710,
+    "meci": "Gaziantep – Besiktas",
+    "when": "2026-12-14T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.54,
+    "p": 0.686,
+    "why": "Media cornerelor: Gaziantep 4,6, Besiktas 6,3, adică 10,9 pe meci."
+   },
+   {
+    "id": 14980483,
+    "meci": "Otelul Galati – Petrolul Ploiesti",
+    "when": "2026-12-14T17:30:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.37,
+    "p": 0.652,
+    "why": "Media cornerelor: Otelul Galati 4,8, Petrolul Ploiesti 3,7, adică 8,5 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 14980472,
+    "meci": "Juventus – Monza",
+    "when": "2026-12-14T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.44,
+    "p": 0.632,
+    "why": "Juventus dă 1,6 și primește 1,1 goluri pe meci; Monza dă 1,6 și primește 2,1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14980468,
+    "meci": "Atalanta – Genoa",
+    "when": "2026-12-14T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.51,
+    "p": 0.614,
+    "why": "Atalanta dă 1,8 și primește 1,9 goluri pe meci; Genoa dă 1,1 și primește 1,6. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14995710,
+    "meci": "Gaziantep – Besiktas",
+    "when": "2026-12-14T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.62,
+    "p": 0.606,
+    "why": "Gaziantep dă 0,7 și primește 1,7 goluri pe meci; Besiktas dă 2,4 și primește 1,2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14995691,
+    "meci": "Benfica – Braga",
+    "when": "2026-12-14T20:15:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.68,
+    "p": 0.604,
+    "why": "Benfica dă 2,9 și primește 0,8 goluri pe meci; Braga dă 1,3 și primește 1,1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 14995766,
+    "meci": "Espanyol – Celta Vigo",
+    "when": "2026-12-14T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Sub 2.5 goluri",
+    "od": 1.69,
+    "p": 0.584,
+    "why": "Espanyol dă 1,1 și primește 1,1 goluri pe meci; Celta Vigo dă 0,9 și primește 1,2. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
