@@ -6263,10 +6263,10 @@
   "tip": "Challenge 1.40",
   "cota": 1.38,
   "sansa": 0.74,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "9901-KWWU72",
   "selectii": "22:00 Universitatea Craiova – FC Copenhaga: 1X (1.38)",
-  "rezultat": "",
+  "rezultat": "Universitatea Craiova–FC Copenhaga 0-3",
   "motive": [
    "Universitatea Craiova – FC Copenhaga: piață 0.68, formă 0.8, H2H n/a → p 0.74; absențe neverificate."
   ],
@@ -6283,10 +6283,10 @@
   "tip": "Cotă 2",
   "cota": 1.93,
   "sansa": 0.5057,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "",
   "selectii": "22:00 Gent – Brann: Brann peste 0.5 goluri (1.34) · 22:00 Ajax Amsterdam – Getafe: Ajax Amsterdam câștigă (1.44)",
-  "rezultat": "",
+  "rezultat": "Gent–Brann 2-0 · Ajax Amsterdam–Getafe 1-2",
   "motive": [
    "Gent – Brann: piață 0.695, formă 0.8, H2H n/a → p 0.747; absențe neverificate.",
    "Ajax Amsterdam – Getafe: piață 0.654, formă 0.7, H2H n/a → p 0.677; absențe ambele tabere (Ajax: ter Stegen, Dolberg, Mokio; Getafe: 6 absenți)."
@@ -6303,10 +6303,10 @@
   "tip": "Cotă 5",
   "cota": 4.57,
   "sansa": 0.214,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "990E-KKFCTB",
   "selectii": "22:00 Lugano – Sint-Truiden: 1X (1.35) · 22:00 CSKA Sofia FC – Thun: Peste 2.5 (1.54) · 22:00 Twente – Kairat Almaty: Peste 8.5 cornere (1.56) · 22:00 Panathinaikos – Brighton: Panathinaikos peste 0.5 goluri (1.41)",
-  "rezultat": "",
+  "rezultat": "Lugano–Sint-Truiden 2-0 · CSKA Sofia FC–Thun 4-1 · Twente–Kairat Almaty 1-0 (7 cornere) · Panathinaikos–Brighton 1-1",
   "motive": [
    "Lugano – Sint-Truiden: piață 0.701, formă 0.75, H2H n/a → p 0.726; absențe neverificate.",
    "CSKA Sofia FC – Thun: piață 0.616, formă 0.75, H2H n/a → p 0.683; absențe neverificate.",
@@ -6327,10 +6327,10 @@
   "tip": "Cotă 10",
   "cota": 9.36,
   "sansa": 0.0959,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "991L-WLZH44",
   "selectii": "22:00 Universitatea Craiova – FC Copenhaga: 1X (1.38) · 22:00 Lugano – Sint-Truiden: GG (1.44) · 22:00 Ajax Amsterdam – Getafe: Ajax Amsterdam câștigă (1.44) · 22:00 Kauno Zalgiris – Freiburg: Freiburg peste 1.5 goluri (1.38) · 22:00 Pafos – Hearts: Peste 2.5 (1.56) · 22:00 Inter Escaldes – AGF Aarhus: Inter Escaldes peste 0.5 goluri (1.52)",
-  "rezultat": "",
+  "rezultat": "Universitatea Craiova–FC Copenhaga 0-3 · Lugano–Sint-Truiden 2-0 · Ajax Amsterdam–Getafe 1-2 · Kauno Zalgiris–Freiburg 0-3 · Pafos–Hearts 0-2 · Inter Escaldes–AGF Aarhus 0-0",
   "motive": [
    "Universitatea Craiova – FC Copenhaga: piață 0.68, formă 0.8, H2H n/a → p 0.74; absențe neverificate.",
    "Lugano – Sint-Truiden: piață 0.652, formă 0.75, H2H n/a → p 0.701; absențe neverificate.",
