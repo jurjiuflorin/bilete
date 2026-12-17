@@ -1,4 +1,3 @@
-evenimente 1244 meciuri azi 0
-nicio sugestie (feed indisponibil?)
-exista deja candidati/2026-12-16.json
+prea devreme pentru lista zilei 4
+prea devreme 4
 index 47 zile
