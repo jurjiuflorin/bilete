@@ -1,61 +1,199 @@
 {
- "data": "2026-12-15",
- "actualizat": "2026-12-15T06:18:02Z",
+ "data": "2026-12-17",
+ "actualizat": "2026-12-17T06:18:59Z",
  "meciuri": [
   {
-   "data": "2026-12-15",
-   "ora": "20:00",
-   "liga": "Copa del Rey",
-   "gazde": "Europa",
-   "oaspeti": "Malaga",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-15",
-   "ora": "20:00",
-   "liga": "Copa del Rey",
-   "gazde": "Zamora",
-   "oaspeti": "Real Betis",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "ora": "22:00",
-   "liga": "Copa del Rey",
-   "gazde": "Antequera",
-   "oaspeti": "Villarreal",
+   "liga": "Carabao Cup",
+   "gazde": "Fleetwood",
+   "oaspeti": "Everton",
+   "absenti_gazde": [
+    "Johnson (accidentat)",
+    "Thompson-Sommers (accidentat)",
+    "Andrew (incert, accidentat)"
+   ],
+   "absenti_oaspeti": [
+    "Norgaard (mijlocaș) – accidentat la tendonul lui Ahile"
+   ],
+   "nota": "Sferturi de finală"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Ajax",
+   "oaspeti": "Getafe",
+   "forma_gazde": "EVVIV",
+   "forma_oaspeti": "EIIVI",
+   "absenti_gazde": [
+    "ter Stegen (portar) – accidentat",
+    "Dolberg (atacant) – ligamente încrucișate",
+    "Mokio (mijlocaș) – picior fracturat",
+    "Wijndal (fundaș) – indisponibil",
+    "Henrique (fundaș) – incert, coapsă"
+   ],
+   "absenti_oaspeti": [
+    "Abqar (fundaș) – accidentare musculară",
+    "Carvajal (fundaș) – accidentare musculară",
+    "Femenia (fundaș) – inghinal",
+    "Uche (mijlocaș) – genunchi",
+    "Juanmi (atacant) – genunchi",
+    "Mangala (mijlocaș) – accidentare musculară"
+   ],
+   "marcatori_gazde": "Arokodare 3, Klaassen 2, Marcos Leonardo 2, Bounida 2",
+   "marcatori_oaspeti": "Terrats 2",
+   "nota": "Etapa 6 Conference League: Ajax loc 10 (9 p), Getafe loc 25 (4 p)"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Panathinaikos",
+   "oaspeti": "Brighton",
+   "forma_gazde": "IVVIV",
+   "forma_oaspeti": "IEEEV",
+   "loc_gazde": 1,
+   "loc_oaspeti": 3,
+   "absenti_gazde": [
+    "Andino (atacant) – accidentat, probabil ratează restul sezonului"
+   ],
+   "absenti_oaspeti": [
+    "Mitoma (atacant) – accidentat",
+    "Ferguson (atacant) – gleznă",
+    "Yalcouye (mijlocaș) – genunchi",
+    "Dunk (fundaș, căpitan) – incert, șold"
+   ],
+   "marcatori_gazde": "Dessers 6 (Europa)",
+   "marcatori_oaspeti": "Osman 3 (Conference League)",
+   "nota": "Wieffer și Minteh (Brighton) nu sunt înscriși în competiție. Poziții: Conference League Panathinaikos 11, Brighton 5; Brighton loc 3 în Premier League."
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "U Craiova",
+   "oaspeti": "FC Copenhaga",
+   "nota": "Absențe neverificate. Craiova loc 8 în Conference League (10 p), Copenhaga loc 15 (8 p); Copenhaga eliminată din Cupa Danemarcei cu 0-5 la general."
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Atalanta",
+   "oaspeti": "Mjallby",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "ora": "22:00",
-   "liga": "Copa del Rey",
-   "gazde": "Cartagena",
-   "oaspeti": "Sevilla",
+   "liga": "Conference League",
+   "gazde": "Escaldes",
+   "oaspeti": "AGF",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "ora": "22:00",
-   "liga": "Copa del Rey",
-   "gazde": "Zaragoza",
-   "oaspeti": "Barcelona",
+   "liga": "Conference League",
+   "gazde": "CSKA Sofia",
+   "oaspeti": "Thun",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "ora": "22:00",
-   "liga": "Coppa Italia",
-   "gazde": "Bologna",
-   "oaspeti": "Palermo",
+   "liga": "Conference League",
+   "gazde": "Steaua Rosie",
+   "oaspeti": "Trabzonspor",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-15",
+   "data": "2026-12-17",
    "ora": "22:00",
-   "liga": "EFL Cup",
-   "gazde": "Manchester City",
-   "oaspeti": "Bradford City",
+   "liga": "Conference League",
+   "gazde": "Midtjylland",
+   "oaspeti": "Hajduk Split",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Nordsjaelland",
+   "oaspeti": "KuPS",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Twente",
+   "oaspeti": "Kairat Almaty",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Jablonec",
+   "oaspeti": "Iberia 1999",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Borac Banja Luka",
+   "oaspeti": "Riga",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Gent",
+   "oaspeti": "Brann",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Kauno Zalgiris",
+   "oaspeti": "Freiburg",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Lugano",
+   "oaspeti": "Sint-Truiden",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Monaco",
+   "oaspeti": "Lincoln Red Imps",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Pafos",
+   "oaspeti": "Hearts",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-17",
+   "ora": "22:00",
+   "liga": "Conference League",
+   "gazde": "Braga",
+   "oaspeti": "Egnatia",
    "nota": "Absențe neverificate"
   }
  ]
