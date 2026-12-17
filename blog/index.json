@@ -1,5 +1,316 @@
 [
  {
+  "id": "2026-12-17-rezumat",
+  "data": "2026-12-17",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 17 decembrie: 0 câștigate, 4 pierdute",
+  "intro": "Challenge 1.40 pierdut · Cotă 2 pierdut · Cotă 5 pierdut · Cotă 10 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Challenge 1.40: Universitatea Craiova – FC Copenhaga Universitatea Craiova–FC Copenhaga 0-3 (1X)",
+     "Cotă 2: Gent – Brann Gent–Brann 2-0 (Brann peste 0.5 goluri); Ajax Amsterdam – Getafe Ajax Amsterdam–Getafe 1-2 (Ajax Amsterdam câștigă)",
+     "Cotă 5: Lugano – Sint-Truiden Lugano–Sint-Truiden 2-0 (1X); CSKA Sofia FC – Thun CSKA Sofia FC–Thun 4-1 (Peste 2.5); Twente – Kairat Almaty Twente–Kairat Almaty 1-0 (Peste 8.5 cornere); Panathinaikos – Brighton Panathinaikos–Brighton 1-1 (Panathinaikos peste 0.5 goluri)",
+     "Cotă 10: Universitatea Craiova – FC Copenhaga Universitatea Craiova–FC Copenhaga 0-3 (1X); Lugano – Sint-Truiden Lugano–Sint-Truiden 2-0 (GG); Ajax Amsterdam – Getafe Ajax Amsterdam–Getafe 1-2 (Ajax Amsterdam câștigă); Kauno Zalgiris – Freiburg Kauno Zalgiris–Freiburg 0-3 (Freiburg peste 1.5 goluri); Pafos – Hearts Pafos–Hearts 0-2 (Peste 2.5); Inter Escaldes – AGF Aarhus Inter Escaldes–AGF Aarhus 0-0 (Inter Escaldes peste 0.5 goluri)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 13."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "1 bilete câștigate din 19 validate (5%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.38,
+    "sansa": 74,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Universitatea Craiova – FC Copenhaga",
+      "liga": "Conference League",
+      "selectie": "1X",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Universitatea Craiova dă 2,1 și primește 0,9 goluri pe meci; FC Copenhaga dă 0,8 și primește 1,6.",
+       "Diferența de goluri pe meci: Universitatea Craiova 1,2, FC Copenhaga -0,8.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Universitatea Craiova – FC Copenhaga: piață 0.68, formă 0.8, H2H n/a → p 0.74; absențe neverificate."
+      ],
+      "p": 74,
+      "pm": 68,
+      "pf": 80,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Universitatea Craiova–FC Copenhaga 0-3"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.93,
+    "sansa": 50.6,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Gent – Brann",
+      "liga": "Conference League",
+      "selectie": "Brann peste 0.5 goluri",
+      "cota": 1.34,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Gent dă 1,2 și primește 1,3 goluri pe meci; Brann dă 1,8 și primește 1,7.",
+       "Brann marchează 1,8 pe meci, iar Gent primește 1,3.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Gent – Brann: piață 0.695, formă 0.8, H2H n/a → p 0.747; absențe neverificate."
+      ],
+      "p": 75,
+      "pm": 70,
+      "pf": 80,
+      "ph": null,
+      "val": 0,
+      "rezultat": "Gent–Brann 2-0"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Ajax Amsterdam – Getafe",
+      "liga": "Conference League",
+      "selectie": "Ajax Amsterdam câștigă",
+      "cota": 1.44,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Ajax Amsterdam dă 2,8 și primește 0,9 goluri pe meci; Getafe dă 0,7 și primește 1,5.",
+       "Diferența de goluri pe meci: Ajax Amsterdam 1,9, Getafe -0,8.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Ajax Amsterdam – Getafe: piață 0.654, formă 0.7, H2H n/a → p 0.677; absențe ambele tabere (Ajax: ter Stegen, Dolberg, Mokio; Getafe: 6 absenți)."
+      ],
+      "p": 68,
+      "pm": 65,
+      "pf": 70,
+      "ph": null,
+      "val": -2,
+      "rezultat": "Ajax Amsterdam–Getafe 1-2"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.57,
+    "sansa": 21.4,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Lugano – Sint-Truiden",
+      "liga": "Conference League",
+      "selectie": "1X",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lugano dă 1,5 și primește 1,5 goluri pe meci; Sint-Truiden dă 2,0 și primește 1,6.",
+       "Diferența de goluri pe meci: Lugano 0,0, Sint-Truiden 0,4.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Lugano – Sint-Truiden: piață 0.701, formă 0.75, H2H n/a → p 0.726; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 70,
+      "pf": 75,
+      "ph": null,
+      "val": -1,
+      "rezultat": "Lugano–Sint-Truiden 2-0"
+     },
+     {
+      "ora": "22:00",
+      "meci": "CSKA Sofia FC – Thun",
+      "liga": "Conference League",
+      "selectie": "Peste 2.5",
+      "cota": 1.54,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): CSKA Sofia FC dă 1,8 și primește 0,9 goluri pe meci; Thun dă 2,3 și primește 2,5.",
+       "Meciurile CSKA Sofia FC au în medie 2,7 goluri, cele ale Thun 4,8.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "CSKA Sofia FC – Thun: piață 0.616, formă 0.75, H2H n/a → p 0.683; absențe neverificate."
+      ],
+      "p": 68,
+      "pm": 62,
+      "pf": 75,
+      "ph": null,
+      "val": 3,
+      "rezultat": "CSKA Sofia FC–Thun 4-1"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Twente – Kairat Almaty",
+      "liga": "Conference League",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.56,
+      "linii": [
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Media cornerelor pe meci: 10,5 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Twente – Kairat Almaty: piață 0.596, formă 0.721, H2H n/a → p 0.658; absențe neverificate."
+      ],
+      "p": 66,
+      "pm": 60,
+      "pf": 72,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Twente–Kairat Almaty 1-0"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Panathinaikos – Brighton",
+      "liga": "Conference League",
+      "selectie": "Panathinaikos peste 0.5 goluri",
+      "cota": 1.41,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Panathinaikos dă 1,9 și primește 1,1 goluri pe meci; Brighton dă 1,2 și primește 0,6.",
+       "Panathinaikos marchează 1,9 pe meci, iar Brighton primește 0,6.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Panathinaikos – Brighton: piață 0.661, formă 0.65, H2H n/a → p 0.656; absențe neverificate."
+      ],
+      "p": 66,
+      "pm": 66,
+      "pf": 65,
+      "ph": null,
+      "val": -5,
+      "rezultat": "Panathinaikos–Brighton 1-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.36,
+    "sansa": 9.6,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Universitatea Craiova – FC Copenhaga",
+      "liga": "Conference League",
+      "selectie": "1X",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Universitatea Craiova dă 2,1 și primește 0,9 goluri pe meci; FC Copenhaga dă 0,8 și primește 1,6.",
+       "Diferența de goluri pe meci: Universitatea Craiova 1,2, FC Copenhaga -0,8.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Universitatea Craiova – FC Copenhaga: piață 0.68, formă 0.8, H2H n/a → p 0.74; absențe neverificate."
+      ],
+      "p": 74,
+      "pm": 68,
+      "pf": 80,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Universitatea Craiova–FC Copenhaga 0-3"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Lugano – Sint-Truiden",
+      "liga": "Conference League",
+      "selectie": "GG",
+      "cota": 1.44,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lugano dă 1,5 și primește 1,5 goluri pe meci; Sint-Truiden dă 2,0 și primește 1,6.",
+       "Ambele echipe marchează doar dacă atacurile (1,5 și 2,0) trec de apărările adverse (1,6 și 1,5).",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Lugano – Sint-Truiden: piață 0.652, formă 0.75, H2H n/a → p 0.701; absențe neverificate."
+      ],
+      "p": 70,
+      "pm": 65,
+      "pf": 75,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Lugano–Sint-Truiden 2-0"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Ajax Amsterdam – Getafe",
+      "liga": "Conference League",
+      "selectie": "Ajax Amsterdam câștigă",
+      "cota": 1.44,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Ajax Amsterdam dă 2,8 și primește 0,9 goluri pe meci; Getafe dă 0,7 și primește 1,5.",
+       "Diferența de goluri pe meci: Ajax Amsterdam 1,9, Getafe -0,8.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Ajax Amsterdam – Getafe: piață 0.654, formă 0.7, H2H n/a → p 0.677; absențe ambele tabere (Ajax: ter Stegen, Dolberg, Mokio; Getafe: 6 absenți)."
+      ],
+      "p": 68,
+      "pm": 65,
+      "pf": 70,
+      "ph": null,
+      "val": -2,
+      "rezultat": "Ajax Amsterdam–Getafe 1-2"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Kauno Zalgiris – Freiburg",
+      "liga": "Conference League",
+      "selectie": "Freiburg peste 1.5 goluri",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Kauno Zalgiris dă 1,1 și primește 2,1 goluri pe meci; Freiburg dă 1,9 și primește 0,8.",
+       "Freiburg marchează 1,9 pe meci, iar Kauno Zalgiris primește 2,1.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Kauno Zalgiris – Freiburg: piață 0.674, formă 0.65, H2H n/a → p 0.662; absențe neverificate."
+      ],
+      "p": 66,
+      "pm": 67,
+      "pf": 65,
+      "ph": null,
+      "val": -6,
+      "rezultat": "Kauno Zalgiris–Freiburg 0-3"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Pafos – Hearts",
+      "liga": "Conference League",
+      "selectie": "Peste 2.5",
+      "cota": 1.56,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Pafos dă 1,9 și primește 1,2 goluri pe meci; Hearts dă 3,0 și primește 1,5.",
+       "Meciurile Pafos au în medie 3,1 goluri, cele ale Hearts 4,5.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Pafos – Hearts: piață 0.608, formă 0.7, H2H n/a → p 0.654; absențe neverificate."
+      ],
+      "p": 65,
+      "pm": 61,
+      "pf": 70,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Pafos–Hearts 0-2"
+     },
+     {
+      "ora": "22:00",
+      "meci": "Inter Escaldes – AGF Aarhus",
+      "liga": "Conference League",
+      "selectie": "Inter Escaldes peste 0.5 goluri",
+      "cota": 1.52,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Inter Escaldes dă 1,4 și primește 1,5 goluri pe meci; AGF Aarhus dă 2,0 și primește 0,8.",
+       "Inter Escaldes marchează 1,4 pe meci, iar AGF Aarhus primește 0,8.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Inter Escaldes – AGF Aarhus: piață 0.612, formă 0.65, H2H n/a → p 0.631; absențe neverificate."
+      ],
+      "p": 63,
+      "pm": 61,
+      "pf": 65,
+      "ph": null,
+      "val": -3,
+      "rezultat": "Inter Escaldes–AGF Aarhus 0-0"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-12-rezumat",
   "data": "2026-12-12",
   "tip": "rezumat",
