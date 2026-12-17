@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-17",
+ "salvat": "2026-12-17T10:24:31.675Z",
+ "n": 18,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 16135062,
+    "meci": "Pafos – Hearts",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.56,
+    "p": 0.672,
+    "why": "Pafos dă 1,9 și primește 1,2 goluri pe meci; Hearts dă 3 și primește 1,5."
+   },
+   {
+    "id": 16034451,
+    "meci": "CSKA Sofia FC – Thun",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.54,
+    "p": 0.672,
+    "why": "CSKA Sofia FC dă 1,8 și primește 0,9 goluri pe meci; Thun dă 2,3 și primește 2,5."
+   },
+   {
+    "id": 16034442,
+    "meci": "Lugano – Sint-Truiden",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.5,
+    "p": 0.64,
+    "why": "Lugano dă 1,5 și primește 1,5 goluri pe meci; Sint-Truiden dă 2 și primește 1,6."
+   },
+   {
+    "id": 16034444,
+    "meci": "Borac Banja Luka – Riga FC",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.57,
+    "p": 0.605,
+    "why": "Borac Banja Luka dă 2 și primește 1,2 goluri pe meci; Riga FC dă 1,1 și primește 1,9."
+   },
+   {
+    "id": 16034412,
+    "meci": "Ajax Amsterdam – Getafe",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.53,
+    "p": 0.597,
+    "why": "Ajax Amsterdam dă 2,8 și primește 0,9 goluri pe meci; Getafe dă 0,7 și primește 1,5."
+   }
+  ],
+  "gg": [
+   {
+    "id": 16135062,
+    "meci": "Pafos – Hearts",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.49,
+    "p": 0.68,
+    "why": "Pafos marchează 1,9 și primește 1,2 pe meci; Hearts marchează 3 și primește 1,5."
+   },
+   {
+    "id": 16034442,
+    "meci": "Lugano – Sint-Truiden",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.44,
+    "p": 0.658,
+    "why": "Lugano marchează 1,5 și primește 1,5 pe meci; Sint-Truiden marchează 2 și primește 1,6."
+   },
+   {
+    "id": 16034451,
+    "meci": "CSKA Sofia FC – Thun",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.56,
+    "p": 0.655,
+    "why": "CSKA Sofia FC marchează 1,8 și primește 0,9 pe meci; Thun marchează 2,3 și primește 2,5."
+   },
+   {
+    "id": 16034449,
+    "meci": "Gent – Brann",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.55,
+    "p": 0.61,
+    "why": "Gent marchează 1,2 și primește 1,3 pe meci; Brann marchează 1,8 și primește 1,7."
+   },
+   {
+    "id": 16034444,
+    "meci": "Borac Banja Luka – Riga FC",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.51,
+    "p": 0.603,
+    "why": "Borac Banja Luka marchează 2 și primește 1,2 pe meci; Riga FC marchează 1,1 și primește 1,9."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 16034450,
+    "meci": "Panathinaikos – Brighton",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.37,
+    "p": 0.834,
+    "why": "Media cornerelor: Panathinaikos 6,7, Brighton 8,1, adică 14,8 pe meci."
+   },
+   {
+    "id": 16034412,
+    "meci": "Ajax Amsterdam – Getafe",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.52,
+    "p": 0.779,
+    "why": "Media cornerelor: Ajax Amsterdam 7,6, Getafe 6,4, adică 14 pe meci."
+   },
+   {
+    "id": 16034449,
+    "meci": "Gent – Brann",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.4,
+    "p": 0.774,
+    "why": "Media cornerelor: Gent 6,3, Brann 6,2, adică 12,5 pe meci."
+   },
+   {
+    "id": 16034444,
+    "meci": "Borac Banja Luka – Riga FC",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.36,
+    "p": 0.769,
+    "why": "Media cornerelor: Borac Banja Luka 4,9, Riga FC 5,9, adică 10,8 pe meci."
+   },
+   {
+    "id": 16034452,
+    "meci": "Braga – Egnatia Rrogozhine",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.39,
+    "p": 0.764,
+    "why": "Media cornerelor: Braga 5,5, Egnatia Rrogozhine 5,4, adică 10,9 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 16034413,
+    "meci": "Monaco – Lincoln Red Imps",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Sub 5.5 goluri",
+    "od": 1.39,
+    "p": 0.787,
+    "why": "Monaco dă 1,8 și primește 1,6 goluri pe meci; Lincoln Red Imps dă 2,1 și primește 0,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15426927,
+    "meci": "Atalanta – Mjallby",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.41,
+    "p": 0.754,
+    "why": "Atalanta dă 2,4 și primește 1,6 goluri pe meci; Mjallby dă 0,7 și primește 0,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 16034443,
+    "meci": "Twente – Kairat Almaty",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.41,
+    "p": 0.738,
+    "why": "Twente dă 2,2 și primește 1,1 goluri pe meci; Kairat Almaty dă 1,3 și primește 1,4. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 16034446,
+    "meci": "Jablonec – Iberia 1999",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.46,
+    "p": 0.728,
+    "why": "Jablonec dă 1 și primește 1,5 goluri pe meci; Iberia 1999 dă 0,9 și primește 1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 16135061,
+    "meci": "Nordsjalland – KuPS",
+    "when": "2026-12-17T20:00:00.000Z",
+    "liga": "Conference League",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.47,
+    "p": 0.716,
+    "why": "Nordsjalland dă 2,3 și primește 1,7 goluri pe meci; KuPS dă 0,7 și primește 1,5. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
