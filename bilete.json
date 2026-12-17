@@ -6256,5 +6256,97 @@
    14995682
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-17-challenge",
+  "data": "2026-12-17",
+  "tip": "Challenge 1.40",
+  "cota": 1.38,
+  "sansa": 0.74,
+  "status": "în așteptare",
+  "cod": "9901-KWWU72",
+  "selectii": "22:00 Universitatea Craiova – FC Copenhaga: 1X (1.38)",
+  "rezultat": "",
+  "motive": [
+   "Universitatea Craiova – FC Copenhaga: piață 0.68, formă 0.8, H2H n/a → p 0.74; absențe neverificate."
+  ],
+  "ids": [
+   16034453
+  ],
+  "sport": "fotbal",
+  "ciclu": 11,
+  "pas": 2
+ },
+ {
+  "id": "2026-12-17-cota2",
+  "data": "2026-12-17",
+  "tip": "Cotă 2",
+  "cota": 1.93,
+  "sansa": 0.5057,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "22:00 Gent – Brann: Brann peste 0.5 goluri (1.34) · 22:00 Ajax Amsterdam – Getafe: Ajax Amsterdam câștigă (1.44)",
+  "rezultat": "",
+  "motive": [
+   "Gent – Brann: piață 0.695, formă 0.8, H2H n/a → p 0.747; absențe neverificate.",
+   "Ajax Amsterdam – Getafe: piață 0.654, formă 0.7, H2H n/a → p 0.677; absențe ambele tabere (Ajax: ter Stegen, Dolberg, Mokio; Getafe: 6 absenți)."
+  ],
+  "ids": [
+   16034449,
+   16034412
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-17-cota5",
+  "data": "2026-12-17",
+  "tip": "Cotă 5",
+  "cota": 4.57,
+  "sansa": 0.214,
+  "status": "în așteptare",
+  "cod": "990E-KKFCTB",
+  "selectii": "22:00 Lugano – Sint-Truiden: 1X (1.35) · 22:00 CSKA Sofia FC – Thun: Peste 2.5 (1.54) · 22:00 Twente – Kairat Almaty: Peste 8.5 cornere (1.56) · 22:00 Panathinaikos – Brighton: Panathinaikos peste 0.5 goluri (1.41)",
+  "rezultat": "",
+  "motive": [
+   "Lugano – Sint-Truiden: piață 0.701, formă 0.75, H2H n/a → p 0.726; absențe neverificate.",
+   "CSKA Sofia FC – Thun: piață 0.616, formă 0.75, H2H n/a → p 0.683; absențe neverificate.",
+   "Twente – Kairat Almaty: piață 0.596, formă 0.721, H2H n/a → p 0.658; absențe neverificate.",
+   "Panathinaikos – Brighton: piață 0.661, formă 0.65, H2H n/a → p 0.656; absențe neverificate."
+  ],
+  "ids": [
+   16034442,
+   16034451,
+   16034443,
+   16034450
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-17-cota10",
+  "data": "2026-12-17",
+  "tip": "Cotă 10",
+  "cota": 9.36,
+  "sansa": 0.0959,
+  "status": "în așteptare",
+  "cod": "991L-WLZH44",
+  "selectii": "22:00 Universitatea Craiova – FC Copenhaga: 1X (1.38) · 22:00 Lugano – Sint-Truiden: GG (1.44) · 22:00 Ajax Amsterdam – Getafe: Ajax Amsterdam câștigă (1.44) · 22:00 Kauno Zalgiris – Freiburg: Freiburg peste 1.5 goluri (1.38) · 22:00 Pafos – Hearts: Peste 2.5 (1.56) · 22:00 Inter Escaldes – AGF Aarhus: Inter Escaldes peste 0.5 goluri (1.52)",
+  "rezultat": "",
+  "motive": [
+   "Universitatea Craiova – FC Copenhaga: piață 0.68, formă 0.8, H2H n/a → p 0.74; absențe neverificate.",
+   "Lugano – Sint-Truiden: piață 0.652, formă 0.75, H2H n/a → p 0.701; absențe neverificate.",
+   "Ajax Amsterdam – Getafe: piață 0.654, formă 0.7, H2H n/a → p 0.677; absențe ambele tabere (Ajax: ter Stegen, Dolberg, Mokio; Getafe: 6 absenți).",
+   "Kauno Zalgiris – Freiburg: piață 0.674, formă 0.65, H2H n/a → p 0.662; absențe neverificate.",
+   "Pafos – Hearts: piață 0.608, formă 0.7, H2H n/a → p 0.654; absențe neverificate.",
+   "Inter Escaldes – AGF Aarhus: piață 0.612, formă 0.65, H2H n/a → p 0.631; absențe neverificate."
+  ],
+  "ids": [
+   16034453,
+   16034442,
+   16034412,
+   16034447,
+   16135062,
+   16034448
+  ],
+  "sport": "fotbal"
  }
 ]
