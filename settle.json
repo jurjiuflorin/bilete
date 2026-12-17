@@ -268,5 +268,25 @@
   "status": "pierdut",
   "rezultat": "Swansea City–Bolton Wanderers 1-2 (17 cornere) · Viking–Feyenoord Rotterdam 3-2 (9 cornere) · Blackburn Rovers–Norwich City 2-2 (7 cornere)",
   "at": "2026-12-08T21:40:12.637Z"
+ },
+ "2026-12-17-challenge": {
+  "status": "pierdut",
+  "rezultat": "Universitatea Craiova–FC Copenhaga 0-3",
+  "at": "2026-12-17T22:59:01.760Z"
+ },
+ "2026-12-17-cota2": {
+  "status": "pierdut",
+  "rezultat": "Gent–Brann 2-0 · Ajax Amsterdam–Getafe 1-2",
+  "at": "2026-12-17T22:59:02.070Z"
+ },
+ "2026-12-17-cota5": {
+  "status": "pierdut",
+  "rezultat": "Lugano–Sint-Truiden 2-0 · CSKA Sofia FC–Thun 4-1 · Twente–Kairat Almaty 1-0 (7 cornere) · Panathinaikos–Brighton 1-1",
+  "at": "2026-12-17T22:59:02.694Z"
+ },
+ "2026-12-17-cota10": {
+  "status": "pierdut",
+  "rezultat": "Universitatea Craiova–FC Copenhaga 0-3 · Lugano–Sint-Truiden 2-0 · Ajax Amsterdam–Getafe 1-2 · Kauno Zalgiris–Freiburg 0-3 · Pafos–Hearts 0-2 · Inter Escaldes–AGF Aarhus 0-0",
+  "at": "2026-12-17T22:59:03.163Z"
  }
 }
