@@ -1,5 +1,311 @@
 [
  {
+  "id": "2026-12-18-rezumat",
+  "data": "2026-12-18",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 18 decembrie: 3 câștigate, 2 pierdute",
+  "intro": "Pariul zilei câștigat · Challenge 1.40 câștigat · Cotă 2 câștigat · Cotă 5 pierdut · Cotă 10 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Cotă 5: Frosinone – Lazio Frosinone–Lazio 2-6 (Peste 9.5 cornere); Farul Constanta – FC Arges Farul Constanta–FC Arges 3-1 (FC Arges peste 0.5 goluri)",
+     "Cotă 10: Frosinone – Lazio Frosinone–Lazio 2-6 (Șansă dublă X2); CFR Cluj – Corvinul Hunedoara CFR Cluj–Corvinul Hunedoara 1-1 (Peste 7.5 cornere); Lecce – Inter Milano Lecce–Inter Milano 1-5 (Peste 8.5 cornere); West Bromwich Albion – Sheffield United West Bromwich Albion–Sheffield United 2-0 (Șansă dublă X2); Farul Constanta – FC Arges Farul Constanta–FC Arges 3-1 (FC Arges peste 0.5 goluri); Bayern Munchen – Werder Bremen Bayern Munchen–Werder Bremen 2-0 (Werder Bremen peste 0.5 goluri)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 10."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "4 bilete câștigate din 22 validate (18%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 2.12,
+    "sansa": 59.9,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Frosinone – Lazio",
+      "liga": "Serie A",
+      "selectie": "Lazio câștigă",
+      "cota": 2.12,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Frosinone dă 2,6 și primește 2,2 goluri pe meci; Lazio dă 2,6 și primește 1,0.",
+       "Diferența de goluri pe meci: Frosinone 0,4, Lazio 1,6.",
+       "Meciuri directe analizate: 5.",
+       "Frosinone – Lazio: piață 0.448, formă 0.55, H2H 1 → p 0.599; absențe neverificate."
+      ],
+      "p": 60,
+      "pm": 45,
+      "pf": 55,
+      "ph": 100,
+      "val": 13,
+      "rezultat": "Frosinone–Lazio 2-6"
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.36,
+    "sansa": 77.9,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Frosinone – Lazio",
+      "liga": "Serie A",
+      "selectie": "Șansă dublă X2",
+      "cota": 1.36,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Frosinone dă 2,6 și primește 2,2 goluri pe meci; Lazio dă 2,6 și primește 1,0.",
+       "Meciuri directe analizate: 5.",
+       "Frosinone – Lazio: piață 0.698, formă 0.75, H2H 1 → p 0.779; absențe neverificate."
+      ],
+      "rezultat": "Frosinone–Lazio 2-6"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.85,
+    "sansa": 56.3,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "West Bromwich Albion – Sheffield United",
+      "liga": "Championship",
+      "selectie": "West Bromwich Albion peste 0.5 goluri",
+      "cota": 1.26,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): West Bromwich Albion dă 1,7 și primește 0,8 goluri pe meci; Sheffield United dă 1,8 și primește 1,0.",
+       "West Bromwich Albion marchează 1,7 pe meci, iar Sheffield United primește 1,0.",
+       "Meciuri directe analizate: 5.",
+       "West Bromwich Albion – Sheffield United: piață 0.738, formă 0.8, H2H 0.8 → p 0.775; absențe neverificate."
+      ],
+      "p": 78,
+      "pm": 74,
+      "pf": 80,
+      "ph": 80,
+      "val": -2,
+      "rezultat": "West Bromwich Albion–Sheffield United 2-0"
+     },
+     {
+      "ora": "20:00",
+      "meci": "CFR Cluj – Corvinul Hunedoara",
+      "liga": "SuperLiga",
+      "selectie": "Șansă dublă X2",
+      "cota": 1.47,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): CFR Cluj dă 1,1 și primește 1,3 goluri pe meci; Corvinul Hunedoara dă 1,4 și primește 0,8.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "CFR Cluj – Corvinul Hunedoara: piață 0.654, formă 0.8, H2H n/a → p 0.727; absențe neverificate."
+      ],
+      "rezultat": "CFR Cluj–Corvinul Hunedoara 1-1"
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.69,
+    "sansa": 21.4,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Frosinone – Lazio",
+      "liga": "Serie A",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.44,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 12,4 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Frosinone – Lazio: piață 0.644, formă 0.791, H2H n/a → p 0.717; absențe neverificate."
+      ],
+      "p": 72,
+      "pm": 64,
+      "pf": 79,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Frosinone–Lazio 2-6"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Lecce – Inter Milano",
+      "liga": "Serie A",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.52,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Lecce – Inter Milano: piață 0.612, formă 0.759, H2H n/a → p 0.686; absențe neverificate."
+      ],
+      "p": 69,
+      "pm": 61,
+      "pf": 76,
+      "ph": null,
+      "val": 3
+     },
+     {
+      "ora": "17:00",
+      "meci": "Farul Constanta – FC Arges",
+      "liga": "SuperLiga",
+      "selectie": "FC Arges peste 0.5 goluri",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Farul Constanta dă 1,6 și primește 1,7 goluri pe meci; FC Arges dă 0,9 și primește 0,8.",
+       "FC Arges marchează 0,9 pe meci, iar Farul Constanta primește 1,7.",
+       "Meciuri directe analizate: 5.",
+       "Farul Constanta – FC Arges: piață 0.653, formă 0.7, H2H 0.6 → p 0.661; absențe neverificate."
+      ],
+      "p": 66,
+      "pm": 65,
+      "pf": 70,
+      "ph": 60,
+      "val": -4,
+      "rezultat": "Farul Constanta–FC Arges 3-1"
+     },
+     {
+      "ora": "21:30",
+      "meci": "Bayern Munchen – Werder Bremen",
+      "liga": "Bundesliga",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.51,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,4 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Bayern Munchen – Werder Bremen: piață 0.616, formă 0.701, H2H n/a → p 0.659; absențe neverificate."
+      ],
+      "p": 66,
+      "pm": 62,
+      "pf": 70,
+      "ph": null,
+      "val": 0
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.31,
+    "sansa": 10.3,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Frosinone – Lazio",
+      "liga": "Serie A",
+      "selectie": "Șansă dublă X2",
+      "cota": 1.36,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Frosinone dă 2,6 și primește 2,2 goluri pe meci; Lazio dă 2,6 și primește 1,0.",
+       "Meciuri directe analizate: 5.",
+       "Frosinone – Lazio: piață 0.698, formă 0.75, H2H 1 → p 0.779; absențe neverificate."
+      ],
+      "rezultat": "Frosinone–Lazio 2-6"
+     },
+     {
+      "ora": "20:00",
+      "meci": "CFR Cluj – Corvinul Hunedoara",
+      "liga": "SuperLiga",
+      "selectie": "Peste 7.5 cornere",
+      "cota": 1.37,
+      "linii": [
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Media cornerelor pe meci: 9,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "CFR Cluj – Corvinul Hunedoara: piață 0.679, formă 0.771, H2H n/a → p 0.725; absențe neverificate."
+      ],
+      "p": 73,
+      "pm": 68,
+      "pf": 77,
+      "ph": null,
+      "val": 0,
+      "rezultat": "CFR Cluj–Corvinul Hunedoara 1-1"
+     },
+     {
+      "ora": "21:45",
+      "meci": "Lecce – Inter Milano",
+      "liga": "Serie A",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.52,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Lecce – Inter Milano: piață 0.612, formă 0.759, H2H n/a → p 0.686; absențe neverificate."
+      ],
+      "p": 69,
+      "pm": 61,
+      "pf": 76,
+      "ph": null,
+      "val": 3,
+      "rezultat": "Lecce–Inter Milano 1-5"
+     },
+     {
+      "ora": "22:00",
+      "meci": "West Bromwich Albion – Sheffield United",
+      "liga": "Championship",
+      "selectie": "Șansă dublă X2",
+      "cota": 1.69,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): West Bromwich Albion dă 1,7 și primește 0,8 goluri pe meci; Sheffield United dă 1,8 și primește 1,0.",
+       "Meciuri directe analizate: 5.",
+       "West Bromwich Albion – Sheffield United: piață 0.56, formă 0.7, H2H 0.8 → p 0.664; absențe neverificate."
+      ],
+      "rezultat": "West Bromwich Albion–Sheffield United 2-0"
+     },
+     {
+      "ora": "17:00",
+      "meci": "Farul Constanta – FC Arges",
+      "liga": "SuperLiga",
+      "selectie": "FC Arges peste 0.5 goluri",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Farul Constanta dă 1,6 și primește 1,7 goluri pe meci; FC Arges dă 0,9 și primește 0,8.",
+       "FC Arges marchează 0,9 pe meci, iar Farul Constanta primește 1,7.",
+       "Meciuri directe analizate: 5.",
+       "Farul Constanta – FC Arges: piață 0.653, formă 0.7, H2H 0.6 → p 0.661; absențe neverificate."
+      ],
+      "p": 66,
+      "pm": 65,
+      "pf": 70,
+      "ph": 60,
+      "val": -4,
+      "rezultat": "Farul Constanta–FC Arges 3-1"
+     },
+     {
+      "ora": "21:30",
+      "meci": "Bayern Munchen – Werder Bremen",
+      "liga": "Bundesliga",
+      "selectie": "Werder Bremen peste 0.5 goluri",
+      "cota": 1.37,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Bayern Munchen dă 1,9 și primește 1,5 goluri pe meci; Werder Bremen dă 1,9 și primește 1,8.",
+       "Werder Bremen marchează 1,9 pe meci, iar Bayern Munchen primește 1,5.",
+       "Meciuri directe analizate: 5.",
+       "Bayern Munchen – Werder Bremen: piață 0.677, formă 0.75, H2H 0.2 → p 0.603; absențe neverificate."
+      ],
+      "p": 60,
+      "pm": 68,
+      "pf": 75,
+      "ph": 20,
+      "val": -13,
+      "rezultat": "Bayern Munchen–Werder Bremen 2-0"
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-17-rezumat",
   "data": "2026-12-17",
   "tip": "rezumat",
