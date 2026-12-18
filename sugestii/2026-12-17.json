@@ -12,7 +12,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.56,
     "p": 0.672,
-    "why": "Pafos dă 1,9 și primește 1,2 goluri pe meci; Hearts dă 3 și primește 1,5."
+    "why": "Pafos dă 1,9 și primește 1,2 goluri pe meci; Hearts dă 3 și primește 1,5.",
+    "rez": "lost",
+    "scor": "0-2"
    },
    {
     "id": 16034451,
@@ -22,7 +24,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.54,
     "p": 0.672,
-    "why": "CSKA Sofia FC dă 1,8 și primește 0,9 goluri pe meci; Thun dă 2,3 și primește 2,5."
+    "why": "CSKA Sofia FC dă 1,8 și primește 0,9 goluri pe meci; Thun dă 2,3 și primește 2,5.",
+    "rez": "won",
+    "scor": "4-1"
    },
    {
     "id": 16034442,
@@ -32,7 +36,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.5,
     "p": 0.64,
-    "why": "Lugano dă 1,5 și primește 1,5 goluri pe meci; Sint-Truiden dă 2 și primește 1,6."
+    "why": "Lugano dă 1,5 și primește 1,5 goluri pe meci; Sint-Truiden dă 2 și primește 1,6.",
+    "rez": "lost",
+    "scor": "2-0"
    },
    {
     "id": 16034444,
@@ -42,7 +48,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.57,
     "p": 0.605,
-    "why": "Borac Banja Luka dă 2 și primește 1,2 goluri pe meci; Riga FC dă 1,1 și primește 1,9."
+    "why": "Borac Banja Luka dă 2 și primește 1,2 goluri pe meci; Riga FC dă 1,1 și primește 1,9.",
+    "rez": "won",
+    "scor": "0-6"
    },
    {
     "id": 16034412,
@@ -52,7 +60,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.53,
     "p": 0.597,
-    "why": "Ajax Amsterdam dă 2,8 și primește 0,9 goluri pe meci; Getafe dă 0,7 și primește 1,5."
+    "why": "Ajax Amsterdam dă 2,8 și primește 0,9 goluri pe meci; Getafe dă 0,7 și primește 1,5.",
+    "rez": "won",
+    "scor": "1-2"
    }
   ],
   "gg": [
@@ -64,7 +74,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.49,
     "p": 0.68,
-    "why": "Pafos marchează 1,9 și primește 1,2 pe meci; Hearts marchează 3 și primește 1,5."
+    "why": "Pafos marchează 1,9 și primește 1,2 pe meci; Hearts marchează 3 și primește 1,5.",
+    "rez": "lost",
+    "scor": "0-2"
    },
    {
     "id": 16034442,
@@ -74,7 +86,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.44,
     "p": 0.658,
-    "why": "Lugano marchează 1,5 și primește 1,5 pe meci; Sint-Truiden marchează 2 și primește 1,6."
+    "why": "Lugano marchează 1,5 și primește 1,5 pe meci; Sint-Truiden marchează 2 și primește 1,6.",
+    "rez": "lost",
+    "scor": "2-0"
    },
    {
     "id": 16034451,
@@ -84,7 +98,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.56,
     "p": 0.655,
-    "why": "CSKA Sofia FC marchează 1,8 și primește 0,9 pe meci; Thun marchează 2,3 și primește 2,5."
+    "why": "CSKA Sofia FC marchează 1,8 și primește 0,9 pe meci; Thun marchează 2,3 și primește 2,5.",
+    "rez": "won",
+    "scor": "4-1"
    },
    {
     "id": 16034449,
@@ -94,7 +110,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.55,
     "p": 0.61,
-    "why": "Gent marchează 1,2 și primește 1,3 pe meci; Brann marchează 1,8 și primește 1,7."
+    "why": "Gent marchează 1,2 și primește 1,3 pe meci; Brann marchează 1,8 și primește 1,7.",
+    "rez": "lost",
+    "scor": "2-0"
    },
    {
     "id": 16034444,
@@ -104,7 +122,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.51,
     "p": 0.603,
-    "why": "Borac Banja Luka marchează 2 și primește 1,2 pe meci; Riga FC marchează 1,1 și primește 1,9."
+    "why": "Borac Banja Luka marchează 2 și primește 1,2 pe meci; Riga FC marchează 1,1 și primește 1,9.",
+    "rez": "lost",
+    "scor": "0-6"
    }
   ],
   "cornere": [
@@ -116,7 +136,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.37,
     "p": 0.834,
-    "why": "Media cornerelor: Panathinaikos 6,7, Brighton 8,1, adică 14,8 pe meci."
+    "why": "Media cornerelor: Panathinaikos 6,7, Brighton 8,1, adică 14,8 pe meci.",
+    "rez": "won",
+    "scor": "1-1",
+    "total": 12
    },
    {
     "id": 16034412,
@@ -126,7 +149,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.52,
     "p": 0.779,
-    "why": "Media cornerelor: Ajax Amsterdam 7,6, Getafe 6,4, adică 14 pe meci."
+    "why": "Media cornerelor: Ajax Amsterdam 7,6, Getafe 6,4, adică 14 pe meci.",
+    "rez": "lost",
+    "scor": "1-2",
+    "total": 8
    },
    {
     "id": 16034449,
@@ -136,7 +162,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.4,
     "p": 0.774,
-    "why": "Media cornerelor: Gent 6,3, Brann 6,2, adică 12,5 pe meci."
+    "why": "Media cornerelor: Gent 6,3, Brann 6,2, adică 12,5 pe meci.",
+    "rez": "won",
+    "scor": "2-0",
+    "total": 12
    },
    {
     "id": 16034444,
@@ -146,7 +175,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.36,
     "p": 0.769,
-    "why": "Media cornerelor: Borac Banja Luka 4,9, Riga FC 5,9, adică 10,8 pe meci."
+    "why": "Media cornerelor: Borac Banja Luka 4,9, Riga FC 5,9, adică 10,8 pe meci.",
+    "rez": "won",
+    "scor": "0-6",
+    "total": 11
    },
    {
     "id": 16034452,
@@ -156,7 +188,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.39,
     "p": 0.764,
-    "why": "Media cornerelor: Braga 5,5, Egnatia Rrogozhine 5,4, adică 10,9 pe meci."
+    "why": "Media cornerelor: Braga 5,5, Egnatia Rrogozhine 5,4, adică 10,9 pe meci.",
+    "rez": "won",
+    "scor": "4-2",
+    "total": 11
    }
   ],
   "sub": [
@@ -168,7 +203,9 @@
     "sel": "Sub 5.5 goluri",
     "od": 1.39,
     "p": 0.787,
-    "why": "Monaco dă 1,8 și primește 1,6 goluri pe meci; Lincoln Red Imps dă 2,1 și primește 0,8. Se urmărește doar pentru statistică."
+    "why": "Monaco dă 1,8 și primește 1,6 goluri pe meci; Lincoln Red Imps dă 2,1 și primește 0,8. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "6-0"
    },
    {
     "id": 15426927,
@@ -178,7 +215,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.41,
     "p": 0.754,
-    "why": "Atalanta dă 2,4 și primește 1,6 goluri pe meci; Mjallby dă 0,7 și primește 0,9. Se urmărește doar pentru statistică."
+    "why": "Atalanta dă 2,4 și primește 1,6 goluri pe meci; Mjallby dă 0,7 și primește 0,9. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "4-0"
    },
    {
     "id": 16034443,
@@ -188,7 +227,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.41,
     "p": 0.738,
-    "why": "Twente dă 2,2 și primește 1,1 goluri pe meci; Kairat Almaty dă 1,3 și primește 1,4. Se urmărește doar pentru statistică."
+    "why": "Twente dă 2,2 și primește 1,1 goluri pe meci; Kairat Almaty dă 1,3 și primește 1,4. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-0"
    },
    {
     "id": 16034446,
@@ -198,7 +239,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.46,
     "p": 0.728,
-    "why": "Jablonec dă 1 și primește 1,5 goluri pe meci; Iberia 1999 dă 0,9 și primește 1. Se urmărește doar pentru statistică."
+    "why": "Jablonec dă 1 și primește 1,5 goluri pe meci; Iberia 1999 dă 0,9 și primește 1. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-0"
    },
    {
     "id": 16135061,
@@ -208,7 +251,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.47,
     "p": 0.716,
-    "why": "Nordsjalland dă 2,3 și primește 1,7 goluri pe meci; KuPS dă 0,7 și primește 1,5. Se urmărește doar pentru statistică."
+    "why": "Nordsjalland dă 2,3 și primește 1,7 goluri pe meci; KuPS dă 0,7 și primește 1,5. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "5-1"
    }
   ]
  }
