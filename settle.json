@@ -288,5 +288,20 @@
   "status": "pierdut",
   "rezultat": "Universitatea Craiova–FC Copenhaga 0-3 · Lugano–Sint-Truiden 2-0 · Ajax Amsterdam–Getafe 1-2 · Kauno Zalgiris–Freiburg 0-3 · Pafos–Hearts 0-2 · Inter Escaldes–AGF Aarhus 0-0",
   "at": "2026-12-17T22:59:03.163Z"
+ },
+ "2026-12-18-challenge": {
+  "status": "câștigat",
+  "rezultat": "Frosinone–Lazio 2-6",
+  "at": "2026-12-18T19:24:41.967Z"
+ },
+ "2026-12-18-pariu": {
+  "status": "câștigat",
+  "rezultat": "Frosinone–Lazio 2-6",
+  "at": "2026-12-18T19:24:42.430Z"
+ },
+ "2026-12-18-cota5": {
+  "status": "pierdut",
+  "rezultat": "Frosinone–Lazio 2-6 (9 cornere) · Farul Constanta–FC Arges 3-1",
+  "at": "2026-12-18T19:24:43.131Z"
  }
 }
