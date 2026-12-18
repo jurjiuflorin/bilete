@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-18",
+ "salvat": "2026-12-18T10:24:08.120Z",
+ "n": 10,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 15073000,
+    "meci": "West Bromwich Albion – Sheffield United",
+    "when": "2026-12-18T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.37,
+    "p": 0.718,
+    "why": "West Bromwich Albion dă 1,5 și primește 1 goluri pe meci; Sheffield United dă 1,6 și primește 1,1."
+   },
+   {
+    "id": 15088156,
+    "meci": "Lecce – Inter Milano",
+    "when": "2026-12-18T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.46,
+    "p": 0.682,
+    "why": "Lecce dă 0,9 și primește 1,9 goluri pe meci; Inter Milano dă 2,9 și primește 1,6."
+   },
+   {
+    "id": 15088154,
+    "meci": "Frosinone – Lazio",
+    "when": "2026-12-18T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.38,
+    "p": 0.67,
+    "why": "Frosinone dă 2,3 și primește 1,7 goluri pe meci; Lazio dă 2,3 și primește 0,9."
+   },
+   {
+    "id": 15072993,
+    "meci": "Telstar – Willem II Tilburg",
+    "when": "2026-12-18T19:00:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.68,
+    "p": 0.629,
+    "why": "Telstar dă 1,3 și primește 2,1 goluri pe meci; Willem II Tilburg dă 0,9 și primește 2,7."
+   },
+   {
+    "id": 15103409,
+    "meci": "Kasımpasa – Fenerbahce",
+    "when": "2026-12-18T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.52,
+    "p": 0.596,
+    "why": "Kasımpasa dă 1,5 și primește 1,1 goluri pe meci; Fenerbahce dă 2,6 și primește 1."
+   }
+  ],
+  "gg": [
+   {
+    "id": 15088154,
+    "meci": "Frosinone – Lazio",
+    "when": "2026-12-18T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "GG (ambele marchează)",
+    "od": 1.36,
+    "p": 0.678,
+    "why": "Frosinone marchează 2,3 și primește 1,7 pe meci; Lazio marchează 2,3 și primește 0,9."
+   },
+   {
+    "id": 15088128,
+    "meci": "Bayern Munchen – Werder Bremen",
+    "when": "2026-12-18T19:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.47,
+    "p": 0.652,
+    "why": "Bayern Munchen marchează 2,5 și primește 1 pe meci; Werder Bremen marchează 1,9 și primește 1,8."
+   },
+   {
+    "id": 15072999,
+    "meci": "Antwerp – Leuven",
+    "when": "2026-12-18T19:45:00.000Z",
+    "liga": "Pro League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.58,
+    "p": 0.619,
+    "why": "Antwerp marchează 1,6 și primește 2,1 pe meci; Leuven marchează 1,1 și primește 1,4."
+   },
+   {
+    "id": 15072993,
+    "meci": "Telstar – Willem II Tilburg",
+    "when": "2026-12-18T19:00:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.7,
+    "p": 0.618,
+    "why": "Telstar marchează 1,3 și primește 2,1 pe meci; Willem II Tilburg marchează 0,9 și primește 2,7."
+   },
+   {
+    "id": 15103410,
+    "meci": "Amedspor – Goztepe",
+    "when": "2026-12-18T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "GG (ambele marchează)",
+    "od": 1.67,
+    "p": 0.614,
+    "why": "Amedspor marchează 2,3 și primește 1,3 pe meci; Goztepe marchează 1,8 și primește 1,5."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 15103410,
+    "meci": "Amedspor – Goztepe",
+    "when": "2026-12-18T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.36,
+    "p": 0.769,
+    "why": "Media cornerelor: Amedspor 5,5, Goztepe 5,3, adică 10,8 pe meci."
+   },
+   {
+    "id": 15088164,
+    "meci": "CFR Cluj – Corvinul Hunedoara",
+    "when": "2026-12-18T18:00:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.37,
+    "p": 0.73,
+    "why": "Media cornerelor: CFR Cluj 4,3, Corvinul Hunedoara 5,6, adică 9,9 pe meci."
+   },
+   {
+    "id": 15088154,
+    "meci": "Frosinone – Lazio",
+    "when": "2026-12-18T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.44,
+    "p": 0.723,
+    "why": "Media cornerelor: Frosinone 7,1, Lazio 5,3, adică 12,4 pe meci."
+   },
+   {
+    "id": 15088156,
+    "meci": "Lecce – Inter Milano",
+    "when": "2026-12-18T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.52,
+    "p": 0.69,
+    "why": "Media cornerelor: Lecce 4,7, Inter Milano 6,2, adică 10,9 pe meci."
+   },
+   {
+    "id": 15073000,
+    "meci": "West Bromwich Albion – Sheffield United",
+    "when": "2026-12-18T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.43,
+    "p": 0.68,
+    "why": "Media cornerelor: West Bromwich Albion 6,2, Sheffield United 4,1, adică 10,3 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 15088154,
+    "meci": "Frosinone – Lazio",
+    "when": "2026-12-18T17:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.36,
+    "p": 0.721,
+    "why": "Frosinone dă 2,3 și primește 1,7 goluri pe meci; Lazio dă 2,3 și primește 0,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15088164,
+    "meci": "CFR Cluj – Corvinul Hunedoara",
+    "when": "2026-12-18T18:00:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.4,
+    "p": 0.702,
+    "why": "CFR Cluj dă 1,2 și primește 1,4 goluri pe meci; Corvinul Hunedoara dă 1,4 și primește 0,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15088128,
+    "meci": "Bayern Munchen – Werder Bremen",
+    "when": "2026-12-18T19:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.51,
+    "p": 0.661,
+    "why": "Bayern Munchen dă 2,5 și primește 1 goluri pe meci; Werder Bremen dă 1,9 și primește 1,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15072999,
+    "meci": "Antwerp – Leuven",
+    "when": "2026-12-18T19:45:00.000Z",
+    "liga": "Pro League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.45,
+    "p": 0.624,
+    "why": "Antwerp dă 1,6 și primește 2,1 goluri pe meci; Leuven dă 1,1 și primește 1,4. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15103410,
+    "meci": "Amedspor – Goztepe",
+    "when": "2026-12-18T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.37,
+    "p": 0.621,
+    "why": "Amedspor dă 2,3 și primește 1,3 goluri pe meci; Goztepe dă 1,8 și primește 1,5. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
