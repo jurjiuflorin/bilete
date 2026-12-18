@@ -6375,10 +6375,10 @@
   "tip": "Cotă 2",
   "cota": 1.85,
   "sansa": 0.5634,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "9911-WLQ6X7",
   "selectii": "22:00 West Bromwich Albion – Sheffield United: West Bromwich Albion peste 0.5 goluri (1.26) · 20:00 CFR Cluj – Corvinul Hunedoara: Șansă dublă X2 (1.47)",
-  "rezultat": "",
+  "rezultat": "West Bromwich Albion–Sheffield United 2-0 · CFR Cluj–Corvinul Hunedoara 1-1",
   "motive": [
    "West Bromwich Albion – Sheffield United: piață 0.738, formă 0.8, H2H 0.8 → p 0.775; absențe neverificate.",
    "CFR Cluj – Corvinul Hunedoara: piață 0.654, formă 0.8, H2H n/a → p 0.727; absențe neverificate."
@@ -6437,10 +6437,10 @@
   "tip": "Cotă 10",
   "cota": 9.31,
   "sansa": 0.1025,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "990L-NNXWGZ",
   "selectii": "19:30 Frosinone – Lazio: Șansă dublă X2 (1.36) · 20:00 CFR Cluj – Corvinul Hunedoara: Peste 7.5 cornere (1.37) · 21:45 Lecce – Inter Milano: Peste 8.5 cornere (1.52) · 22:00 West Bromwich Albion – Sheffield United: Șansă dublă X2 (1.69) · 17:00 Farul Constanta – FC Arges: FC Arges peste 0.5 goluri (1.42) · 21:30 Bayern Munchen – Werder Bremen: Werder Bremen peste 0.5 goluri (1.37)",
-  "rezultat": "",
+  "rezultat": "Frosinone–Lazio 2-6 · CFR Cluj–Corvinul Hunedoara 1-1 (9 cornere) · Lecce–Inter Milano 1-5 (9 cornere) · West Bromwich Albion–Sheffield United 2-0 · Farul Constanta–FC Arges 3-1 · Bayern Munchen–Werder Bremen 2-0",
   "motive": [
    "Frosinone – Lazio: piață 0.698, formă 0.75, H2H 1 → p 0.779; absențe neverificate.",
    "CFR Cluj – Corvinul Hunedoara: piață 0.679, formă 0.771, H2H n/a → p 0.725; absențe neverificate.",
