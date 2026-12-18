@@ -6348,5 +6348,115 @@
    16034448
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-18-challenge",
+  "data": "2026-12-18",
+  "tip": "Challenge 1.40",
+  "cota": 1.36,
+  "sansa": 0.779,
+  "status": "în așteptare",
+  "cod": "991W-WWWO4Y",
+  "selectii": "19:30 Frosinone – Lazio: Șansă dublă X2 (1.36)",
+  "rezultat": "",
+  "motive": [
+   "Frosinone – Lazio: piață 0.698, formă 0.75, H2H 1 → p 0.779; absențe neverificate."
+  ],
+  "ids": [
+   15088154
+  ],
+  "sport": "fotbal",
+  "ciclu": 12,
+  "pas": 1
+ },
+ {
+  "id": "2026-12-18-cota2",
+  "data": "2026-12-18",
+  "tip": "Cotă 2",
+  "cota": 1.85,
+  "sansa": 0.5634,
+  "status": "în așteptare",
+  "cod": "9911-WLQ6X7",
+  "selectii": "22:00 West Bromwich Albion – Sheffield United: West Bromwich Albion peste 0.5 goluri (1.26) · 20:00 CFR Cluj – Corvinul Hunedoara: Șansă dublă X2 (1.47)",
+  "rezultat": "",
+  "motive": [
+   "West Bromwich Albion – Sheffield United: piață 0.738, formă 0.8, H2H 0.8 → p 0.775; absențe neverificate.",
+   "CFR Cluj – Corvinul Hunedoara: piață 0.654, formă 0.8, H2H n/a → p 0.727; absențe neverificate."
+  ],
+  "ids": [
+   15073000,
+   15088164
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-18-pariu",
+  "data": "2026-12-18",
+  "tip": "Pariul zilei",
+  "cota": 2.12,
+  "sansa": 0.599,
+  "status": "în așteptare",
+  "cod": "990B-KK5ZM3",
+  "selectii": "19:30 Frosinone – Lazio: Lazio câștigă (2.12)",
+  "rezultat": "",
+  "motive": [
+   "Frosinone – Lazio: piață 0.448, formă 0.55, H2H 1 → p 0.599; absențe neverificate."
+  ],
+  "ids": [
+   15088154
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-18-cota5",
+  "data": "2026-12-18",
+  "tip": "Cotă 5",
+  "cota": 4.69,
+  "sansa": 0.2143,
+  "status": "în așteptare",
+  "cod": "9910-WWQCNO",
+  "selectii": "19:30 Frosinone – Lazio: Peste 9.5 cornere (1.44) · 21:45 Lecce – Inter Milano: Peste 8.5 cornere (1.52) · 17:00 Farul Constanta – FC Arges: FC Arges peste 0.5 goluri (1.42) · 21:30 Bayern Munchen – Werder Bremen: Peste 9.5 cornere (1.51)",
+  "rezultat": "",
+  "motive": [
+   "Frosinone – Lazio: piață 0.644, formă 0.791, H2H n/a → p 0.717; absențe neverificate.",
+   "Lecce – Inter Milano: piață 0.612, formă 0.759, H2H n/a → p 0.686; absențe neverificate.",
+   "Farul Constanta – FC Arges: piață 0.653, formă 0.7, H2H 0.6 → p 0.661; absențe neverificate.",
+   "Bayern Munchen – Werder Bremen: piață 0.616, formă 0.701, H2H n/a → p 0.659; absențe neverificate."
+  ],
+  "ids": [
+   15088154,
+   15088156,
+   15088170,
+   15088128
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-18-cota10",
+  "data": "2026-12-18",
+  "tip": "Cotă 10",
+  "cota": 9.31,
+  "sansa": 0.1025,
+  "status": "în așteptare",
+  "cod": "990L-NNXWGZ",
+  "selectii": "19:30 Frosinone – Lazio: Șansă dublă X2 (1.36) · 20:00 CFR Cluj – Corvinul Hunedoara: Peste 7.5 cornere (1.37) · 21:45 Lecce – Inter Milano: Peste 8.5 cornere (1.52) · 22:00 West Bromwich Albion – Sheffield United: Șansă dublă X2 (1.69) · 17:00 Farul Constanta – FC Arges: FC Arges peste 0.5 goluri (1.42) · 21:30 Bayern Munchen – Werder Bremen: Werder Bremen peste 0.5 goluri (1.37)",
+  "rezultat": "",
+  "motive": [
+   "Frosinone – Lazio: piață 0.698, formă 0.75, H2H 1 → p 0.779; absențe neverificate.",
+   "CFR Cluj – Corvinul Hunedoara: piață 0.679, formă 0.771, H2H n/a → p 0.725; absențe neverificate.",
+   "Lecce – Inter Milano: piață 0.612, formă 0.759, H2H n/a → p 0.686; absențe neverificate.",
+   "West Bromwich Albion – Sheffield United: piață 0.56, formă 0.7, H2H 0.8 → p 0.664; absențe neverificate.",
+   "Farul Constanta – FC Arges: piață 0.653, formă 0.7, H2H 0.6 → p 0.661; absențe neverificate.",
+   "Bayern Munchen – Werder Bremen: piață 0.677, formă 0.75, H2H 0.2 → p 0.603; absențe neverificate."
+  ],
+  "ids": [
+   15088154,
+   15088164,
+   15088156,
+   15073000,
+   15088170,
+   15088128
+  ],
+  "sport": "fotbal"
  }
 ]
