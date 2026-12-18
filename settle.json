@@ -303,5 +303,15 @@
   "status": "pierdut",
   "rezultat": "Frosinone–Lazio 2-6 (9 cornere) · Farul Constanta–FC Arges 3-1",
   "at": "2026-12-18T19:24:43.131Z"
+ },
+ "2026-12-18-cota2": {
+  "status": "câștigat",
+  "rezultat": "West Bromwich Albion–Sheffield United 2-0 · CFR Cluj–Corvinul Hunedoara 1-1",
+  "at": "2026-12-18T22:57:39.659Z"
+ },
+ "2026-12-18-cota10": {
+  "status": "pierdut",
+  "rezultat": "Frosinone–Lazio 2-6 · CFR Cluj–Corvinul Hunedoara 1-1 (9 cornere) · Lecce–Inter Milano 1-5 (9 cornere) · West Bromwich Albion–Sheffield United 2-0 · Farul Constanta–FC Arges 3-1 · Bayern Munchen–Werder Bremen 2-0",
+  "at": "2026-12-18T22:57:40.578Z"
  }
 }
