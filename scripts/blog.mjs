@@ -43,6 +43,22 @@ function kindOf(sel, h, a) {
   return 'alt';
 }
 
+// true = selecția a picat, false = a ieșit, null = nu se poate stabili din rezultat
+function legLost(sel, h, a, r) {
+  const sc = /(\d+)-(\d+)/.exec(r); if (!sc) return null;
+  const gh = +sc[1], ga = +sc[2], tot = gh + ga, cm = /\((\d+) cornere\)/.exec(r), s = nrm(sel);
+  let m;
+  if (/cornere/.test(s)) { if (!cm) return null; m = /peste ([\d.]+)/.exec(s); return m ? !(+cm[1] > +m[1]) : null; }
+  if (/^(1|2) /.test(s) || /^[12]$/.test(s)) return s[0] === '1' ? !(gh > ga) : !(ga > gh);
+  if (/^1x$/.test(s)) return gh < ga; if (/^x2$/.test(s)) return gh > ga; if (/^12$/.test(s)) return gh === ga;
+  if (/sansa dubla/.test(s)) { const d = /(1x|x2|12)$/.exec(s); return d ? legLost(d[1], h, a, r) : null; }
+  if ((m = /^(.+) castiga$/.exec(s))) return nrm(h).startsWith(m[1].slice(0, 5)) ? !(gh > ga) : nrm(a).startsWith(m[1].slice(0, 5)) ? !(ga > gh) : null;
+  if ((m = /^(.+) peste ([\d.]+) goluri$/.exec(s))) { const g = nrm(h).startsWith(m[1].slice(0, 5)) ? gh : nrm(a).startsWith(m[1].slice(0, 5)) ? ga : null; return g == null ? null : !(g > +m[2]); }
+  if ((m = /^peste ([\d.]+)( goluri)?$/.exec(s))) return !(tot > +m[1]);
+  if (/^gg/.test(s)) return !(gh > 0 && ga > 0);
+  return null;
+}
+
 function describe(kind, sel, h, a, f, pick) {
   const L = [];
   if (f && f.h) {
@@ -83,7 +99,7 @@ function build() {
       const r = res.find(x => nrm(x).startsWith(nrm(h || '').slice(0, 5)));
       const e = { ora, meci, liga: info && info.liga, selectie: sel, cota: +od, linii: stats };
       if (p != null) { e.p = pc(p); e.pm = pc(pm); e.pf = pc(pf); e.ph = pc(ph); e.val = Math.round((p - 1 / +od) * 100); }
-      if (r) e.rezultat = r.replace(/\s*\([^)]*\)\s*$/, '').trim();
+      if (r) { e.rezultat = r.replace(/\s*\([^)]*\)\s*$/, '').trim(); e.cade = legLost(sel, h || '', a || '', r); }
       ev.push(e);
     });
     out.push({ tip: t.tip, cota: t.cota, sansa: t.sansa != null ? Math.round(t.sansa * 1000) / 10 : null, status: stat(t), evenimente: ev });
@@ -104,7 +120,7 @@ if (mode === 'bilete') {
     bilete };
 } else {
   const hit = bilete.flatMap(b => b.evenimente).filter(e => e.p != null);
-  const ls = bilete.filter(b => b.status === 'pierdut').map(b => `${b.tip}: ${b.evenimente.filter(e => e.rezultat).map(e => `${e.meci} ${e.rezultat} (${e.selectie})`).join('; ') || 'rezultate incomplete'}`);
+  const ls = bilete.filter(b => b.status === 'pierdut').map(b => `${b.tip}: ${(b.evenimente.some(e => e.cade === true) ? b.evenimente.filter(e => e.cade === true) : b.evenimente.filter(e => e.rezultat)).map(e => `${e.meci} ${e.rezultat} (${e.selectie})`).join('; ') || 'rezultate incomplete'}`);
   const week = rows.filter(r => r.data >= shift(day, -6) && r.data <= day && (r.sport || 'fotbal') === 'fotbal'); const wW = week.filter(r => r.status === 'câștigat').length, wD = week.filter(r => r.status === 'câștigat' || r.status === 'pierdut').length;
   post = { id: day + '-rezumat', data: day, tip: 'rezumat', titlu: `Rezumatul zilei de ${ziRo(day)}: ${nW} câștigate, ${nL} pierdute${nP ? ', ' + nP + ' nevalidate' : ''}`,
     intro: bilete.map(b => `${b.tip} ${b.status}`).join(' · '),

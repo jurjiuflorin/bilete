@@ -10,8 +10,8 @@
     "h": "Ce a picat",
     "p": [],
     "li": [
-     "Cotă 5: Frosinone – Lazio Frosinone–Lazio 2-6 (Peste 9.5 cornere); Farul Constanta – FC Arges Farul Constanta–FC Arges 3-1 (FC Arges peste 0.5 goluri)",
-     "Cotă 10: Frosinone – Lazio Frosinone–Lazio 2-6 (Șansă dublă X2); CFR Cluj – Corvinul Hunedoara CFR Cluj–Corvinul Hunedoara 1-1 (Peste 7.5 cornere); Lecce – Inter Milano Lecce–Inter Milano 1-5 (Peste 8.5 cornere); West Bromwich Albion – Sheffield United West Bromwich Albion–Sheffield United 2-0 (Șansă dublă X2); Farul Constanta – FC Arges Farul Constanta–FC Arges 3-1 (FC Arges peste 0.5 goluri); Bayern Munchen – Werder Bremen Bayern Munchen–Werder Bremen 2-0 (Werder Bremen peste 0.5 goluri)"
+     "Cotă 5: Frosinone – Lazio Frosinone–Lazio 2-6 (Peste 9.5 cornere)",
+     "Cotă 10: West Bromwich Albion – Sheffield United West Bromwich Albion–Sheffield United 2-0 (Șansă dublă X2); Bayern Munchen – Werder Bremen Bayern Munchen–Werder Bremen 2-0 (Werder Bremen peste 0.5 goluri)"
     ]
    },
    {
@@ -51,7 +51,8 @@
       "pf": 55,
       "ph": 100,
       "val": 13,
-      "rezultat": "Frosinone–Lazio 2-6"
+      "rezultat": "Frosinone–Lazio 2-6",
+      "cade": false
      }
     ]
    },
@@ -72,7 +73,8 @@
        "Meciuri directe analizate: 5.",
        "Frosinone – Lazio: piață 0.698, formă 0.75, H2H 1 → p 0.779; absențe neverificate."
       ],
-      "rezultat": "Frosinone–Lazio 2-6"
+      "rezultat": "Frosinone–Lazio 2-6",
+      "cade": false
      }
     ]
    },
@@ -99,7 +101,8 @@
       "pf": 80,
       "ph": 80,
       "val": -2,
-      "rezultat": "West Bromwich Albion–Sheffield United 2-0"
+      "rezultat": "West Bromwich Albion–Sheffield United 2-0",
+      "cade": false
      },
      {
       "ora": "20:00",
@@ -112,7 +115,8 @@
        "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
        "CFR Cluj – Corvinul Hunedoara: piață 0.654, formă 0.8, H2H n/a → p 0.727; absențe neverificate."
       ],
-      "rezultat": "CFR Cluj–Corvinul Hunedoara 1-1"
+      "rezultat": "CFR Cluj–Corvinul Hunedoara 1-1",
+      "cade": false
      }
     ]
    },
@@ -138,7 +142,8 @@
       "pf": 79,
       "ph": null,
       "val": 2,
-      "rezultat": "Frosinone–Lazio 2-6"
+      "rezultat": "Frosinone–Lazio 2-6",
+      "cade": true
      },
      {
       "ora": "21:45",
@@ -174,7 +179,8 @@
       "pf": 70,
       "ph": 60,
       "val": -4,
-      "rezultat": "Farul Constanta–FC Arges 3-1"
+      "rezultat": "Farul Constanta–FC Arges 3-1",
+      "cade": false
      },
      {
       "ora": "21:30",
@@ -212,7 +218,8 @@
        "Meciuri directe analizate: 5.",
        "Frosinone – Lazio: piață 0.698, formă 0.75, H2H 1 → p 0.779; absențe neverificate."
       ],
-      "rezultat": "Frosinone–Lazio 2-6"
+      "rezultat": "Frosinone–Lazio 2-6",
+      "cade": false
      },
      {
       "ora": "20:00",
@@ -230,7 +237,8 @@
       "pf": 77,
       "ph": null,
       "val": 0,
-      "rezultat": "CFR Cluj–Corvinul Hunedoara 1-1"
+      "rezultat": "CFR Cluj–Corvinul Hunedoara 1-1",
+      "cade": false
      },
      {
       "ora": "21:45",
@@ -248,7 +256,8 @@
       "pf": 76,
       "ph": null,
       "val": 3,
-      "rezultat": "Lecce–Inter Milano 1-5"
+      "rezultat": "Lecce–Inter Milano 1-5",
+      "cade": false
      },
      {
       "ora": "22:00",
@@ -261,7 +270,8 @@
        "Meciuri directe analizate: 5.",
        "West Bromwich Albion – Sheffield United: piață 0.56, formă 0.7, H2H 0.8 → p 0.664; absențe neverificate."
       ],
-      "rezultat": "West Bromwich Albion–Sheffield United 2-0"
+      "rezultat": "West Bromwich Albion–Sheffield United 2-0",
+      "cade": true
      },
      {
       "ora": "17:00",
@@ -280,7 +290,8 @@
       "pf": 70,
       "ph": 60,
       "val": -4,
-      "rezultat": "Farul Constanta–FC Arges 3-1"
+      "rezultat": "Farul Constanta–FC Arges 3-1",
+      "cade": false
      },
      {
       "ora": "21:30",
@@ -299,7 +310,8 @@
       "pf": 75,
       "ph": 20,
       "val": -13,
-      "rezultat": "Bayern Munchen–Werder Bremen 2-0"
+      "rezultat": "Bayern Munchen–Werder Bremen 2-0",
+      "cade": true
      }
     ]
    }
