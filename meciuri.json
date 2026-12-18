@@ -1,200 +1,128 @@
 {
- "data": "2026-12-17",
- "actualizat": "2026-12-17T06:18:59Z",
+ "data": "2026-12-18",
+ "actualizat": "2026-12-18T06:18:25Z",
  "meciuri": [
   {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Carabao Cup",
-   "gazde": "Fleetwood",
-   "oaspeti": "Everton",
+   "data": "2026-12-18",
+   "ora": "17:00",
+   "liga": "Romania SuperLiga",
+   "gazde": "Farul",
+   "oaspeti": "FC Arges",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "loc_gazde": 7,
+   "loc_oaspeti": 11,
+   "marcatori_gazde": "Ahlinvi 7, Radaslavescu 6",
+   "marcatori_oaspeti": "Moldoveanu 3, Pirvu 2",
+   "nota": "Absențe neverificate."
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "19:00",
+   "liga": "Turkey Süper Lig",
+   "gazde": "Amedspor",
+   "oaspeti": "Goztepe",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate."
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "19:00",
+   "liga": "Turkey Süper Lig",
+   "gazde": "Kasimpasa",
+   "oaspeti": "Fenerbahce",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate."
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "19:30",
+   "liga": "Serie A",
+   "gazde": "Frosinone",
+   "oaspeti": "Lazio",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "loc_gazde": 6,
+   "loc_oaspeti": 1,
+   "nota": "Kvernadze revine din accidentare la Frosinone; absențe neverificate pentru Lazio."
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "20:00",
+   "liga": "Romania SuperLiga",
+   "gazde": "CFR Cluj",
+   "oaspeti": "Corvinul Hunedoara",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "loc_gazde": 14,
+   "loc_oaspeti": 5,
+   "marcatori_gazde": "Cordea 8, Drazic 8",
+   "marcatori_oaspeti": "Pirvulescu 4, Yeboah 4",
+   "nota": "CFR Cluj are depunctare și luptă la retrogradare. Absențe neverificate."
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "21:00",
+   "liga": "Eredivisie",
+   "gazde": "Telstar",
+   "oaspeti": "Willem II",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate."
+  },
+  {
+   "data": "2026-12-18",
+   "ora": "21:30",
+   "liga": "Bundesliga",
+   "gazde": "Bayern Munchen",
+   "oaspeti": "Werder Bremen",
    "absenti_gazde": [
-    "Johnson (accidentat)",
-    "Thompson-Sommers (accidentat)",
-    "Andrew (incert, accidentat)"
+    "Kane (atacant, golgheter) – absent conform previzualizării clubului, motiv neprecizat (neconfirmat)"
    ],
    "absenti_oaspeti": [
-    "Norgaard (mijlocaș) – accidentat la tendonul lui Ahile"
+    "Friedl (fundaș, căpitan) – suspendat",
+    "Stage (mijlocaș) – accidentat, tendon rupt",
+    "Weiser (fundaș) – accidentat, ligamente încrucișate"
    ],
-   "nota": "Sferturi de finală"
+   "loc_gazde": 4,
+   "loc_oaspeti": 7,
+   "marcatori_oaspeti": "Füllkrug 11 goluri în ligă",
+   "nota": "Bremen vine după 3 etape fără victorie. Absențe parțial verificate."
   },
   {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Ajax",
-   "oaspeti": "Getafe",
-   "forma_gazde": "EVVIV",
-   "forma_oaspeti": "EIIVI",
-   "absenti_gazde": [
-    "ter Stegen (portar) – accidentat",
-    "Dolberg (atacant) – ligamente încrucișate",
-    "Mokio (mijlocaș) – picior fracturat",
-    "Wijndal (fundaș) – indisponibil",
-    "Henrique (fundaș) – incert, coapsă"
-   ],
-   "absenti_oaspeti": [
-    "Abqar (fundaș) – accidentare musculară",
-    "Carvajal (fundaș) – accidentare musculară",
-    "Femenia (fundaș) – inghinal",
-    "Uche (mijlocaș) – genunchi",
-    "Juanmi (atacant) – genunchi",
-    "Mangala (mijlocaș) – accidentare musculară"
-   ],
-   "marcatori_gazde": "Arokodare 3, Klaassen 2, Marcos Leonardo 2, Bounida 2",
-   "marcatori_oaspeti": "Terrats 2",
-   "nota": "Etapa 6 Conference League: Ajax loc 10 (9 p), Getafe loc 25 (4 p)"
+   "data": "2026-12-18",
+   "ora": "21:45",
+   "liga": "Serie A",
+   "gazde": "Lecce",
+   "oaspeti": "Inter",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "forma_gazde": "EIIVI",
+   "loc_gazde": 15,
+   "loc_oaspeti": 2,
+   "nota": "Inter nu a câștigat în ultimele 3 meciuri (9 goluri primite). Absențe neverificate."
   },
   {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Panathinaikos",
-   "oaspeti": "Brighton",
-   "forma_gazde": "IVVIV",
-   "forma_oaspeti": "IEEEV",
-   "loc_gazde": 1,
-   "loc_oaspeti": 3,
-   "absenti_gazde": [
-    "Andino (atacant) – accidentat, probabil ratează restul sezonului"
-   ],
-   "absenti_oaspeti": [
-    "Mitoma (atacant) – accidentat",
-    "Ferguson (atacant) – gleznă",
-    "Yalcouye (mijlocaș) – genunchi",
-    "Dunk (fundaș, căpitan) – incert, șold"
-   ],
-   "marcatori_gazde": "Dessers 6 (Europa)",
-   "marcatori_oaspeti": "Osman 3 (Conference League)",
-   "nota": "Wieffer și Minteh (Brighton) nu sunt înscriși în competiție. Poziții: Conference League Panathinaikos 11, Brighton 5; Brighton loc 3 în Premier League."
+   "data": "2026-12-18",
+   "ora": "21:45",
+   "liga": "Belgium Pro League",
+   "gazde": "Royal Antwerp",
+   "oaspeti": "OH Leuven",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate."
   },
   {
-   "data": "2026-12-17",
+   "data": "2026-12-18",
    "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "U Craiova",
-   "oaspeti": "FC Copenhaga",
-   "nota": "Absențe neverificate. Craiova loc 8 în Conference League (10 p), Copenhaga loc 15 (8 p); Copenhaga eliminată din Cupa Danemarcei cu 0-5 la general."
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Atalanta",
-   "oaspeti": "Mjallby",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Escaldes",
-   "oaspeti": "AGF",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "CSKA Sofia",
-   "oaspeti": "Thun",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Steaua Rosie",
-   "oaspeti": "Trabzonspor",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Midtjylland",
-   "oaspeti": "Hajduk Split",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Nordsjaelland",
-   "oaspeti": "KuPS",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Twente",
-   "oaspeti": "Kairat Almaty",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Jablonec",
-   "oaspeti": "Iberia 1999",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Borac Banja Luka",
-   "oaspeti": "Riga",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Gent",
-   "oaspeti": "Brann",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Kauno Zalgiris",
-   "oaspeti": "Freiburg",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Lugano",
-   "oaspeti": "Sint-Truiden",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Monaco",
-   "oaspeti": "Lincoln Red Imps",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Pafos",
-   "oaspeti": "Hearts",
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-17",
-   "ora": "22:00",
-   "liga": "Conference League",
-   "gazde": "Braga",
-   "oaspeti": "Egnatia",
-   "nota": "Absențe neverificate"
+   "liga": "Championship",
+   "gazde": "West Bromwich",
+   "oaspeti": "Sheffield United",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate."
   }
  ]
 }
