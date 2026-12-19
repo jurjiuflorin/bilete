@@ -6458,5 +6458,113 @@
    15088128
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-19-challenge",
+  "data": "2026-12-19",
+  "tip": "Challenge 1.40",
+  "cota": 1.45,
+  "sansa": 0.761,
+  "status": "în așteptare",
+  "cod": "",
+  "rezultat": "",
+  "selectii": "14:30 Bristol City – Cardiff City: X2 (1.45)",
+  "motive": [
+   "Bristol City – Cardiff City: piață 0.653, formă 0.75, H2H 1 → p 0.761; absențe neverificate."
+  ],
+  "ids": [
+   15088148
+  ],
+  "sport": "fotbal",
+  "ciclu": 12,
+  "pas": 2
+ },
+ {
+  "id": "2026-12-19-cota2",
+  "data": "2026-12-19",
+  "tip": "Cotă 2",
+  "cota": 1.89,
+  "sansa": 0.6026,
+  "status": "în așteptare",
+  "cod": "",
+  "rezultat": "",
+  "selectii": "19:15 Cercle Brugge – Zulte Waregem: Peste 1.5 (1.23) · 19:00 Grasshopper – Luzern: Grasshopper peste 0.5 goluri (1.22) · 21:45 Lommel – RAAL La Louviere: Peste 1.5 (1.26)",
+  "motive": [
+   "Cercle Brugge – Zulte Waregem: piață 0.769, formă 0.85, H2H 1 → p 0.848; absențe neverificate.",
+   "Grasshopper – Luzern: piață 0.762, formă 0.85, H2H 1 → p 0.845; absențe neverificate.",
+   "Lommel – RAAL La Louviere: piață 0.753, formă 0.85, H2H 1 → p 0.841; absențe neverificate."
+  ],
+  "ids": [
+   15088205,
+   15088203,
+   15088210
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-19-pariu",
+  "data": "2026-12-19",
+  "tip": "Pariul zilei",
+  "cota": 2.07,
+  "sansa": 0.599,
+  "status": "în așteptare",
+  "cod": "",
+  "rezultat": "",
+  "selectii": "19:00 Grasshopper – Luzern: Grasshopper peste 1.5 goluri (2.07)",
+  "motive": [
+   "Grasshopper – Luzern: piață 0.448, formă 0.55, H2H 1 → p 0.599; absențe neverificate."
+  ],
+  "ids": [
+   15088203
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-19-cota5",
+  "data": "2026-12-19",
+  "tip": "Cotă 5",
+  "cota": 5.17,
+  "sansa": 0.3217,
+  "status": "în așteptare",
+  "cod": "",
+  "rezultat": "",
+  "selectii": "17:00 SK Beveren – Mechelen: Peste 2.5 (1.67) · 16:30 Mainz – FC Koln: X2 (1.75) · 21:45 AS Roma – Juventus: X2 (1.77)",
+  "motive": [
+   "SK Beveren – Mechelen: piață 0.565, formă 0.7, H2H 1 → p 0.706; absențe neverificate.",
+   "Mainz – FC Koln: piață 0.54, formă 0.65, H2H 1 → p 0.676; absențe neverificate.",
+   "AS Roma – Juventus: piață 0.536, formă 0.65, H2H 1 → p 0.674; Roma fără Mancini (accidentat), Juventus neverificat."
+  ],
+  "ids": [
+   15088190,
+   15088133,
+   15088158
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-19-cota10",
+  "data": "2026-12-19",
+  "tip": "Cotă 10",
+  "cota": 10.04,
+  "sansa": 0.1641,
+  "status": "în așteptare",
+  "cod": "",
+  "rezultat": "",
+  "selectii": "17:00 Motherwell – Dundee FC: Dundee FC peste 0.5 goluri (1.38) · 22:30 Arouca – Casa Pia: X2 (1.67) · 16:30 Mainz – FC Koln: X2 (1.75) · 16:00 Petrolul Ploiesti – Voluntari: Voluntari peste 0.5 goluri (1.49) · 17:00 SK Beveren – Mechelen: Peste 2.5 (1.67)",
+  "motive": [
+   "Motherwell – Dundee FC: piață 0.671, formă 0.8, H2H 0.8 → p 0.749; absențe neverificate.",
+   "Arouca – Casa Pia: piață 0.565, formă 0.65, H2H 1 → p 0.686; absențe neverificate.",
+   "Mainz – FC Koln: piață 0.54, formă 0.65, H2H 1 → p 0.676; absențe neverificate.",
+   "Petrolul Ploiesti – Voluntari: piață 0.624, formă 0.65, H2H 0.8 → p 0.669; absențe neverificate.",
+   "SK Beveren – Mechelen: piață 0.565, formă 0.7, H2H 1 → p 0.706; absențe neverificate."
+  ],
+  "ids": [
+   16255667,
+   15103394,
+   15088133,
+   15088167,
+   15088190
+  ],
+  "sport": "fotbal"
  }
 ]
