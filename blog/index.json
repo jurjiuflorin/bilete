@@ -1,5 +1,332 @@
 [
  {
+  "id": "2026-12-19-rezumat",
+  "data": "2026-12-19",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 19 decembrie: 3 câștigate, 2 pierdute",
+  "intro": "Pariul zilei câștigat · Challenge 1.40 câștigat · Cotă 2 câștigat · Cotă 5 pierdut · Cotă 10 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Cotă 5: SK Beveren – Mechelen SK Beveren–Mechelen 1-1 (Peste 2.5)",
+     "Cotă 10: Motherwell – Dundee FC Motherwell–Dundee FC 2-0 (Dundee FC peste 0.5 goluri); SK Beveren – Mechelen SK Beveren–Mechelen 1-1 (Peste 2.5)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 13."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "6 bilete câștigate din 14 validate (43%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 2.07,
+    "sansa": 59.9,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "19:00",
+      "meci": "Grasshopper – Luzern",
+      "liga": "Super League (Elveția)",
+      "selectie": "Grasshopper peste 1.5 goluri",
+      "cota": 2.07,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Grasshopper dă 1,7 și primește 1,9 goluri pe meci; Luzern dă 1,8 și primește 1,8.",
+       "Grasshopper marchează 1,7 pe meci, iar Luzern primește 1,8.",
+       "Meciuri directe analizate: 5.",
+       "Grasshopper – Luzern: piață 0.448, formă 0.55, H2H 1 → p 0.599; absențe neverificate."
+      ],
+      "p": 60,
+      "pm": 45,
+      "pf": 55,
+      "ph": 100,
+      "val": 12,
+      "rezultat": "Grasshopper–Luzern 3-2",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.45,
+    "sansa": 76.1,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "14:30",
+      "meci": "Bristol City – Cardiff City",
+      "liga": "Championship",
+      "selectie": "X2",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Bristol City dă 0,7 și primește 2,2 goluri pe meci; Cardiff City dă 1,8 și primește 2,3.",
+       "Diferența de goluri pe meci: Bristol City -1,5, Cardiff City -0,5.",
+       "Meciuri directe analizate: 5.",
+       "Bristol City – Cardiff City: piață 0.653, formă 0.75, H2H 1 → p 0.761; absențe neverificate."
+      ],
+      "p": 76,
+      "pm": 65,
+      "pf": 75,
+      "ph": 100,
+      "val": 7,
+      "rezultat": "Bristol City–Cardiff City 1-4",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.89,
+    "sansa": 60.3,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "19:15",
+      "meci": "Cercle Brugge – Zulte Waregem",
+      "liga": "Pro League",
+      "selectie": "Peste 1.5",
+      "cota": 1.23,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Cercle Brugge dă 1,4 și primește 1,9 goluri pe meci; Zulte Waregem dă 1,6 și primește 2,0.",
+       "Meciurile Cercle Brugge au în medie 3,3 goluri, cele ale Zulte Waregem 3,6.",
+       "Meciuri directe analizate: 5.",
+       "Cercle Brugge – Zulte Waregem: piață 0.769, formă 0.85, H2H 1 → p 0.848; absențe neverificate."
+      ],
+      "p": 85,
+      "pm": 77,
+      "pf": 85,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "Cercle Brugge–Zulte Waregem 3-3",
+      "cade": false
+     },
+     {
+      "ora": "19:00",
+      "meci": "Grasshopper – Luzern",
+      "liga": "Super League (Elveția)",
+      "selectie": "Grasshopper peste 0.5 goluri",
+      "cota": 1.22,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Grasshopper dă 1,7 și primește 1,9 goluri pe meci; Luzern dă 1,8 și primește 1,8.",
+       "Grasshopper marchează 1,7 pe meci, iar Luzern primește 1,8.",
+       "Meciuri directe analizate: 5.",
+       "Grasshopper – Luzern: piață 0.762, formă 0.85, H2H 1 → p 0.845; absențe neverificate."
+      ],
+      "p": 85,
+      "pm": 76,
+      "pf": 85,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "Grasshopper–Luzern 3-2",
+      "cade": false
+     },
+     {
+      "ora": "21:45",
+      "meci": "Lommel – RAAL La Louviere",
+      "liga": "Pro League",
+      "selectie": "Peste 1.5",
+      "cota": 1.26,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lommel dă 1,4 și primește 1,3 goluri pe meci; RAAL La Louviere dă 1,9 și primește 1,6.",
+       "Meciurile Lommel au în medie 2,7 goluri, cele ale RAAL La Louviere 3,5.",
+       "Meciuri directe analizate: 3.",
+       "Lommel – RAAL La Louviere: piață 0.753, formă 0.85, H2H 1 → p 0.841; absențe neverificate."
+      ],
+      "p": 84,
+      "pm": 75,
+      "pf": 85,
+      "ph": 100,
+      "val": 5,
+      "rezultat": "Lommel–RAAL La Louviere 3-3",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 5.17,
+    "sansa": 32.2,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "SK Beveren – Mechelen",
+      "liga": "Pro League",
+      "selectie": "Peste 2.5",
+      "cota": 1.67,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): SK Beveren dă 1,5 și primește 1,4 goluri pe meci; Mechelen dă 1,7 și primește 2,3.",
+       "Meciurile SK Beveren au în medie 2,9 goluri, cele ale Mechelen 4,0.",
+       "Meciuri directe analizate: 5.",
+       "SK Beveren – Mechelen: piață 0.565, formă 0.7, H2H 1 → p 0.706; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 56,
+      "pf": 70,
+      "ph": 100,
+      "val": 11,
+      "rezultat": "SK Beveren–Mechelen 1-1",
+      "cade": true
+     },
+     {
+      "ora": "16:30",
+      "meci": "Mainz – FC Koln",
+      "liga": "Bundesliga",
+      "selectie": "X2",
+      "cota": 1.75,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Mainz dă 1,5 și primește 2,4 goluri pe meci; FC Koln dă 1,9 și primește 1,3.",
+       "Diferența de goluri pe meci: Mainz -0,9, FC Koln 0,6.",
+       "Meciuri directe analizate: 5.",
+       "Mainz – FC Koln: piață 0.54, formă 0.65, H2H 1 → p 0.676; absențe neverificate."
+      ],
+      "p": 68,
+      "pm": 54,
+      "pf": 65,
+      "ph": 100,
+      "val": 10,
+      "rezultat": "Mainz–FC Koln 2-2",
+      "cade": false
+     },
+     {
+      "ora": "21:45",
+      "meci": "AS Roma – Juventus",
+      "liga": "Serie A",
+      "selectie": "X2",
+      "cota": 1.77,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): AS Roma dă 2,6 și primește 1,3 goluri pe meci; Juventus dă 2,6 și primește 1,1.",
+       "Diferența de goluri pe meci: AS Roma 1,3, Juventus 1,5.",
+       "Meciuri directe analizate: 5.",
+       "AS Roma – Juventus: piață 0.536, formă 0.65, H2H 1 → p 0.674; Roma fără Mancini (accidentat), Juventus neverificat."
+      ],
+      "p": 67,
+      "pm": 54,
+      "pf": 65,
+      "ph": 100,
+      "val": 11
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 10.04,
+    "sansa": 16.4,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Motherwell – Dundee FC",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Dundee FC peste 0.5 goluri",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Motherwell dă 1,1 și primește 1,5 goluri pe meci; Dundee FC dă 1,1 și primește 2,5.",
+       "Dundee FC marchează 1,1 pe meci, iar Motherwell primește 1,5.",
+       "Meciuri directe analizate: 5.",
+       "Motherwell – Dundee FC: piață 0.671, formă 0.8, H2H 0.8 → p 0.749; absențe neverificate."
+      ],
+      "p": 75,
+      "pm": 67,
+      "pf": 80,
+      "ph": 80,
+      "val": 2,
+      "rezultat": "Motherwell–Dundee FC 2-0",
+      "cade": true
+     },
+     {
+      "ora": "22:30",
+      "meci": "Arouca – Casa Pia",
+      "liga": "Liga Portugal",
+      "selectie": "X2",
+      "cota": 1.67,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Arouca dă 1,2 și primește 1,2 goluri pe meci; Casa Pia dă 0,9 și primește 1,0.",
+       "Diferența de goluri pe meci: Arouca 0,0, Casa Pia -0,1.",
+       "Meciuri directe analizate: 5.",
+       "Arouca – Casa Pia: piață 0.565, formă 0.65, H2H 1 → p 0.686; absențe neverificate."
+      ],
+      "p": 69,
+      "pm": 56,
+      "pf": 65,
+      "ph": 100,
+      "val": 9
+     },
+     {
+      "ora": "16:30",
+      "meci": "Mainz – FC Koln",
+      "liga": "Bundesliga",
+      "selectie": "X2",
+      "cota": 1.75,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Mainz dă 1,5 și primește 2,4 goluri pe meci; FC Koln dă 1,9 și primește 1,3.",
+       "Diferența de goluri pe meci: Mainz -0,9, FC Koln 0,6.",
+       "Meciuri directe analizate: 5.",
+       "Mainz – FC Koln: piață 0.54, formă 0.65, H2H 1 → p 0.676; absențe neverificate."
+      ],
+      "p": 68,
+      "pm": 54,
+      "pf": 65,
+      "ph": 100,
+      "val": 10,
+      "rezultat": "Mainz–FC Koln 2-2",
+      "cade": false
+     },
+     {
+      "ora": "16:00",
+      "meci": "Petrolul Ploiesti – Voluntari",
+      "liga": "SuperLiga",
+      "selectie": "Voluntari peste 0.5 goluri",
+      "cota": 1.49,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Petrolul Ploiesti dă 1,6 și primește 0,6 goluri pe meci; Voluntari dă 1,0 și primește 1,6.",
+       "Voluntari marchează 1,0 pe meci, iar Petrolul Ploiesti primește 0,6.",
+       "Meciuri directe analizate: 5.",
+       "Petrolul Ploiesti – Voluntari: piață 0.624, formă 0.65, H2H 0.8 → p 0.669; absențe neverificate."
+      ],
+      "p": 67,
+      "pm": 62,
+      "pf": 65,
+      "ph": 80,
+      "val": 0,
+      "rezultat": "Petrolul Ploiesti–Voluntari 4-1",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "SK Beveren – Mechelen",
+      "liga": "Pro League",
+      "selectie": "Peste 2.5",
+      "cota": 1.67,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): SK Beveren dă 1,5 și primește 1,4 goluri pe meci; Mechelen dă 1,7 și primește 2,3.",
+       "Meciurile SK Beveren au în medie 2,9 goluri, cele ale Mechelen 4,0.",
+       "Meciuri directe analizate: 5.",
+       "SK Beveren – Mechelen: piață 0.565, formă 0.7, H2H 1 → p 0.706; absențe neverificate."
+      ],
+      "p": 71,
+      "pm": 56,
+      "pf": 70,
+      "ph": 100,
+      "val": 11,
+      "rezultat": "SK Beveren–Mechelen 1-1",
+      "cade": true
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-18-rezumat",
   "data": "2026-12-18",
   "tip": "rezumat",
