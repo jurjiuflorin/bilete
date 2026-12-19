@@ -313,5 +313,20 @@
   "status": "pierdut",
   "rezultat": "Frosinone–Lazio 2-6 · CFR Cluj–Corvinul Hunedoara 1-1 (9 cornere) · Lecce–Inter Milano 1-5 (9 cornere) · West Bromwich Albion–Sheffield United 2-0 · Farul Constanta–FC Arges 3-1 · Bayern Munchen–Werder Bremen 2-0",
   "at": "2026-12-18T22:57:40.578Z"
+ },
+ "2026-12-19-challenge": {
+  "status": "câștigat",
+  "rezultat": "Bristol City–Cardiff City 1-4",
+  "at": "2026-12-19T17:47:02.983Z"
+ },
+ "2026-12-19-cota5": {
+  "status": "pierdut",
+  "rezultat": "SK Beveren–Mechelen 1-1 · Mainz–FC Koln 2-2",
+  "at": "2026-12-19T17:47:04.275Z"
+ },
+ "2026-12-19-cota10": {
+  "status": "pierdut",
+  "rezultat": "Motherwell–Dundee FC 2-0 · Mainz–FC Koln 2-2 · Petrolul Ploiesti–Voluntari 4-1 · SK Beveren–Mechelen 1-1",
+  "at": "2026-12-19T17:47:04.979Z"
  }
 }
