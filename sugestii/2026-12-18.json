@@ -12,7 +12,9 @@
     "sel": "Peste 1.5 goluri",
     "od": 1.37,
     "p": 0.718,
-    "why": "West Bromwich Albion dă 1,5 și primește 1 goluri pe meci; Sheffield United dă 1,6 și primește 1,1."
+    "why": "West Bromwich Albion dă 1,5 și primește 1 goluri pe meci; Sheffield United dă 1,6 și primește 1,1.",
+    "rez": "won",
+    "scor": "2-0"
    },
    {
     "id": 15088156,
@@ -22,7 +24,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.46,
     "p": 0.682,
-    "why": "Lecce dă 0,9 și primește 1,9 goluri pe meci; Inter Milano dă 2,9 și primește 1,6."
+    "why": "Lecce dă 0,9 și primește 1,9 goluri pe meci; Inter Milano dă 2,9 și primește 1,6.",
+    "rez": "won",
+    "scor": "1-5"
    },
    {
     "id": 15088154,
@@ -32,7 +36,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.38,
     "p": 0.67,
-    "why": "Frosinone dă 2,3 și primește 1,7 goluri pe meci; Lazio dă 2,3 și primește 0,9."
+    "why": "Frosinone dă 2,3 și primește 1,7 goluri pe meci; Lazio dă 2,3 și primește 0,9.",
+    "rez": "won",
+    "scor": "2-6"
    },
    {
     "id": 15072993,
@@ -42,7 +48,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.68,
     "p": 0.629,
-    "why": "Telstar dă 1,3 și primește 2,1 goluri pe meci; Willem II Tilburg dă 0,9 și primește 2,7."
+    "why": "Telstar dă 1,3 și primește 2,1 goluri pe meci; Willem II Tilburg dă 0,9 și primește 2,7.",
+    "rez": "lost",
+    "scor": "2-0"
    },
    {
     "id": 15103409,
@@ -52,7 +60,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.52,
     "p": 0.596,
-    "why": "Kasımpasa dă 1,5 și primește 1,1 goluri pe meci; Fenerbahce dă 2,6 și primește 1."
+    "why": "Kasımpasa dă 1,5 și primește 1,1 goluri pe meci; Fenerbahce dă 2,6 și primește 1.",
+    "rez": "lost",
+    "scor": "0-0"
    }
   ],
   "gg": [
@@ -64,7 +74,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.36,
     "p": 0.678,
-    "why": "Frosinone marchează 2,3 și primește 1,7 pe meci; Lazio marchează 2,3 și primește 0,9."
+    "why": "Frosinone marchează 2,3 și primește 1,7 pe meci; Lazio marchează 2,3 și primește 0,9.",
+    "rez": "won",
+    "scor": "2-6"
    },
    {
     "id": 15088128,
@@ -74,7 +86,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.47,
     "p": 0.652,
-    "why": "Bayern Munchen marchează 2,5 și primește 1 pe meci; Werder Bremen marchează 1,9 și primește 1,8."
+    "why": "Bayern Munchen marchează 2,5 și primește 1 pe meci; Werder Bremen marchează 1,9 și primește 1,8.",
+    "rez": "lost",
+    "scor": "2-0"
    },
    {
     "id": 15072999,
@@ -84,7 +98,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.58,
     "p": 0.619,
-    "why": "Antwerp marchează 1,6 și primește 2,1 pe meci; Leuven marchează 1,1 și primește 1,4."
+    "why": "Antwerp marchează 1,6 și primește 2,1 pe meci; Leuven marchează 1,1 și primește 1,4.",
+    "rez": "lost",
+    "scor": "1-0"
    },
    {
     "id": 15072993,
@@ -94,7 +110,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.7,
     "p": 0.618,
-    "why": "Telstar marchează 1,3 și primește 2,1 pe meci; Willem II Tilburg marchează 0,9 și primește 2,7."
+    "why": "Telstar marchează 1,3 și primește 2,1 pe meci; Willem II Tilburg marchează 0,9 și primește 2,7.",
+    "rez": "lost",
+    "scor": "2-0"
    },
    {
     "id": 15103410,
@@ -104,7 +122,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.67,
     "p": 0.614,
-    "why": "Amedspor marchează 2,3 și primește 1,3 pe meci; Goztepe marchează 1,8 și primește 1,5."
+    "why": "Amedspor marchează 2,3 și primește 1,3 pe meci; Goztepe marchează 1,8 și primește 1,5.",
+    "rez": "lost",
+    "scor": "3-0"
    }
   ],
   "cornere": [
@@ -116,7 +136,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.36,
     "p": 0.769,
-    "why": "Media cornerelor: Amedspor 5,5, Goztepe 5,3, adică 10,8 pe meci."
+    "why": "Media cornerelor: Amedspor 5,5, Goztepe 5,3, adică 10,8 pe meci.",
+    "rez": "won",
+    "scor": "3-0",
+    "total": 9
    },
    {
     "id": 15088164,
@@ -126,7 +149,10 @@
     "sel": "Peste 7.5 cornere",
     "od": 1.37,
     "p": 0.73,
-    "why": "Media cornerelor: CFR Cluj 4,3, Corvinul Hunedoara 5,6, adică 9,9 pe meci."
+    "why": "Media cornerelor: CFR Cluj 4,3, Corvinul Hunedoara 5,6, adică 9,9 pe meci.",
+    "rez": "won",
+    "scor": "1-1",
+    "total": 9
    },
    {
     "id": 15088154,
@@ -136,7 +162,10 @@
     "sel": "Peste 9.5 cornere",
     "od": 1.44,
     "p": 0.723,
-    "why": "Media cornerelor: Frosinone 7,1, Lazio 5,3, adică 12,4 pe meci."
+    "why": "Media cornerelor: Frosinone 7,1, Lazio 5,3, adică 12,4 pe meci.",
+    "rez": "lost",
+    "scor": "2-6",
+    "total": 9
    },
    {
     "id": 15088156,
@@ -146,7 +175,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.52,
     "p": 0.69,
-    "why": "Media cornerelor: Lecce 4,7, Inter Milano 6,2, adică 10,9 pe meci."
+    "why": "Media cornerelor: Lecce 4,7, Inter Milano 6,2, adică 10,9 pe meci.",
+    "rez": "won",
+    "scor": "1-5",
+    "total": 9
    },
    {
     "id": 15073000,
@@ -156,7 +188,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.43,
     "p": 0.68,
-    "why": "Media cornerelor: West Bromwich Albion 6,2, Sheffield United 4,1, adică 10,3 pe meci."
+    "why": "Media cornerelor: West Bromwich Albion 6,2, Sheffield United 4,1, adică 10,3 pe meci.",
+    "rez": "lost",
+    "scor": "2-0",
+    "total": 8
    }
   ],
   "sub": [
@@ -168,7 +203,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.36,
     "p": 0.721,
-    "why": "Frosinone dă 2,3 și primește 1,7 goluri pe meci; Lazio dă 2,3 și primește 0,9. Se urmărește doar pentru statistică."
+    "why": "Frosinone dă 2,3 și primește 1,7 goluri pe meci; Lazio dă 2,3 și primește 0,9. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "2-6"
    },
    {
     "id": 15088164,
@@ -178,7 +215,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.4,
     "p": 0.702,
-    "why": "CFR Cluj dă 1,2 și primește 1,4 goluri pe meci; Corvinul Hunedoara dă 1,4 și primește 0,9. Se urmărește doar pentru statistică."
+    "why": "CFR Cluj dă 1,2 și primește 1,4 goluri pe meci; Corvinul Hunedoara dă 1,4 și primește 0,9. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-1"
    },
    {
     "id": 15088128,
@@ -188,7 +227,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.51,
     "p": 0.661,
-    "why": "Bayern Munchen dă 2,5 și primește 1 goluri pe meci; Werder Bremen dă 1,9 și primește 1,8. Se urmărește doar pentru statistică."
+    "why": "Bayern Munchen dă 2,5 și primește 1 goluri pe meci; Werder Bremen dă 1,9 și primește 1,8. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "2-0"
    },
    {
     "id": 15072999,
@@ -198,7 +239,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.45,
     "p": 0.624,
-    "why": "Antwerp dă 1,6 și primește 2,1 goluri pe meci; Leuven dă 1,1 și primește 1,4. Se urmărește doar pentru statistică."
+    "why": "Antwerp dă 1,6 și primește 2,1 goluri pe meci; Leuven dă 1,1 și primește 1,4. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-0"
    },
    {
     "id": 15103410,
@@ -208,7 +251,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.37,
     "p": 0.621,
-    "why": "Amedspor dă 2,3 și primește 1,3 goluri pe meci; Goztepe dă 1,8 și primește 1,5. Se urmărește doar pentru statistică."
+    "why": "Amedspor dă 2,3 și primește 1,3 goluri pe meci; Goztepe dă 1,8 și primește 1,5. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "3-0"
    }
   ]
  }
