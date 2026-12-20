@@ -1,5 +1,351 @@
 [
  {
+  "id": "2026-12-20-rezumat",
+  "data": "2026-12-20",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 20 decembrie: 2 câștigate, 3 pierdute",
+  "intro": "Pariul zilei pierdut · Challenge 1.40 pierdut · Cotă 2 câștigat · Cotă 5 pierdut · Cotă 10 câștigat",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Pariul zilei: Genoa – Udinese Genoa–Udinese 0-2 (Genoa câștigă)",
+     "Challenge 1.40: Torino FC – Cagliari Torino FC–Cagliari 1-0 (Peste 1.5)",
+     "Cotă 5: Nottingham Forest – Everton Nottingham Forest–Everton 2-1 (X2)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 14."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "8 bilete câștigate din 19 validate (42%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 2.22,
+    "sansa": 55.1,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "19:00",
+      "meci": "Genoa – Udinese",
+      "liga": "Serie A",
+      "selectie": "Genoa câștigă",
+      "cota": 2.22,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Genoa dă 1,0 și primește 1,5 goluri pe meci; Udinese dă 0,8 și primește 2,2.",
+       "Diferența de goluri pe meci: Genoa -0,5, Udinese -1,4.",
+       "Meciuri directe analizate: 5.",
+       "Genoa – Udinese: piață 0.428, formă 0.55, H2H 0.8 → p 0.551; absențe neverificate"
+      ],
+      "p": 55,
+      "pm": 43,
+      "pf": 55,
+      "ph": 80,
+      "val": 10,
+      "rezultat": "Genoa–Udinese 0-2",
+      "cade": true
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.35,
+    "sansa": 80,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "16:00",
+      "meci": "Torino FC – Cagliari",
+      "liga": "Serie A",
+      "selectie": "Peste 1.5",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Torino FC dă 1,6 și primește 1,7 goluri pe meci; Cagliari dă 0,6 și primește 1,9.",
+       "Meciurile Torino FC au în medie 3,3 goluri, cele ale Cagliari 2,5.",
+       "Meciuri directe analizate: 5.",
+       "Torino FC – Cagliari: piață 0.7, formă 0.8, H2H 1 → p 0.8; absențe neverificate"
+      ],
+      "p": 80,
+      "pm": 70,
+      "pf": 80,
+      "ph": 100,
+      "val": 6,
+      "rezultat": "Torino FC–Cagliari 1-0",
+      "cade": true
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.86,
+    "sansa": 56.9,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "17:30",
+      "meci": "CD Nacional – Moreirense",
+      "liga": "Liga Portugal",
+      "selectie": "CD Nacional peste 0.5 goluri",
+      "cota": 1.34,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): CD Nacional dă 0,8 și primește 1,7 goluri pe meci; Moreirense dă 1,3 și primește 1,5.",
+       "CD Nacional marchează 0,8 pe meci, iar Moreirense primește 1,5.",
+       "Meciuri directe analizate: 5.",
+       "CD Nacional – Moreirense: piață 0.691, formă 0.8, H2H 0.8 → p 0.756; absențe neverificate"
+      ],
+      "p": 76,
+      "pm": 69,
+      "pf": 80,
+      "ph": 80,
+      "val": 1,
+      "rezultat": "CD Nacional–Moreirense 1-1",
+      "cade": false
+     },
+     {
+      "ora": "19:00",
+      "meci": "Genoa – Udinese",
+      "liga": "Serie A",
+      "selectie": "Peste 1.5",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Genoa dă 1,0 și primește 1,5 goluri pe meci; Udinese dă 0,8 și primește 2,2.",
+       "Meciurile Genoa au în medie 2,5 goluri, cele ale Udinese 3,0.",
+       "Meciuri directe analizate: 5.",
+       "Genoa – Udinese: piață 0.68, formă 0.8, H2H 0.8 → p 0.752; absențe neverificate"
+      ],
+      "p": 75,
+      "pm": 68,
+      "pf": 80,
+      "ph": 80,
+      "val": 3,
+      "rezultat": "Genoa–Udinese 0-2",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.56,
+    "sansa": 27.1,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "16:30",
+      "meci": "Freiburg – Stuttgart",
+      "liga": "Bundesliga",
+      "selectie": "Peste 7.5 cornere",
+      "cota": 1.37,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,5 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Freiburg – Stuttgart: piață 0.679, formă 0.821, H2H None → p 0.75; absențe neverificate"
+      ],
+      "p": 75,
+      "pm": 68,
+      "pf": 82,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Freiburg–Stuttgart 2-1",
+      "cade": false
+     },
+     {
+      "ora": "20:15",
+      "meci": "Westerlo – Gent",
+      "liga": "Pro League",
+      "selectie": "X2",
+      "cota": 1.39,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Westerlo dă 1,8 și primește 2,2 goluri pe meci; Gent dă 1,4 și primește 1,1.",
+       "Diferența de goluri pe meci: Westerlo -0,4, Gent 0,3.",
+       "Meciuri directe analizate: 5.",
+       "Westerlo – Gent: piață 0.675, formă 0.7, H2H 1 → p 0.75; absențe neverificate"
+      ],
+      "p": 75,
+      "pm": 68,
+      "pf": 70,
+      "ph": 100,
+      "val": 3
+     },
+     {
+      "ora": "20:00",
+      "meci": "Dinamo Bucuresti – Rapid Bucuresti",
+      "liga": "SuperLiga",
+      "selectie": "Rapid Bucuresti peste 0.5 goluri",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Dinamo Bucuresti dă 1,8 și primește 1,3 goluri pe meci; Rapid Bucuresti dă 1,7 și primește 0,9.",
+       "Rapid Bucuresti marchează 1,7 pe meci, iar Dinamo Bucuresti primește 1,3.",
+       "Meciuri directe analizate: 5.",
+       "Dinamo Bucuresti – Rapid Bucuresti: piață 0.642, formă 0.75, H2H 0.8 → p 0.717; absențe neverificate"
+      ],
+      "p": 72,
+      "pm": 64,
+      "pf": 75,
+      "ph": 80,
+      "val": 3
+     },
+     {
+      "ora": "16:00",
+      "meci": "Nottingham Forest – Everton",
+      "liga": "Premier League",
+      "selectie": "X2",
+      "cota": 1.65,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Nottingham Forest dă 1,1 și primește 1,5 goluri pe meci; Everton dă 1,6 și primește 1,5.",
+       "Diferența de goluri pe meci: Nottingham Forest -0,4, Everton 0,1.",
+       "Meciuri directe analizate: 5.",
+       "Nottingham Forest – Everton: piață 0.577, formă 0.7, H2H 0.8 → p 0.671; absențe neverificate"
+      ],
+      "p": 67,
+      "pm": 58,
+      "pf": 70,
+      "ph": 80,
+      "val": 6,
+      "rezultat": "Nottingham Forest–Everton 2-1",
+      "cade": true
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.13,
+    "sansa": 11.8,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "16:30",
+      "meci": "Rangers – Hearts",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Hearts peste 0.5 goluri",
+      "cota": 1.42,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Rangers dă 2,4 și primește 0,8 goluri pe meci; Hearts dă 3,1 și primește 1,3.",
+       "Hearts marchează 3,1 pe meci, iar Rangers primește 0,8.",
+       "Meciuri directe analizate: 5.",
+       "Rangers – Hearts: piață 0.655, formă 0.8, H2H 1 → p 0.72; absențe neverificate"
+      ],
+      "p": 72,
+      "pm": 66,
+      "pf": 80,
+      "ph": 100,
+      "val": 2,
+      "rezultat": "Rangers–Hearts 4-1",
+      "cade": false
+     },
+     {
+      "ora": "15:30",
+      "meci": "Cambuur – Groningen",
+      "liga": "Eredivisie",
+      "selectie": "Peste 2.5",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Cambuur dă 2,5 și primește 1,7 goluri pe meci; Groningen dă 2,3 și primește 2,7.",
+       "Meciurile Cambuur au în medie 4,2 goluri, cele ale Groningen 5,0.",
+       "Meciuri directe analizate: 5.",
+       "Cambuur – Groningen: piață 0.678, formă 0.8, H2H 0.6 → p 0.711; absențe neverificate"
+      ],
+      "p": 71,
+      "pm": 68,
+      "pf": 80,
+      "ph": 60,
+      "val": 0,
+      "rezultat": "Cambuur–Groningen 1-2",
+      "cade": false
+     },
+     {
+      "ora": "22:30",
+      "meci": "Santa Clara – Vitoria Guimaraes",
+      "liga": "Liga Portugal",
+      "selectie": "Peste 1.5",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Santa Clara dă 1,3 și primește 1,2 goluri pe meci; Vitoria Guimaraes dă 1,1 și primește 0,8.",
+       "Meciurile Santa Clara au în medie 2,5 goluri, cele ale Vitoria Guimaraes 1,9.",
+       "Meciuri directe analizate: 5.",
+       "Santa Clara – Vitoria Guimaraes: piață 0.676, formă 0.7, H2H 0.8 → p 0.71; absențe neverificate"
+      ],
+      "p": 71,
+      "pm": 68,
+      "pf": 70,
+      "ph": 80,
+      "val": 0,
+      "rezultat": "Santa Clara–Vitoria Guimaraes 1-1",
+      "cade": false
+     },
+     {
+      "ora": "14:00",
+      "meci": "Aberdeen – Celtic",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Celtic câștigă",
+      "cota": 1.46,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Aberdeen dă 1,2 și primește 2,0 goluri pe meci; Celtic dă 2,4 și primește 1,5.",
+       "Diferența de goluri pe meci: Aberdeen -0,8, Celtic 0,9.",
+       "Meciuri directe analizate: 5.",
+       "Aberdeen – Celtic: piață 0.644, formă 0.7, H2H 0.8 → p 0.698; absențe neverificate"
+      ],
+      "p": 70,
+      "pm": 64,
+      "pf": 70,
+      "ph": 80,
+      "val": 1,
+      "rezultat": "Aberdeen–Celtic 0-3",
+      "cade": false
+     },
+     {
+      "ora": "20:00",
+      "meci": "Estrela Amadora – Maritimo",
+      "liga": "Liga Portugal",
+      "selectie": "Maritimo peste 0.5 goluri",
+      "cota": 1.45,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Estrela Amadora dă 1,0 și primește 1,5 goluri pe meci; Maritimo dă 1,2 și primește 2,0.",
+       "Maritimo marchează 1,2 pe meci, iar Estrela Amadora primește 1,5.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Estrela Amadora – Maritimo: piață 0.642, formă 0.75, H2H None → p 0.696; absențe neverificate"
+      ],
+      "p": 70,
+      "pm": 64,
+      "pf": 75,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Estrela Amadora–Maritimo 1-1",
+      "cade": false
+     },
+     {
+      "ora": "17:45",
+      "meci": "Go Ahead Eagles – Ajax Amsterdam",
+      "liga": "Eredivisie",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.55,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,8 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Go Ahead Eagles – Ajax Amsterdam: piață 0.594, formă 0.74, H2H None → p 0.667; absențe neverificate"
+      ],
+      "p": 67,
+      "pm": 59,
+      "pf": 74,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Go Ahead Eagles–Ajax Amsterdam 0-0",
+      "cade": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-19-rezumat",
   "data": "2026-12-19",
   "tip": "rezumat",
