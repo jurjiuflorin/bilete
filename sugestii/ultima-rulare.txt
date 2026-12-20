@@ -1,3 +1,4 @@
-exista deja sugestii/2026-12-19.json
-exista deja candidati/2026-12-19.json
+prea devreme pentru lista zilei 2
+prea devreme 2
+judecat 2026-12-19.json
 index 50 zile
