@@ -6613,10 +6613,10 @@
   "tip": "Pariul zilei",
   "cota": 2.22,
   "sansa": 0.551,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "9905-ND6KKI",
   "selectii": "19:00 Genoa – Udinese: Genoa câștigă (2.22)",
-  "rezultat": "",
+  "rezultat": "Genoa–Udinese 0-2",
   "motive": [
    "Genoa – Udinese: piață 0.428, formă 0.55, H2H 0.8 → p 0.551; absențe neverificate"
   ],
@@ -6655,10 +6655,10 @@
   "tip": "Cotă 10",
   "cota": 9.13,
   "sansa": 0.1178,
-  "status": "în așteptare",
+  "status": "câștigat",
   "cod": "9915-KKI81Y",
   "selectii": "16:30 Rangers – Hearts: Hearts peste 0.5 goluri (1.42) · 15:30 Cambuur – Groningen: Peste 2.5 (1.40) · 22:30 Santa Clara – Vitoria Guimaraes: Peste 1.5 (1.40) · 14:00 Aberdeen – Celtic: Celtic câștigă (1.46) · 20:00 Estrela Amadora – Maritimo: Maritimo peste 0.5 goluri (1.45) · 17:45 Go Ahead Eagles – Ajax Amsterdam: Peste 9.5 cornere (1.55)",
-  "rezultat": "",
+  "rezultat": "Rangers–Hearts 4-1 · Cambuur–Groningen 1-2 · Santa Clara–Vitoria Guimaraes 1-1 · Aberdeen–Celtic 0-3 · Estrela Amadora–Maritimo 1-1 · Go Ahead Eagles–Ajax Amsterdam 0-0 (18 cornere)",
   "motive": [
    "Rangers – Hearts: piață 0.655, formă 0.8, H2H 1 → p 0.72; absențe neverificate",
    "Cambuur – Groningen: piață 0.678, formă 0.8, H2H 0.6 → p 0.711; absențe neverificate",
