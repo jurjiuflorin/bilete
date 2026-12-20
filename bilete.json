@@ -6566,5 +6566,115 @@
    15088190
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-20-challenge",
+  "data": "2026-12-20",
+  "tip": "Challenge 1.40",
+  "cota": 1.35,
+  "sansa": 0.8,
+  "status": "în așteptare",
+  "cod": "991M-KKVCS1",
+  "selectii": "16:00 Torino FC – Cagliari: Peste 1.5 (1.35)",
+  "rezultat": "",
+  "motive": [
+   "Torino FC – Cagliari: piață 0.7, formă 0.8, H2H 1 → p 0.8; absențe neverificate"
+  ],
+  "ids": [
+   15088160
+  ],
+  "sport": "fotbal",
+  "ciclu": 12,
+  "pas": 3
+ },
+ {
+  "id": "2026-12-20-cota2",
+  "data": "2026-12-20",
+  "tip": "Cotă 2",
+  "cota": 1.86,
+  "sansa": 0.5685,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "17:30 CD Nacional – Moreirense: CD Nacional peste 0.5 goluri (1.34) · 19:00 Genoa – Udinese: Peste 1.5 (1.39)",
+  "rezultat": "",
+  "motive": [
+   "CD Nacional – Moreirense: piață 0.691, formă 0.8, H2H 0.8 → p 0.756; absențe neverificate",
+   "Genoa – Udinese: piață 0.68, formă 0.8, H2H 0.8 → p 0.752; absențe neverificate"
+  ],
+  "ids": [
+   15103397,
+   15088155
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-20-pariu",
+  "data": "2026-12-20",
+  "tip": "Pariul zilei",
+  "cota": 2.22,
+  "sansa": 0.551,
+  "status": "în așteptare",
+  "cod": "9905-ND6KKI",
+  "selectii": "19:00 Genoa – Udinese: Genoa câștigă (2.22)",
+  "rezultat": "",
+  "motive": [
+   "Genoa – Udinese: piață 0.428, formă 0.55, H2H 0.8 → p 0.551; absențe neverificate"
+  ],
+  "ids": [
+   15088155
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-20-cota5",
+  "data": "2026-12-20",
+  "tip": "Cotă 5",
+  "cota": 4.56,
+  "sansa": 0.2706,
+  "status": "în așteptare",
+  "cod": "9912-KKOYEB",
+  "selectii": "16:30 Freiburg – Stuttgart: Peste 7.5 cornere (1.37) · 20:15 Westerlo – Gent: X2 (1.39) · 20:00 Dinamo Bucuresti – Rapid Bucuresti: Rapid Bucuresti peste 0.5 goluri (1.45) · 16:00 Nottingham Forest – Everton: X2 (1.65)",
+  "rezultat": "",
+  "motive": [
+   "Freiburg – Stuttgart: piață 0.679, formă 0.821, H2H None → p 0.75; absențe neverificate",
+   "Westerlo – Gent: piață 0.675, formă 0.7, H2H 1 → p 0.75; absențe neverificate",
+   "Dinamo Bucuresti – Rapid Bucuresti: piață 0.642, formă 0.75, H2H 0.8 → p 0.717; absențe neverificate",
+   "Nottingham Forest – Everton: piață 0.577, formă 0.7, H2H 0.8 → p 0.671; absențe neverificate"
+  ],
+  "ids": [
+   15088131,
+   15103417,
+   15088166,
+   15088180
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-20-cota10",
+  "data": "2026-12-20",
+  "tip": "Cotă 10",
+  "cota": 9.13,
+  "sansa": 0.1178,
+  "status": "în așteptare",
+  "cod": "9915-KKI81Y",
+  "selectii": "16:30 Rangers – Hearts: Hearts peste 0.5 goluri (1.42) · 15:30 Cambuur – Groningen: Peste 2.5 (1.40) · 22:30 Santa Clara – Vitoria Guimaraes: Peste 1.5 (1.40) · 14:00 Aberdeen – Celtic: Celtic câștigă (1.46) · 20:00 Estrela Amadora – Maritimo: Maritimo peste 0.5 goluri (1.45) · 17:45 Go Ahead Eagles – Ajax Amsterdam: Peste 9.5 cornere (1.55)",
+  "rezultat": "",
+  "motive": [
+   "Rangers – Hearts: piață 0.655, formă 0.8, H2H 1 → p 0.72; absențe neverificate",
+   "Cambuur – Groningen: piață 0.678, formă 0.8, H2H 0.6 → p 0.711; absențe neverificate",
+   "Santa Clara – Vitoria Guimaraes: piață 0.676, formă 0.7, H2H 0.8 → p 0.71; absențe neverificate",
+   "Aberdeen – Celtic: piață 0.644, formă 0.7, H2H 0.8 → p 0.698; absențe neverificate",
+   "Estrela Amadora – Maritimo: piață 0.642, formă 0.75, H2H None → p 0.696; absențe neverificate",
+   "Go Ahead Eagles – Ajax Amsterdam: piață 0.594, formă 0.74, H2H None → p 0.667; absențe neverificate"
+  ],
+  "ids": [
+   16135058,
+   15103406,
+   15103400,
+   16080124,
+   15103393,
+   15103413
+  ],
+  "sport": "fotbal"
  }
 ]
