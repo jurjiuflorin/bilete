@@ -1,7 +1,7 @@
 turnee potrivite 140 nepotrivite (verifică numele): cehia - extraliga | elvetia - nla | croatia - hmnl | austria - ice league | grecia - a1 | scotia - cupa | grecia - volley league | elvetia - nlb | croatia - premijer liga - gr.a | cehia - 1. liga - gr.a | grecia - cupa superbet | austria - abl | polonia - phl | elvetia - lna | polonia - obl | scotia - cupa challenge | cehia - cupa (f) | polonia - tauron liga | elvetia - cupa | polonia - superliga
-competiții din oferta Superbet NEacoperite (meciuri): anglia am. - national league - sud 12 | anglia - national league 12 | anglia am. - national league - nord 12 | kenya - premier league 6 | jamaica - premier league 6 | scotia - league 1 5 | scotia - league 2 5 | vietnam - v-league 1 4 | uganda - premier league 4 | anglia - efl trophy - playoff 4 | senegal - ligue 1 4 | israel - liga leumit 3 | arabia saudita - 1st division 3 | azerbaidjan - premier league 3 | oman - professional league 3 | spania - primera federacion - gr.1 2 | spania - primera federacion - gr.2 2 | spania - segunda federacion - gr.4 2 | nigeria - premier league 2 | israel - liga alef - nord 2 | italia - campionato primavera 1 2 | spania am. - tercera division - gr.9 2 | etiopia - premier league 2 | kenya - super league 2 | sierra leone - premier league 2 | myanmar - national league 1 | albania - kategoria superiore 1 | spania - segunda federacion - gr.5 1 | spania - segunda federacion - gr.3 1 | spania - segunda federacion - gr.2 1 | rwanda - national league 1 | anglia am. - southern league - pd central 1 | premier league international cup - gr.c 1 | grecia - gamma ethniki - gr.8 1 | spania am. - tercera division - gr.5 1 | arabia saudita - second division - gr.b 1 | israel - liga alef - sud 1 | portugalia - campeonato de portugal - gr.c 1 | india - i-league 1 | argentina - primera b - playoff - promovare 1
-zile în feed {"2026-12-20":734,"2026-12-21":394,"2026-12-22":118,"2026-12-26":121,"2026-12-27":28,"2026-12-23":75,"2026-12-25":4,"2026-12-24":16} chei events ligi potrivite în feed 188
-evenimente 1490 meciuri în ligile alese 151
+competiții din oferta Superbet NEacoperite (meciuri): anglia am. - national league - sud 12 | anglia - national league 12 | anglia am. - national league - nord 12 | anglia am. - premier league 2 - divizia 1 7 | kenya - premier league 6 | scotia - league 1 5 | scotia - league 2 5 | tunisia - ligue 2 - gr.a 5 | vietnam - v-league 1 4 | uganda - premier league 4 | anglia - efl trophy - playoff 4 | oman - professional league 4 | israel - liga leumit 3 | arabia saudita - 1st division 3 | azerbaidjan - premier league 3 | italia - campionato primavera 1 2 | bahrain - king's cup 2 | jamaica - premier league 2 | etiopia - premier league 2 | kenya - super league 2 | antigua&barbuda - premier division 2 | myanmar - national league 1 | anglia am. - southern league - pd central 1 | nigeria - premier league 1 | premier league international cup - gr.c 1 | portugalia - campeonato de portugal - gr.c 1 | india - i-league 1 | tunisia - ligue 2 - gr.b 1 | norvegia - 1.division - playoff promovare 1 | guatemala - liga nacional - apertura - playoff 1 | camerun - elite one 1 | albania - kategoria e pare 1 | aruba - divizia de onoare 1 | surinam - major league 1 | africa de sud - premiership 1
+zile în feed {"2026-12-20":288,"2026-12-21":531,"2026-12-22":166,"2026-12-26":129,"2026-12-27":31,"2026-12-23":88,"2026-12-25":4,"2026-12-24":16,"2026-12-28":1} chei events ligi potrivite în feed 148
+evenimente 1254 meciuri în ligile alese 118
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
@@ -113,6 +113,7 @@ HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBet
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
+trecerea 2 pentru 37 meciuri fără cote/statistici
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
@@ -148,84 +149,11 @@ HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBet
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-trecerea 2 pentru 71 meciuri fără cote/statistici
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-trecerea 3 pentru 1 meciuri fără cote/statistici
+trecerea 3 pentru 11 meciuri fără cote/statistici
 rămase fără cote după reîncercări: 0
-analizate 151 păstrate (≥3/5 la o piață) 151 vulnerabile 82
+analizate 118 păstrate (≥3/5 la o piață) 118 vulnerabile 68
 ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
-arhivă 1019 scoruri 844
-bilete generator: 69 câștigate 26 pierdute 41
+arhivă 980 scoruri 849
+bilete generator: 69 câștigate 26 pierdute 43
