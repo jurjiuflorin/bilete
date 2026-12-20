@@ -328,5 +328,20 @@
   "status": "pierdut",
   "rezultat": "Motherwell–Dundee FC 2-0 · Mainz–FC Koln 2-2 · Petrolul Ploiesti–Voluntari 4-1 · SK Beveren–Mechelen 1-1",
   "at": "2026-12-19T17:47:04.979Z"
+ },
+ "2026-12-20-challenge": {
+  "status": "pierdut",
+  "rezultat": "Torino FC–Cagliari 1-0",
+  "at": "2026-12-20T19:30:49.692Z"
+ },
+ "2026-12-20-cota2": {
+  "status": "câștigat",
+  "rezultat": "CD Nacional–Moreirense 1-1 · Genoa–Udinese 0-2",
+  "at": "2026-12-20T19:30:49.949Z"
+ },
+ "2026-12-20-cota5": {
+  "status": "pierdut",
+  "rezultat": "Freiburg–Stuttgart 2-1 (14 cornere) · Nottingham Forest–Everton 2-1",
+  "at": "2026-12-20T19:30:50.874Z"
  }
 }
