@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-20",
+ "salvat": "2026-12-20T10:23:57.297Z",
+ "n": 38,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 15088155,
+    "meci": "Genoa – Udinese",
+    "when": "2026-12-20T17:00:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.39,
+    "p": 0.745,
+    "why": "Genoa dă 1 și primește 1,7 goluri pe meci; Udinese dă 1,1 și primește 2,2."
+   },
+   {
+    "id": 15103406,
+    "meci": "Cambuur – Groningen",
+    "when": "2026-12-20T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.4,
+    "p": 0.74,
+    "why": "Cambuur dă 2 și primește 2,2 goluri pe meci; Groningen dă 2,4 și primește 2,4."
+   },
+   {
+    "id": 15103432,
+    "meci": "Celta Vigo – Atletico Madrid",
+    "when": "2026-12-20T15:15:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.39,
+    "p": 0.726,
+    "why": "Celta Vigo dă 0,9 și primește 1,2 goluri pe meci; Atletico Madrid dă 2,2 și primește 1,3."
+   },
+   {
+    "id": 15088160,
+    "meci": "Torino FC – Cagliari",
+    "when": "2026-12-20T14:00:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.35,
+    "p": 0.725,
+    "why": "Torino FC dă 1,4 și primește 1,7 goluri pe meci; Cagliari dă 0,7 și primește 1,4."
+   },
+   {
+    "id": 15103405,
+    "meci": "Feyenoord Rotterdam – Twente",
+    "when": "2026-12-20T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.39,
+    "p": 0.718,
+    "why": "Feyenoord Rotterdam dă 2,8 și primește 1,8 goluri pe meci; Twente dă 2,3 și primește 1,1."
+   }
+  ],
+  "gg": [
+   {
+    "id": 15103406,
+    "meci": "Cambuur – Groningen",
+    "when": "2026-12-20T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.35,
+    "p": 0.741,
+    "why": "Cambuur marchează 2 și primește 2,2 pe meci; Groningen marchează 2,4 și primește 2,4."
+   },
+   {
+    "id": 15103405,
+    "meci": "Feyenoord Rotterdam – Twente",
+    "when": "2026-12-20T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.36,
+    "p": 0.719,
+    "why": "Feyenoord Rotterdam marchează 2,8 și primește 1,8 pe meci; Twente marchează 2,3 și primește 1,1."
+   },
+   {
+    "id": 15103413,
+    "meci": "Go Ahead Eagles – Ajax Amsterdam",
+    "when": "2026-12-20T15:45:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "GG (ambele marchează)",
+    "od": 1.44,
+    "p": 0.675,
+    "why": "Go Ahead Eagles marchează 1,7 și primește 2,3 pe meci; Ajax Amsterdam marchează 2,6 și primește 1,1."
+   },
+   {
+    "id": 15088134,
+    "meci": "Union Berlin – Hoffenheim",
+    "when": "2026-12-20T16:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.41,
+    "p": 0.669,
+    "why": "Union Berlin marchează 0,8 și primește 2,5 pe meci; Hoffenheim marchează 1,5 și primește 1,8."
+   },
+   {
+    "id": 15088152,
+    "meci": "Atalanta – Napoli",
+    "when": "2026-12-20T19:45:00.000Z",
+    "liga": "Serie A",
+    "sel": "GG (ambele marchează)",
+    "od": 1.37,
+    "p": 0.663,
+    "why": "Atalanta marchează 1,9 și primește 1,8 pe meci; Napoli marchează 1,3 și primește 1,1."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 15103415,
+    "meci": "Royale Union SG – Club Brugge",
+    "when": "2026-12-20T17:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.42,
+    "p": 0.81,
+    "why": "Media cornerelor: Royale Union SG 6,3, Club Brugge 8,4, adică 14,7 pe meci."
+   },
+   {
+    "id": 16080124,
+    "meci": "Aberdeen – Celtic",
+    "when": "2026-12-20T12:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.42,
+    "p": 0.786,
+    "why": "Media cornerelor: Aberdeen 5,6, Celtic 8,8, adică 14,4 pe meci."
+   },
+   {
+    "id": 15103405,
+    "meci": "Feyenoord Rotterdam – Twente",
+    "when": "2026-12-20T13:30:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.49,
+    "p": 0.767,
+    "why": "Media cornerelor: Feyenoord Rotterdam 6,3, Twente 6,7, adică 13 pe meci."
+   },
+   {
+    "id": 15088131,
+    "meci": "Freiburg – Stuttgart",
+    "when": "2026-12-20T14:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.37,
+    "p": 0.755,
+    "why": "Media cornerelor: Freiburg 4,3, Stuttgart 6,2, adică 10,5 pe meci."
+   },
+   {
+    "id": 15103412,
+    "meci": "Servette – Young Boys",
+    "when": "2026-12-20T15:30:00.000Z",
+    "liga": "Super League (Elveția)",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.38,
+    "p": 0.754,
+    "why": "Media cornerelor: Servette 5,8, Young Boys 5,9, adică 11,7 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 15103433,
+    "meci": "Deportivo de A Coruna – Real Madrid",
+    "when": "2026-12-20T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.42,
+    "p": 0.733,
+    "why": "Deportivo de A Coruna dă 1,3 și primește 1,5 goluri pe meci; Real Madrid dă 2,6 și primește 0,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15103402,
+    "meci": "NEC Nijmegen – ADO Den Haag",
+    "when": "2026-12-20T11:15:00.000Z",
+    "liga": "Eredivisie",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.35,
+    "p": 0.726,
+    "why": "NEC Nijmegen dă 1,6 și primește 1,6 goluri pe meci; ADO Den Haag dă 1,3 și primește 2,1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15103414,
+    "meci": "Besiktas – Rizespor",
+    "when": "2026-12-20T16:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.36,
+    "p": 0.726,
+    "why": "Besiktas dă 2,5 și primește 1,2 goluri pe meci; Rizespor dă 1,5 și primește 1,4. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15088134,
+    "meci": "Union Berlin – Hoffenheim",
+    "when": "2026-12-20T16:30:00.000Z",
+    "liga": "Bundesliga",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.37,
+    "p": 0.705,
+    "why": "Union Berlin dă 0,8 și primește 2,5 goluri pe meci; Hoffenheim dă 1,5 și primește 1,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15103430,
+    "meci": "Alaves – Elche",
+    "when": "2026-12-20T17:30:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.37,
+    "p": 0.676,
+    "why": "Alaves dă 1,6 și primește 1,5 goluri pe meci; Elche dă 1,1 și primește 1,6. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
