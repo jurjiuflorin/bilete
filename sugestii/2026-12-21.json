@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-21",
+ "salvat": "2026-12-21T10:24:30.280Z",
+ "n": 6,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 15088176,
+    "meci": "Chelsea – Aston Villa",
+    "when": "2026-12-21T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.59,
+    "p": 0.629,
+    "why": "Chelsea dă 2 și primește 1,8 goluri pe meci; Aston Villa dă 1,8 și primește 1,5."
+   },
+   {
+    "id": 15103431,
+    "meci": "Athletic Bilbao – Betis",
+    "when": "2026-12-21T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.61,
+    "p": 0.579,
+    "why": "Athletic Bilbao dă 1,6 și primește 1,1 goluri pe meci; Betis dă 1,8 și primește 1,4."
+   },
+   {
+    "id": 15088169,
+    "meci": "Universitatea Craiova – Otelul Galati",
+    "when": "2026-12-21T18:00:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.66,
+    "p": 0.558,
+    "why": "Universitatea Craiova dă 2,4 și primește 0,7 goluri pe meci; Otelul Galati dă 1,1 și primește 1,5."
+   },
+   {
+    "id": 15103396,
+    "meci": "Famalicao – Porto",
+    "when": "2026-12-21T20:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.8,
+    "p": 0.536,
+    "why": "Famalicao dă 1,4 și primește 1,5 goluri pe meci; Porto dă 2,4 și primește 0,6."
+   },
+   {
+    "id": 15118805,
+    "meci": "Trabzonspor – Kocaelispor",
+    "when": "2026-12-21T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.74,
+    "p": 0.502,
+    "why": "Trabzonspor dă 2,1 și primește 0,7 goluri pe meci; Kocaelispor dă 1,3 și primește 0,9."
+   }
+  ],
+  "gg": [
+   {
+    "id": 15088176,
+    "meci": "Chelsea – Aston Villa",
+    "when": "2026-12-21T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.52,
+    "p": 0.646,
+    "why": "Chelsea marchează 2 și primește 1,8 pe meci; Aston Villa marchează 1,8 și primește 1,5."
+   },
+   {
+    "id": 15103431,
+    "meci": "Athletic Bilbao – Betis",
+    "when": "2026-12-21T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.56,
+    "p": 0.6,
+    "why": "Athletic Bilbao marchează 1,6 și primește 1,1 pe meci; Betis marchează 1,8 și primește 1,4."
+   },
+   {
+    "id": 15103399,
+    "meci": "Rio Ave – Benfica",
+    "when": "2026-12-21T18:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "GG (ambele marchează)",
+    "od": 2.07,
+    "p": 0.501,
+    "why": "Rio Ave marchează 0,9 și primește 1,9 pe meci; Benfica marchează 2,9 și primește 0,9."
+   },
+   {
+    "id": 15118805,
+    "meci": "Trabzonspor – Kocaelispor",
+    "when": "2026-12-21T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "GG (ambele marchează)",
+    "od": 1.85,
+    "p": 0.5,
+    "why": "Trabzonspor marchează 2,1 și primește 0,7 pe meci; Kocaelispor marchează 1,3 și primește 0,9."
+   },
+   {
+    "id": 15103396,
+    "meci": "Famalicao – Porto",
+    "when": "2026-12-21T20:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "GG (ambele marchează)",
+    "od": 2.15,
+    "p": 0.49,
+    "why": "Famalicao marchează 1,4 și primește 1,5 pe meci; Porto marchează 2,4 și primește 0,6."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 15103431,
+    "meci": "Athletic Bilbao – Betis",
+    "when": "2026-12-21T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.37,
+    "p": 0.756,
+    "why": "Media cornerelor: Athletic Bilbao 6,3, Betis 5,4, adică 11,7 pe meci."
+   },
+   {
+    "id": 15103396,
+    "meci": "Famalicao – Porto",
+    "when": "2026-12-21T20:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.56,
+    "p": 0.725,
+    "why": "Media cornerelor: Famalicao 5,1, Porto 6,9, adică 12 pe meci."
+   },
+   {
+    "id": 15103399,
+    "meci": "Rio Ave – Benfica",
+    "when": "2026-12-21T18:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.37,
+    "p": 0.714,
+    "why": "Media cornerelor: Rio Ave 3,3, Benfica 7,4, adică 10,7 pe meci."
+   },
+   {
+    "id": 15088176,
+    "meci": "Chelsea – Aston Villa",
+    "when": "2026-12-21T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.41,
+    "p": 0.7,
+    "why": "Media cornerelor: Chelsea 5,6, Aston Villa 5, adică 10,6 pe meci."
+   },
+   {
+    "id": 15088169,
+    "meci": "Universitatea Craiova – Otelul Galati",
+    "when": "2026-12-21T18:00:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.41,
+    "p": 0.654,
+    "why": "Media cornerelor: Universitatea Craiova 4,2, Otelul Galati 4,5, adică 8,7 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 15118805,
+    "meci": "Trabzonspor – Kocaelispor",
+    "when": "2026-12-21T17:00:00.000Z",
+    "liga": "Süper Lig",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.42,
+    "p": 0.708,
+    "why": "Trabzonspor dă 2,1 și primește 0,7 goluri pe meci; Kocaelispor dă 1,3 și primește 0,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15103399,
+    "meci": "Rio Ave – Benfica",
+    "when": "2026-12-21T18:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.55,
+    "p": 0.697,
+    "why": "Rio Ave dă 0,9 și primește 1,9 goluri pe meci; Benfica dă 2,9 și primește 0,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15103396,
+    "meci": "Famalicao – Porto",
+    "when": "2026-12-21T20:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.38,
+    "p": 0.679,
+    "why": "Famalicao dă 1,4 și primește 1,5 goluri pe meci; Porto dă 2,4 și primește 0,6. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15088169,
+    "meci": "Universitatea Craiova – Otelul Galati",
+    "when": "2026-12-21T18:00:00.000Z",
+    "liga": "SuperLiga",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.47,
+    "p": 0.658,
+    "why": "Universitatea Craiova dă 2,4 și primește 0,7 goluri pe meci; Otelul Galati dă 1,1 și primește 1,5. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15103431,
+    "meci": "Athletic Bilbao – Betis",
+    "when": "2026-12-21T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.53,
+    "p": 0.635,
+    "why": "Athletic Bilbao dă 1,6 și primește 1,1 goluri pe meci; Betis dă 1,8 și primește 1,4. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
