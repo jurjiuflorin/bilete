@@ -1,5 +1,110 @@
 [
  {
+  "id": "2026-12-21-rezumat",
+  "data": "2026-12-21",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 21 decembrie: 0 câștigate, 2 pierdute",
+  "intro": "Challenge 1.40 pierdut · Cotă 2 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Challenge 1.40: Athletic Bilbao – Betis Athletic Bilbao–Betis 2-1 (Peste 8.5 cornere)",
+     "Cotă 2: Chelsea – Aston Villa Chelsea–Aston Villa 0-2 (Peste 8.5 cornere)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 3."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "8 bilete câștigate din 21 validate (38%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.37,
+    "sansa": 75.2,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Athletic Bilbao – Betis",
+      "liga": "LaLiga",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.37,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,7 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Athletic Bilbao – Betis: piață 0.679, formă 0.824 (medie 11.7 cornere) → p 0.752; absențe Yeray (incert) / Betis 5 absenți, fără efect major pe cornere"
+      ],
+      "p": 75,
+      "pm": 68,
+      "pf": 82,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Athletic Bilbao–Betis 2-1",
+      "cade": true
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.88,
+    "sansa": 54.2,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "22:00",
+      "meci": "Athletic Bilbao – Betis",
+      "liga": "LaLiga",
+      "selectie": "Betis peste 0.5 goluri",
+      "cota": 1.33,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Athletic Bilbao dă 2,8 și primește 0,9 goluri pe meci; Betis dă 2,0 și primește 1,1.",
+       "Betis marchează 2,0 pe meci, iar Athletic Bilbao primește 0,9.",
+       "Meciuri directe analizate: 5.",
+       "Athletic Bilbao – Betis: piață 0.7, formă 0.75, H2H 1 → p 0.78; Betis fără Antony, Ceballos, Lo Celso (absențe verificate în meciuri.json)"
+      ],
+      "p": 78,
+      "pm": 70,
+      "pf": 75,
+      "ph": 100,
+      "val": 3,
+      "rezultat": "Athletic Bilbao–Betis 2-1",
+      "cade": false
+     },
+     {
+      "ora": "22:00",
+      "meci": "Chelsea – Aston Villa",
+      "liga": "Premier League",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.41,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,6 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Chelsea – Aston Villa: piață 0.659, formă 0.731 (medie 10.6 cornere) → p 0.695; Chelsea fără Emegha, João Pedro incert"
+      ],
+      "p": 70,
+      "pm": 66,
+      "pf": 73,
+      "ph": null,
+      "val": -1,
+      "rezultat": "Chelsea–Aston Villa 0-2",
+      "cade": true
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-20-rezumat",
   "data": "2026-12-20",
   "tip": "rezumat",
