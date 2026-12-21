@@ -6676,5 +6676,45 @@
    15103413
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-21-challenge",
+  "data": "2026-12-21",
+  "tip": "Challenge 1.40",
+  "cota": 1.37,
+  "sansa": 0.752,
+  "status": "în așteptare",
+  "cod": "990V-ND8G4G",
+  "selectii": "22:00 Athletic Bilbao – Betis: Peste 8.5 cornere (1.37)",
+  "rezultat": "",
+  "motive": [
+   "Athletic Bilbao – Betis: piață 0.679, formă 0.824 (medie 11.7 cornere) → p 0.752; absențe Yeray (incert) / Betis 5 absenți, fără efect major pe cornere"
+  ],
+  "ids": [
+   15103431
+  ],
+  "sport": "fotbal",
+  "ciclu": 13,
+  "pas": 1
+ },
+ {
+  "id": "2026-12-21-cota2",
+  "data": "2026-12-21",
+  "tip": "Cotă 2",
+  "cota": 1.88,
+  "sansa": 0.5421,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "22:00 Athletic Bilbao – Betis: Betis peste 0.5 goluri (1.33) · 22:00 Chelsea – Aston Villa: Peste 8.5 cornere (1.41)",
+  "rezultat": "",
+  "motive": [
+   "Athletic Bilbao – Betis: piață 0.7, formă 0.75, H2H 1 → p 0.78; Betis fără Antony, Ceballos, Lo Celso (absențe verificate în meciuri.json)",
+   "Chelsea – Aston Villa: piață 0.659, formă 0.731 (medie 10.6 cornere) → p 0.695; Chelsea fără Emegha, João Pedro incert"
+  ],
+  "ids": [
+   15103431,
+   15088176
+  ],
+  "sport": "fotbal"
  }
 ]
