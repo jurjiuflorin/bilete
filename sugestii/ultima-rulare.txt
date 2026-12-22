@@ -1,6 +1,3 @@
-evenimente 1249 meciuri azi 2
-scris sugestii/2026-12-22.json { goluri: 2, gg: 2, cornere: 2, sub: 2 }
-evenimente 1375 meciuri 2
-candidati 10 din 2 meciuri
-scris candidati/2026-12-22.json plan { challenge: '1.43 / 0.666' } variante { challenge: 1, cota2: 0, pariu: 0, cota5: 0, cota10: 0 } 1
+exista deja sugestii/2026-12-22.json
+exista deja candidati/2026-12-22.json
 index 53 zile
