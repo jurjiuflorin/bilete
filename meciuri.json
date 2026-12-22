@@ -1,81 +1,53 @@
 {
- "data": "2026-12-21",
- "actualizat": "2026-12-21T06:17:33Z",
+ "data": "2026-12-22",
+ "actualizat": "2026-12-22T06:19:14Z",
  "meciuri": [
   {
-   "data": "2026-12-21",
-   "ora": "19:00",
-   "liga": "Turkey Süper Lig",
-   "gazde": "Trabzonspor",
-   "oaspeti": "Kocaelispor",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-21",
-   "ora": "20:00",
-   "liga": "Romania SuperLiga",
-   "gazde": "U Craiova",
-   "oaspeti": "Otelul",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-21",
+   "data": "2026-12-22",
    "ora": "20:45",
    "liga": "Liga Portugal",
-   "gazde": "Rio Ave",
-   "oaspeti": "Benfica",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
-  },
-  {
-   "data": "2026-12-21",
-   "ora": "22:00",
-   "liga": "Premier League",
-   "gazde": "Chelsea",
-   "oaspeti": "Aston Villa",
-   "loc_gazde": 8,
-   "loc_oaspeti": 9,
+   "gazde": "Sporting Braga",
+   "oaspeti": "Academico Viseu",
+   "loc_gazde": 7,
+   "loc_oaspeti": 8,
    "absenti_gazde": [
-    "Emegha (atacant) – accidentat la ischiogambieri, lipsește câteva săptămâni",
-    "João Pedro (atacant) – accidentare musculară, incert",
-    "Caicedo (mijlocaș) – lovitură la șold, probabil apt"
-   ],
-   "absenti_oaspeti": [],
-   "nota": "Absențe Aston Villa neverificate; situația Chelsea după conferința din 17.12"
-  },
-  {
-   "data": "2026-12-21",
-   "ora": "22:00",
-   "liga": "LaLiga",
-   "gazde": "Athletic Bilbao",
-   "oaspeti": "Betis",
-   "loc_oaspeti": 4,
-   "absenti_gazde": [
-    "Yeray (fundaș) – accidentare musculară, incert"
+    "Lagerbielke (fundaș central) – accidentat",
+    "Barisic (fundaș central) – accidentat",
+    "Niakaté (fundaș central) – accidentat",
+    "Jonas Wind (atacant) – accidentat",
+    "Tommy Marqués – accidentat"
    ],
    "absenti_oaspeti": [
-    "Antony (extremă) – accidentat",
-    "Ceballos (mijlocaș) – accidentat",
-    "Lo Celso (mijlocaș) – accidentat",
-    "Valentín Gómez (fundaș) – accidentat",
-    "Fornals (mijlocaș) – incert"
+    "Hugo Gambor – accidentare gravă la genunchi",
+    "Luís Silva (mijlocaș) – suspendat",
+    "Rúben Pereira – accidentat",
+    "Miguel Brau – accidentat",
+    "Bouldini – accidentat"
    ],
-   "nota": ""
+   "marcatori_gazde": "Pau Víctor (6 goluri în campionat)",
+   "marcatori_oaspeti": "André Clóvis (5 goluri în campionat)",
+   "nota": "Viseu nu a mai câștigat de 4 etape; Braga a pierdut cu 3-2 la Benfica în ultima etapă."
   },
   {
-   "data": "2026-12-21",
+   "data": "2026-12-22",
    "ora": "22:45",
    "liga": "Liga Portugal",
-   "gazde": "Famalicao",
-   "oaspeti": "FC Porto",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "gazde": "Sporting Lisabona",
+   "oaspeti": "Estoril",
+   "loc_gazde": 3,
+   "loc_oaspeti": 18,
+   "absenti_gazde": [
+    "Maxi Araújo (fundaș/extremă) – suspendat",
+    "Nuno Santos – fără condiție fizică",
+    "Debast (fundaș central) – suspendat (o singură sursă)"
+   ],
+   "absenti_oaspeti": [
+    "Fabrício Garcia – accidentat",
+    "Salazar – accidentat"
+   ],
+   "marcatori_gazde": "",
+   "marcatori_oaspeti": "",
+   "nota": "Alte meciuri din ligile urmărite nu au fost găsite pentru azi; feed-ul Superbet a fost inaccesibil, forma ultimelor 5 meciuri neverificată."
   }
  ]
 }
