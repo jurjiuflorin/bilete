@@ -6716,5 +6716,25 @@
    15088176
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-22-challenge",
+  "data": "2026-12-22",
+  "tip": "Challenge 1.40",
+  "cota": 1.43,
+  "sansa": 0.666,
+  "status": "în așteptare",
+  "cod": "9903-NHDY59",
+  "selectii": "22:45 Sporting Lisabona – Estoril Praia: Peste 8.5 cornere (1.43)",
+  "rezultat": "",
+  "motive": [
+   "Sporting Lisabona – Estoril Praia: piață 0.643, formă 0.689 (medie 10.2 cornere) → p 0.666; absențe Sporting: Maxi Araújo suspendat, Nuno Santos indisponibil, fără efect major pe cornere"
+  ],
+  "ids": [
+   15103401
+  ],
+  "sport": "fotbal",
+  "ciclu": 14,
+  "pas": 1
  }
 ]
