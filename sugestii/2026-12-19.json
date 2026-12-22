@@ -98,7 +98,8 @@
     "sel": "GG (ambele marchează)",
     "od": 1.46,
     "p": 0.675,
-    "why": "Basel marchează 1,5 și primește 1,9 pe meci; Zurich marchează 1,9 și primește 1,9."
+    "why": "Basel marchează 1,5 și primește 1,9 pe meci; Zurich marchează 1,9 și primește 1,9.",
+    "rez": "void"
    },
    {
     "id": 15088133,
