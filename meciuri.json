@@ -1,53 +1,5 @@
 {
- "data": "2026-12-22",
- "actualizat": "2026-12-22T06:19:14Z",
- "meciuri": [
-  {
-   "data": "2026-12-22",
-   "ora": "20:45",
-   "liga": "Liga Portugal",
-   "gazde": "Sporting Braga",
-   "oaspeti": "Academico Viseu",
-   "loc_gazde": 7,
-   "loc_oaspeti": 8,
-   "absenti_gazde": [
-    "Lagerbielke (fundaș central) – accidentat",
-    "Barisic (fundaș central) – accidentat",
-    "Niakaté (fundaș central) – accidentat",
-    "Jonas Wind (atacant) – accidentat",
-    "Tommy Marqués – accidentat"
-   ],
-   "absenti_oaspeti": [
-    "Hugo Gambor – accidentare gravă la genunchi",
-    "Luís Silva (mijlocaș) – suspendat",
-    "Rúben Pereira – accidentat",
-    "Miguel Brau – accidentat",
-    "Bouldini – accidentat"
-   ],
-   "marcatori_gazde": "Pau Víctor (6 goluri în campionat)",
-   "marcatori_oaspeti": "André Clóvis (5 goluri în campionat)",
-   "nota": "Viseu nu a mai câștigat de 4 etape; Braga a pierdut cu 3-2 la Benfica în ultima etapă."
-  },
-  {
-   "data": "2026-12-22",
-   "ora": "22:45",
-   "liga": "Liga Portugal",
-   "gazde": "Sporting Lisabona",
-   "oaspeti": "Estoril",
-   "loc_gazde": 3,
-   "loc_oaspeti": 18,
-   "absenti_gazde": [
-    "Maxi Araújo (fundaș/extremă) – suspendat",
-    "Nuno Santos – fără condiție fizică",
-    "Debast (fundaș central) – suspendat (o singură sursă)"
-   ],
-   "absenti_oaspeti": [
-    "Fabrício Garcia – accidentat",
-    "Salazar – accidentat"
-   ],
-   "marcatori_gazde": "",
-   "marcatori_oaspeti": "",
-   "nota": "Alte meciuri din ligile urmărite nu au fost găsite pentru azi; feed-ul Superbet a fost inaccesibil, forma ultimelor 5 meciuri neverificată."
-  }
- ]
+ "data": "2026-12-24",
+ "actualizat": "2026-12-24T06:16:52Z",
+ "meciuri": []
 }
