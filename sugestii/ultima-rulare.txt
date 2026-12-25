@@ -1,3 +1,6 @@
-prea devreme pentru lista zilei 4
-prea devreme 4
+evenimente 1110 meciuri azi 0
+nicio sugestie (feed indisponibil?)
+evenimente 1327 meciuri 28
+candidati 235 din 28 meciuri
+scris candidati/2026-12-25.json plan {} variante { challenge: 0, cota2: 0, pariu: 0, cota5: 0, cota10: 0 } 0
 index 53 zile
