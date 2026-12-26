@@ -6763,10 +6763,10 @@
   "tip": "Cotă 2",
   "cota": 1.88,
   "sansa": 0.5522,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "9906-NDPHYT",
   "selectii": "17:00 Kortrijk – Cercle Brugge: Cercle Brugge peste 0.5 goluri (1.25) · 17:00 Falkirk – Dundee United: 1X (1.50)",
-  "rezultat": "",
+  "rezultat": "Falkirk–Dundee United 0-1",
   "motive": [
    "Kortrijk – Cercle Brugge: piață 0.745, formă 0.85, H2H 0.8 → p 0.798; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)",
    "Falkirk – Dundee United: piață 0.63, formă 0.7, H2H 0.8 → p 0.692; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
@@ -6801,10 +6801,10 @@
   "tip": "Cotă 5",
   "cota": 4.75,
   "sansa": 0.1976,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "991R-KNI2B4",
   "selectii": "17:00 Fulham – Brighton: Peste 8.5 cornere (1.49) · 17:00 Kortrijk – Cercle Brugge: X2 (1.46) · 17:00 Stoke City – Wrexham: Wrexham peste 0.5 goluri (1.55) · 17:00 St. Johnstone – Aberdeen: 1X (1.41)",
-  "rezultat": "",
+  "rezultat": "Fulham–Brighton 0-4 (15 cornere) · Stoke City–Wrexham 1-2 · St. Johnstone–Aberdeen 2-3",
   "motive": [
    "Fulham – Brighton: piață 0.624, formă 0.71 → p 0.667; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)",
    "Kortrijk – Cercle Brugge: piață 0.644, formă 0.75, H2H 0.6 → p 0.678; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)",
@@ -6825,10 +6825,10 @@
   "tip": "Cotă 10",
   "cota": 9.26,
   "sansa": 0.1072,
-  "status": "în așteptare",
+  "status": "pierdut",
   "cod": "991J-WM9GX1",
   "selectii": "17:00 Lincoln City – West Bromwich Albion: Peste 1.5 (1.38) · 17:00 Cardiff City – Millwall: Peste 9.5 cornere (1.42) · 14:30 Bolton Wanderers – Burnley: 1X (1.43) · 17:00 Blackburn Rovers – Birmingham City: Peste 8.5 cornere (1.44) · 17:00 Portsmouth – Watford: Watford peste 0.5 goluri (1.48) · 17:00 Stoke City – Wrexham: Wrexham peste 0.5 goluri (1.55)",
-  "rezultat": "",
+  "rezultat": "Lincoln City–West Bromwich Albion 0-0 · Cardiff City–Millwall 0-1 (16 cornere) · Bolton Wanderers–Burnley 2-1 · Portsmouth–Watford 4-4 · Stoke City–Wrexham 1-2",
   "motive": [
    "Lincoln City – West Bromwich Albion: piață 0.685, formă 0.75 → p 0.717; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)",
    "Cardiff City – Millwall: piață 0.649, formă 0.775 → p 0.712; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)",
