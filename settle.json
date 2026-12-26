@@ -363,5 +363,15 @@
   "status": "pierdut",
   "rezultat": "Lincoln City–West Bromwich Albion 0-0 · Cardiff City–Millwall 0-1 (16 cornere) · Bolton Wanderers–Burnley 2-1 · Portsmouth–Watford 4-4 · Stoke City–Wrexham 1-2",
   "at": "2026-12-26T16:55:46.728Z"
+ },
+ "2026-12-26-challenge": {
+  "status": "câștigat",
+  "rezultat": "Kilmarnock–Rangers 1-4",
+  "at": "2026-12-26T20:37:05.433Z"
+ },
+ "2026-12-26-pariu": {
+  "status": "câștigat",
+  "rezultat": "Kilmarnock–Rangers 1-4",
+  "at": "2026-12-26T20:37:05.434Z"
  }
 }
