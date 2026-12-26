@@ -348,5 +348,20 @@
   "status": "câștigat",
   "rezultat": "Rangers–Hearts 4-1 · Cambuur–Groningen 1-2 · Santa Clara–Vitoria Guimaraes 1-1 · Aberdeen–Celtic 0-3 · Estrela Amadora–Maritimo 1-1 · Go Ahead Eagles–Ajax Amsterdam 0-0 (18 cornere)",
   "at": "2026-12-20T22:59:21.240Z"
+ },
+ "2026-12-26-cota2": {
+  "status": "pierdut",
+  "rezultat": "Falkirk–Dundee United 0-1",
+  "at": "2026-12-26T16:55:44.942Z"
+ },
+ "2026-12-26-cota5": {
+  "status": "pierdut",
+  "rezultat": "Fulham–Brighton 0-4 (15 cornere) · Stoke City–Wrexham 1-2 · St. Johnstone–Aberdeen 2-3",
+  "at": "2026-12-26T16:55:45.697Z"
+ },
+ "2026-12-26-cota10": {
+  "status": "pierdut",
+  "rezultat": "Lincoln City–West Bromwich Albion 0-0 · Cardiff City–Millwall 0-1 (16 cornere) · Bolton Wanderers–Burnley 2-1 · Portsmouth–Watford 4-4 · Stoke City–Wrexham 1-2",
+  "at": "2026-12-26T16:55:46.728Z"
  }
 }
