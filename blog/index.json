@@ -1,5 +1,348 @@
 [
  {
+  "id": "2026-12-26-rezumat",
+  "data": "2026-12-26",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 26 decembrie: 2 câștigate, 3 pierdute",
+  "intro": "Pariul zilei câștigat · Challenge 1.40 câștigat · Cotă 2 pierdut · Cotă 5 pierdut · Cotă 10 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Cotă 2: Falkirk – Dundee United Falkirk–Dundee United 0-1 (1X)",
+     "Cotă 5: St. Johnstone – Aberdeen St. Johnstone–Aberdeen 2-3 (1X)",
+     "Cotă 10: Lincoln City – West Bromwich Albion Lincoln City–West Bromwich Albion 0-0 (Peste 1.5)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 14."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "5 bilete câștigate din 13 validate (38%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Pariul zilei",
+    "cota": 1.46,
+    "sansa": 76,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "19:45",
+      "meci": "Kilmarnock – Rangers",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 2.5",
+      "cota": 1.46,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Kilmarnock dă 1,4 și primește 1,8 goluri pe meci; Rangers dă 2,4 și primește 0,9.",
+       "Meciurile Kilmarnock au în medie 3,2 goluri, cele ale Rangers 3,3.",
+       "Meciuri directe analizate: 5.",
+       "Kilmarnock – Rangers: piață 0.651, formă 0.75, H2H 1 → p 0.76; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 76,
+      "pm": 65,
+      "pf": 75,
+      "ph": 100,
+      "val": 8,
+      "rezultat": "Kilmarnock–Rangers 1-4",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.46,
+    "sansa": 76,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "19:45",
+      "meci": "Kilmarnock – Rangers",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 2.5",
+      "cota": 1.46,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Kilmarnock dă 1,4 și primește 1,8 goluri pe meci; Rangers dă 2,4 și primește 0,9.",
+       "Meciurile Kilmarnock au în medie 3,2 goluri, cele ale Rangers 3,3.",
+       "Meciuri directe analizate: 5.",
+       "Kilmarnock – Rangers: piață 0.651, formă 0.75, H2H 1 → p 0.76; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 76,
+      "pm": 65,
+      "pf": 75,
+      "ph": 100,
+      "val": 8,
+      "rezultat": "Kilmarnock–Rangers 1-4",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.88,
+    "sansa": 55.2,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Kortrijk – Cercle Brugge",
+      "liga": "Pro League",
+      "selectie": "Cercle Brugge peste 0.5 goluri",
+      "cota": 1.25,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Kortrijk dă 0,9 și primește 1,9 goluri pe meci; Cercle Brugge dă 1,5 și primește 1,9.",
+       "Cercle Brugge marchează 1,5 pe meci, iar Kortrijk primește 1,9.",
+       "Meciuri directe analizate: 5.",
+       "Kortrijk – Cercle Brugge: piață 0.745, formă 0.85, H2H 0.8 → p 0.798; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 80,
+      "pm": 75,
+      "pf": 85,
+      "ph": 80,
+      "val": 0
+     },
+     {
+      "ora": "17:00",
+      "meci": "Falkirk – Dundee United",
+      "liga": "Premiership (Scoția)",
+      "selectie": "1X",
+      "cota": 1.5,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Falkirk dă 1,7 și primește 0,9 goluri pe meci; Dundee United dă 1,6 și primește 1,9.",
+       "Diferența de goluri pe meci: Falkirk 0,8, Dundee United -0,3.",
+       "Meciuri directe analizate: 5.",
+       "Falkirk – Dundee United: piață 0.63, formă 0.7, H2H 0.8 → p 0.692; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 69,
+      "pm": 63,
+      "pf": 70,
+      "ph": 80,
+      "val": 3,
+      "rezultat": "Falkirk–Dundee United 0-1",
+      "cade": true
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.75,
+    "sansa": 19.8,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Fulham – Brighton",
+      "liga": "Premier League",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.49,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,4 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Fulham – Brighton: piață 0.624, formă 0.71 → p 0.667; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 67,
+      "pm": 62,
+      "pf": 71,
+      "ph": null,
+      "val": 0,
+      "rezultat": "Fulham–Brighton 0-4",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "Kortrijk – Cercle Brugge",
+      "liga": "Pro League",
+      "selectie": "X2",
+      "cota": 1.46,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Kortrijk dă 0,9 și primește 1,9 goluri pe meci; Cercle Brugge dă 1,5 și primește 1,9.",
+       "Diferența de goluri pe meci: Kortrijk -1,0, Cercle Brugge -0,4.",
+       "Meciuri directe analizate: 5.",
+       "Kortrijk – Cercle Brugge: piață 0.644, formă 0.75, H2H 0.6 → p 0.678; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 68,
+      "pm": 64,
+      "pf": 75,
+      "ph": 60,
+      "val": -1
+     },
+     {
+      "ora": "17:00",
+      "meci": "Stoke City – Wrexham",
+      "liga": "Championship",
+      "selectie": "Wrexham peste 0.5 goluri",
+      "cota": 1.55,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Stoke City dă 1,4 și primește 0,9 goluri pe meci; Wrexham dă 1,1 și primește 0,6.",
+       "Wrexham marchează 1,1 pe meci, iar Stoke City primește 0,9.",
+       "Meciuri directe analizate: 3.",
+       "Stoke City – Wrexham: piață 0.599, formă 0.7, H2H 0.667 → p 0.653; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 65,
+      "pm": 60,
+      "pf": 70,
+      "ph": 67,
+      "val": 1,
+      "rezultat": "Stoke City–Wrexham 1-2",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "St. Johnstone – Aberdeen",
+      "liga": "Premiership (Scoția)",
+      "selectie": "1X",
+      "cota": 1.41,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): St. Johnstone dă 1,9 și primește 2,5 goluri pe meci; Aberdeen dă 1,0 și primește 2,0.",
+       "Diferența de goluri pe meci: St. Johnstone -0,6, Aberdeen -1,0.",
+       "Meciuri directe analizate: 5.",
+       "St. Johnstone – Aberdeen: piață 0.672, formă 0.7, H2H 0.6 → p 0.669; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 67,
+      "pm": 67,
+      "pf": 70,
+      "ph": 60,
+      "val": -4,
+      "rezultat": "St. Johnstone–Aberdeen 2-3",
+      "cade": true
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.26,
+    "sansa": 10.7,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Lincoln City – West Bromwich Albion",
+      "liga": "Championship",
+      "selectie": "Peste 1.5",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Lincoln City dă 0,9 și primește 1,7 goluri pe meci; West Bromwich Albion dă 1,8 și primește 0,7.",
+       "Meciurile Lincoln City au în medie 2,6 goluri, cele ale West Bromwich Albion 2,5.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Lincoln City – West Bromwich Albion: piață 0.685, formă 0.75 → p 0.717; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 72,
+      "pm": 69,
+      "pf": 75,
+      "ph": null,
+      "val": -1,
+      "rezultat": "Lincoln City–West Bromwich Albion 0-0",
+      "cade": true
+     },
+     {
+      "ora": "17:00",
+      "meci": "Cardiff City – Millwall",
+      "liga": "Championship",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.42,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 12,2 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cardiff City – Millwall: piață 0.649, formă 0.775 → p 0.712; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 71,
+      "pm": 65,
+      "pf": 78,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Cardiff City–Millwall 0-1",
+      "cade": false
+     },
+     {
+      "ora": "14:30",
+      "meci": "Bolton Wanderers – Burnley",
+      "liga": "Championship",
+      "selectie": "1X",
+      "cota": 1.43,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Bolton Wanderers dă 1,8 și primește 1,7 goluri pe meci; Burnley dă 1,3 și primește 1,8.",
+       "Diferența de goluri pe meci: Bolton Wanderers 0,1, Burnley -0,5.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Bolton Wanderers – Burnley: piață 0.66, formă 0.75 → p 0.705; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 71,
+      "pm": 66,
+      "pf": 75,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Bolton Wanderers–Burnley 2-1",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "Blackburn Rovers – Birmingham City",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.44,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,7 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Blackburn Rovers – Birmingham City: piață 0.639, formă 0.74 → p 0.69; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 69,
+      "pm": 64,
+      "pf": 74,
+      "ph": null,
+      "val": 0
+     },
+     {
+      "ora": "17:00",
+      "meci": "Portsmouth – Watford",
+      "liga": "Championship",
+      "selectie": "Watford peste 0.5 goluri",
+      "cota": 1.48,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Portsmouth dă 0,7 și primește 0,9 goluri pe meci; Watford dă 1,2 și primește 1,8.",
+       "Watford marchează 1,2 pe meci, iar Portsmouth primește 0,9.",
+       "Meciuri directe analizate: 4.",
+       "Portsmouth – Watford: piață 0.628, formă 0.65, H2H 0.75 → p 0.661; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 66,
+      "pm": 63,
+      "pf": 65,
+      "ph": 75,
+      "val": -1,
+      "rezultat": "Portsmouth–Watford 4-4",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "Stoke City – Wrexham",
+      "liga": "Championship",
+      "selectie": "Wrexham peste 0.5 goluri",
+      "cota": 1.55,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Stoke City dă 1,4 și primește 0,9 goluri pe meci; Wrexham dă 1,1 și primește 0,6.",
+       "Wrexham marchează 1,1 pe meci, iar Stoke City primește 0,9.",
+       "Meciuri directe analizate: 3.",
+       "Stoke City – Wrexham: piață 0.599, formă 0.7, H2H 0.667 → p 0.653; absențe verificate parțial (lipsă în meciuri.json sau fără efect major pe piața aleasă)"
+      ],
+      "p": 65,
+      "pm": 60,
+      "pf": 70,
+      "ph": 67,
+      "val": 1,
+      "rezultat": "Stoke City–Wrexham 1-2",
+      "cade": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-22-rezumat",
   "data": "2026-12-22",
   "tip": "rezumat",
