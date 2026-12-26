@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-26",
+ "salvat": "2026-12-26T10:24:16.960Z",
+ "n": 29,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 15196731,
+    "meci": "Lincoln City – West Bromwich Albion",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.38,
+    "p": 0.722,
+    "why": "Lincoln City dă 1 și primește 1,7 goluri pe meci; West Bromwich Albion dă 1,5 și primește 0,9."
+   },
+   {
+    "id": 15196719,
+    "meci": "Club Brugge – Sporting Charleroi",
+    "when": "2026-12-26T12:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.35,
+    "p": 0.687,
+    "why": "Club Brugge dă 2,5 și primește 1,1 goluri pe meci; Sporting Charleroi dă 2 și primește 1,4."
+   },
+   {
+    "id": 15196728,
+    "meci": "Cardiff City – Millwall",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.41,
+    "p": 0.676,
+    "why": "Cardiff City dă 1,8 și primește 1,9 goluri pe meci; Millwall dă 1,4 și primește 1,6."
+   },
+   {
+    "id": 15196737,
+    "meci": "Stoke City – Wrexham",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.5,
+    "p": 0.658,
+    "why": "Stoke City dă 1,5 și primește 1,1 goluri pe meci; Wrexham dă 1,2 și primește 1,1."
+   },
+   {
+    "id": 15196744,
+    "meci": "Leuven – Westerlo",
+    "when": "2026-12-26T17:15:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.57,
+    "p": 0.64,
+    "why": "Leuven dă 1,1 și primește 1,4 goluri pe meci; Westerlo dă 2 și primește 2,5."
+   }
+  ],
+  "gg": [
+   {
+    "id": 15196728,
+    "meci": "Cardiff City – Millwall",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "GG (ambele marchează)",
+    "od": 1.39,
+    "p": 0.682,
+    "why": "Cardiff City marchează 1,8 și primește 1,9 pe meci; Millwall marchează 1,4 și primește 1,6."
+   },
+   {
+    "id": 15196744,
+    "meci": "Leuven – Westerlo",
+    "when": "2026-12-26T17:15:00.000Z",
+    "liga": "Pro League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.51,
+    "p": 0.648,
+    "why": "Leuven marchează 1,1 și primește 1,4 pe meci; Westerlo marchează 2 și primește 2,5."
+   },
+   {
+    "id": 15196716,
+    "meci": "Bolton Wanderers – Burnley",
+    "when": "2026-12-26T12:30:00.000Z",
+    "liga": "Championship",
+    "sel": "GG (ambele marchează)",
+    "od": 1.49,
+    "p": 0.645,
+    "why": "Bolton Wanderers marchează 1,5 și primește 1,8 pe meci; Burnley marchează 1,4 și primește 2."
+   },
+   {
+    "id": 15196719,
+    "meci": "Club Brugge – Sporting Charleroi",
+    "when": "2026-12-26T12:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.57,
+    "p": 0.633,
+    "why": "Club Brugge marchează 2,5 și primește 1,1 pe meci; Sporting Charleroi marchează 2 și primește 1,4."
+   },
+   {
+    "id": 15196751,
+    "meci": "Newcastle – Manchester City",
+    "when": "2026-12-26T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.47,
+    "p": 0.629,
+    "why": "Newcastle marchează 1,6 și primește 1,3 pe meci; Manchester City marchează 2 și primește 1,3."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 16133610,
+    "meci": "Celtic – Motherwell",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.4,
+    "p": 0.789,
+    "why": "Media cornerelor: Celtic 8,9, Motherwell 5,4, adică 14,3 pe meci."
+   },
+   {
+    "id": 15196725,
+    "meci": "Tottenham – Bournemouth",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.38,
+    "p": 0.785,
+    "why": "Media cornerelor: Tottenham 7,1, Bournemouth 5,6, adică 12,7 pe meci."
+   },
+   {
+    "id": 15196741,
+    "meci": "Wolverhampton – Swansea City",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.37,
+    "p": 0.767,
+    "why": "Media cornerelor: Wolverhampton 7, Swansea City 5, adică 12 pe meci."
+   },
+   {
+    "id": 15196749,
+    "meci": "Standard Liege – Royale Union SG",
+    "when": "2026-12-26T19:45:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.44,
+    "p": 0.743,
+    "why": "Media cornerelor: Standard Liege 5,5, Royale Union SG 6,3, adică 11,8 pe meci."
+   },
+   {
+    "id": 15196751,
+    "meci": "Newcastle – Manchester City",
+    "when": "2026-12-26T20:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.41,
+    "p": 0.743,
+    "why": "Media cornerelor: Newcastle 5,4, Manchester City 6,2, adică 11,6 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 16133610,
+    "meci": "Celtic – Motherwell",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.45,
+    "p": 0.729,
+    "why": "Celtic dă 2,4 și primește 0,9 goluri pe meci; Motherwell dă 1,2 și primește 1,5. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15196719,
+    "meci": "Club Brugge – Sporting Charleroi",
+    "when": "2026-12-26T12:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.39,
+    "p": 0.704,
+    "why": "Club Brugge dă 2,5 și primește 1,1 goluri pe meci; Sporting Charleroi dă 2 și primește 1,4. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15196723,
+    "meci": "Fulham – Brighton",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.4,
+    "p": 0.699,
+    "why": "Fulham dă 0,9 și primește 1,4 goluri pe meci; Brighton dă 2 și primește 0,7. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15196726,
+    "meci": "Blackburn Rovers – Birmingham City",
+    "when": "2026-12-26T15:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.35,
+    "p": 0.684,
+    "why": "Blackburn Rovers dă 1,4 și primește 1,5 goluri pe meci; Birmingham City dă 1,7 și primește 1,2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15196715,
+    "meci": "Aston Villa – Leeds United",
+    "when": "2026-12-26T12:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.42,
+    "p": 0.684,
+    "why": "Aston Villa dă 1,8 și primește 1,4 goluri pe meci; Leeds United dă 1,4 și primește 0,8. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
