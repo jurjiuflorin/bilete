@@ -1,5 +1,133 @@
 {
- "data": "2026-12-25",
- "actualizat": "2026-12-25T06:17:10Z",
- "meciuri": []
+ "data": "2026-12-26",
+ "actualizat": "2026-12-26T06:19:22Z",
+ "meciuri": [
+  {
+   "data": "2026-12-26",
+   "ora": "14:30",
+   "liga": "Premier League",
+   "gazde": "Aston Villa",
+   "oaspeti": "Leeds",
+   "loc_gazde": 7,
+   "loc_oaspeti": 5,
+   "absenti_gazde": [
+    "Gomes (mijlocaș) – suspendat (cartonaș roșu)",
+    "Lindelöf (fundaș) – accidentat",
+    "Goretzka (mijlocaș) – accidentat",
+    "Onana (mijlocaș) – accidentat pe termen lung"
+   ],
+   "absenti_oaspeti": [
+    "Ampadu (mijlocaș central) – suspendat (al 5-lea galben)"
+   ],
+   "marcatori_gazde": "Jackson 9 goluri",
+   "marcatori_oaspeti": "Calvert-Lewin 10 goluri",
+   "nota": ""
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "17:00",
+   "liga": "Premier League",
+   "gazde": "Everton",
+   "oaspeti": "Sunderland",
+   "loc_gazde": 14,
+   "loc_oaspeti": 16,
+   "absenti_gazde": [
+    "Garner (mijlocaș) – suspendat (al 5-lea galben)",
+    "Norgaard (mijlocaș) – accidentat pe termen lung",
+    "Hackney (mijlocaș) – incert"
+   ],
+   "absenti_oaspeti": [
+    "Brobbey (atacant) – accidentat, probabil absent",
+    "Isidor (atacant) – revine, incert"
+   ],
+   "marcatori_gazde": "Barry 7 goluri, Dewsbury-Hall 4",
+   "nota": ""
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "17:00",
+   "liga": "Premier League",
+   "gazde": "Fulham",
+   "oaspeti": "Brighton",
+   "loc_gazde": 17,
+   "loc_oaspeti": 3,
+   "absenti_gazde": [
+    "Robinson (fundaș) – suspendat (roșu)",
+    "Charles (mijlocaș) – suspendat (al 5-lea galben)",
+    "King (atacant) – accidentat",
+    "Sessegnon – accidentat",
+    "Bobb – accidentat",
+    "Lecomte (portar) – accidentat"
+   ],
+   "absenti_oaspeti": [],
+   "marcatori_gazde": "Muniz 4 goluri",
+   "marcatori_oaspeti": "Gross 6 goluri",
+   "nota": "Absențe Brighton neverificate"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "17:00",
+   "liga": "Premier League",
+   "gazde": "Ipswich",
+   "oaspeti": "Brentford",
+   "loc_gazde": 19,
+   "loc_oaspeti": 6,
+   "absenti_gazde": [
+    "Palacios (mijlocaș) – accidentat",
+    "Furlong (fundaș) – accidentat",
+    "Davis (fundaș) – bolnav, incert"
+   ],
+   "absenti_oaspeti": [],
+   "marcatori_gazde": "Flemming, Enciso, Luis câte 2 goluri",
+   "marcatori_oaspeti": "Lewis-Potter 5 goluri",
+   "nota": "Absențe Brentford neverificate"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "17:00",
+   "liga": "Premier League",
+   "gazde": "Tottenham",
+   "oaspeti": "Bournemouth",
+   "loc_gazde": 12,
+   "loc_oaspeti": 11,
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "marcatori_gazde": "Maddison 4 goluri",
+   "marcatori_oaspeti": "Tavernier 6, Evanilson 6",
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "19:30",
+   "liga": "Premier League",
+   "gazde": "Hull",
+   "oaspeti": "Liverpool",
+   "loc_gazde": 9,
+   "loc_oaspeti": 4,
+   "absenti_gazde": [
+    "McBurnie (atacant, golgheter) – accidentat",
+    "Coyle (căpitan) – incert (lovitură la față)"
+   ],
+   "absenti_oaspeti": [
+    "Araújo (fundaș) – suspendat",
+    "Van Dijk (fundaș) – incert (genunchi)",
+    "Ekitiké (atacant) – accidentat (Achile)"
+   ],
+   "marcatori_gazde": "McBurnie 7 goluri",
+   "marcatori_oaspeti": "Isak 7 goluri",
+   "nota": ""
+  },
+  {
+   "data": "2026-12-26",
+   "ora": "22:00",
+   "liga": "Premier League",
+   "gazde": "Newcastle",
+   "oaspeti": "Manchester City",
+   "loc_gazde": 8,
+   "loc_oaspeti": 2,
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  }
+ ]
 }
