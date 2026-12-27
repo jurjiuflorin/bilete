@@ -1,133 +1,172 @@
 {
- "data": "2026-12-26",
- "actualizat": "2026-12-26T06:19:22Z",
+ "data": "2026-12-27",
+ "actualizat": "2026-12-27T06:18:33Z",
  "meciuri": [
   {
-   "data": "2026-12-26",
+   "data": "2026-12-27",
+   "ora": "14:00",
+   "liga": "Scotland Premiership",
+   "gazde": "Hearts",
+   "oaspeti": "Hibernian",
+   "forma_gazde": "VVVVI",
+   "forma_oaspeti": "VIVIE",
+   "loc_gazde": 3,
+   "loc_oaspeti": 10,
+   "absenti_gazde": [
+    "Wilson (atacant) – suspendat/cartonaș roșu",
+    "Vargas (atacant) – accidentat",
+    "Kingsley (fundaș) – accidentat, incert",
+    "Halkett (fundaș) – accidentat",
+    "Ageu (mijlocaș) – accidentat",
+    "Milne – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Bushiri (fundaș) – accidentat",
+    "Suto – absent",
+    "Lowe – absent",
+    "Megwa – absent"
+   ],
+   "marcatori_gazde": "Braga 11, Miller 5, McPake 5",
+   "marcatori_oaspeti": "Elding 6, Boyle 4, Wright 3",
+   "nota": "Date din previzualizare 25-26 dec.; absențe de verificat."
+  },
+  {
+   "data": "2026-12-27",
    "ora": "14:30",
-   "liga": "Premier League",
-   "gazde": "Aston Villa",
-   "oaspeti": "Leeds",
-   "loc_gazde": 7,
-   "loc_oaspeti": 5,
+   "liga": "Belgium Pro League",
+   "gazde": "Anderlecht",
+   "oaspeti": "St. Truiden",
    "absenti_gazde": [
-    "Gomes (mijlocaș) – suspendat (cartonaș roșu)",
-    "Lindelöf (fundaș) – accidentat",
-    "Goretzka (mijlocaș) – accidentat",
-    "Onana (mijlocaș) – accidentat pe termen lung"
+    "Bertaccini (atacant) – suspendat",
+    "Bentayeb (atacant) – accidentat",
+    "N'Diaye (fundaș) – accidentat",
+    "Camara (fundaș) – accidentat",
+    "Hey (fundaș) – accidentat"
    ],
    "absenti_oaspeti": [
-    "Ampadu (mijlocaș central) – suspendat (al 5-lea galben)"
+    "Soelle Soelle (atacant) – accidentat"
    ],
-   "marcatori_gazde": "Jackson 9 goluri",
-   "marcatori_oaspeti": "Calvert-Lewin 10 goluri",
-   "nota": ""
+   "nota": "Absențe parțial verificate (listă din 26 dec.)."
   },
   {
-   "data": "2026-12-26",
-   "ora": "17:00",
+   "data": "2026-12-27",
+   "ora": "16:00",
    "liga": "Premier League",
-   "gazde": "Everton",
-   "oaspeti": "Sunderland",
-   "loc_gazde": 14,
-   "loc_oaspeti": 16,
-   "absenti_gazde": [
-    "Garner (mijlocaș) – suspendat (al 5-lea galben)",
-    "Norgaard (mijlocaș) – accidentat pe termen lung",
-    "Hackney (mijlocaș) – incert"
-   ],
-   "absenti_oaspeti": [
-    "Brobbey (atacant) – accidentat, probabil absent",
-    "Isidor (atacant) – revine, incert"
-   ],
-   "marcatori_gazde": "Barry 7 goluri, Dewsbury-Hall 4",
-   "nota": ""
-  },
-  {
-   "data": "2026-12-26",
-   "ora": "17:00",
-   "liga": "Premier League",
-   "gazde": "Fulham",
-   "oaspeti": "Brighton",
-   "loc_gazde": 17,
-   "loc_oaspeti": 3,
-   "absenti_gazde": [
-    "Robinson (fundaș) – suspendat (roșu)",
-    "Charles (mijlocaș) – suspendat (al 5-lea galben)",
-    "King (atacant) – accidentat",
-    "Sessegnon – accidentat",
-    "Bobb – accidentat",
-    "Lecomte (portar) – accidentat"
-   ],
-   "absenti_oaspeti": [],
-   "marcatori_gazde": "Muniz 4 goluri",
-   "marcatori_oaspeti": "Gross 6 goluri",
-   "nota": "Absențe Brighton neverificate"
-  },
-  {
-   "data": "2026-12-26",
-   "ora": "17:00",
-   "liga": "Premier League",
-   "gazde": "Ipswich",
-   "oaspeti": "Brentford",
-   "loc_gazde": 19,
-   "loc_oaspeti": 6,
-   "absenti_gazde": [
-    "Palacios (mijlocaș) – accidentat",
-    "Furlong (fundaș) – accidentat",
-    "Davis (fundaș) – bolnav, incert"
-   ],
-   "absenti_oaspeti": [],
-   "marcatori_gazde": "Flemming, Enciso, Luis câte 2 goluri",
-   "marcatori_oaspeti": "Lewis-Potter 5 goluri",
-   "nota": "Absențe Brentford neverificate"
-  },
-  {
-   "data": "2026-12-26",
-   "ora": "17:00",
-   "liga": "Premier League",
-   "gazde": "Tottenham",
-   "oaspeti": "Bournemouth",
-   "loc_gazde": 12,
-   "loc_oaspeti": 11,
+   "gazde": "Coventry",
+   "oaspeti": "Chelsea",
+   "forma_gazde": "",
+   "forma_oaspeti": "",
+   "loc_oaspeti": 10,
    "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "marcatori_gazde": "Maddison 4 goluri",
-   "marcatori_oaspeti": "Tavernier 6, Evanilson 6",
-   "nota": "Absențe neverificate"
+   "absenti_oaspeti": [
+    "Colwill (fundaș central) – suspendat",
+    "James (căpitan) – accidentat genunchi",
+    "Hato (fundaș) – accidentat",
+    "Emegha (atacant) – accidentat",
+    "Anselmino (fundaș) – accidentat",
+    "Gittens (extremă) – mare incertitudine"
+   ],
+   "nota": "Absențe Coventry neverificate."
   },
   {
-   "data": "2026-12-26",
+   "data": "2026-12-27",
+   "ora": "17:00",
+   "liga": "Belgium Pro League",
+   "gazde": "Genk",
+   "oaspeti": "Lommel",
+   "absenti_gazde": [
+    "Nkuba (mijlocaș) – accidentat",
+    "Haroun (mijlocaș) – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Krastev (mijlocaș) – accidentat",
+    "Banguera (fundaș) – accidentat"
+   ],
+   "nota": "Absențe parțial verificate (listă din 26 dec.)."
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "17:30",
+   "liga": "Liga Portugal",
+   "gazde": "Santa Clara",
+   "oaspeti": "Estrela Amadora",
+   "nota": "Absențe neverificate",
+   "absenti_gazde": [],
+   "absenti_oaspeti": []
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "18:30",
+   "liga": "Premier League",
+   "gazde": "Manchester United",
+   "oaspeti": "Nottingham Forest",
+   "forma_gazde": "IVEII",
+   "loc_gazde": 20,
+   "loc_oaspeti": 13,
+   "absenti_gazde": [
+    "Sesko (atacant) – accidentat",
+    "Ugarte (mijlocaș) – accidentat genunchi",
+    "Baleba (mijlocaș) – accidentat",
+    "Yoro (fundaș) – accidentat",
+    "Mbeumo – îndoielnic, gleznă",
+    "De Ligt, L. Martinez – îndoielnici"
+   ],
+   "absenti_oaspeti": [
+    "Wood (atacant) – accidentat",
+    "Savona (fundaș) – accidentat genunchi"
+   ],
+   "nota": "McAtee și Dominguez reveniți la antrenamente (Forest)."
+  },
+  {
+   "data": "2026-12-27",
    "ora": "19:30",
-   "liga": "Premier League",
-   "gazde": "Hull",
-   "oaspeti": "Liverpool",
-   "loc_gazde": 9,
-   "loc_oaspeti": 4,
+   "liga": "Belgium Pro League",
+   "gazde": "Gent",
+   "oaspeti": "Antwerp",
    "absenti_gazde": [
-    "McBurnie (atacant, golgheter) – accidentat",
-    "Coyle (căpitan) – incert (lovitură la față)"
+    "De Vlieger (mijlocaș) – accidentat",
+    "Burgess (fundaș) – accidentat",
+    "Ngom (fundaș) – accidentat"
    ],
    "absenti_oaspeti": [
-    "Araújo (fundaș) – suspendat",
-    "Van Dijk (fundaș) – incert (genunchi)",
-    "Ekitiké (atacant) – accidentat (Achile)"
+    "Foulon (fundaș) – suspendat"
    ],
-   "marcatori_gazde": "McBurnie 7 goluri",
-   "marcatori_oaspeti": "Isak 7 goluri",
-   "nota": ""
+   "nota": "Absențe parțial verificate (listă din 26 dec.)."
   },
   {
-   "data": "2026-12-26",
-   "ora": "22:00",
-   "liga": "Premier League",
-   "gazde": "Newcastle",
-   "oaspeti": "Manchester City",
-   "loc_gazde": 8,
-   "loc_oaspeti": 2,
-   "absenti_gazde": [],
+   "data": "2026-12-27",
+   "ora": "20:15",
+   "liga": "Belgium Pro League",
+   "gazde": "Mechelen",
+   "oaspeti": "Zulte Waregem",
+   "absenti_gazde": [
+    "Decherf (mijlocaș) – accidentat",
+    "Ayodele (atacant) – accidentat",
+    "Hjelde (fundaș) – accidentat"
+   ],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe parțial verificate (listă din 26 dec.)."
+  },
+  {
+   "data": "2026-12-27",
+   "ora": "21:00",
+   "liga": "Premier League",
+   "gazde": "Crystal Palace",
+   "oaspeti": "Arsenal",
+   "forma_oaspeti": "EEIVV",
+   "loc_gazde": 18,
+   "loc_oaspeti": 1,
+   "absenti_gazde": [
+    "Mateta (atacant) – accidentat",
+    "Strand Larsen (atacant) – îndoielnic, gleznă",
+    "Sarr – accidentat",
+    "Timber (mijlocaș) – accidentat",
+    "Doucouré (mijlocaș) – accidentat",
+    "Chilwell (fundaș) – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Saka (extremă) – accidentat cvadriceps"
+   ]
   }
  ]
 }
