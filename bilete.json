@@ -6846,5 +6846,69 @@
    15196737
   ],
   "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-27-challenge",
+  "data": "2026-12-27",
+  "tip": "Challenge 1.40",
+  "cota": 1.4,
+  "sansa": 0.706,
+  "status": "în așteptare",
+  "cod": "991V-WM85O3",
+  "selectii": "16:00 Coventry City – Chelsea: Coventry peste 0.5 goluri (1.40)",
+  "rezultat": "",
+  "motive": [
+   "Coventry peste 0.5 goluri: pm 0.663, pform 0.75; Chelsea are lipsuri (Colwill suspendat, James, Hato, Emegha accidentați), absențe Coventry neverificate; p 0.706."
+  ],
+  "ids": [
+   15212934
+  ],
+  "sport": "fotbal",
+  "ciclu": 14,
+  "pas": 3
+ },
+ {
+  "id": "2026-12-27-cota2",
+  "data": "2026-12-27",
+  "tip": "Cotă 2",
+  "cota": 1.86,
+  "sansa": 0.545,
+  "status": "în așteptare",
+  "cod": "990L-NN9L3E",
+  "selectii": "14:00 Hearts – Hibernian: Peste 9.5 cornere (1.50) · 20:15 Mechelen – Zulte Waregem: Zulte Waregem peste 0.5 goluri (1.24)",
+  "rezultat": "",
+  "motive": [
+   "Peste 9.5 cornere: pm 0.612, pform 0.749, medie 11.9 cornere; lipsuri la Hearts în atac (Wilson, Vargas), absențe de verificat; p 0.681.",
+   "Zulte Waregem peste 0.5 goluri: pm 0.749, pform 0.85, ph 0.8; Zulte fără absenți, Mechelen fără Ayodele; p 0.800."
+  ],
+  "ids": [
+   16147382,
+   15212948
+  ],
+  "sport": "fotbal"
+ },
+ {
+  "id": "2026-12-27-cota5",
+  "data": "2026-12-27",
+  "tip": "Cotă 5",
+  "cota": 4.57,
+  "sansa": 0.192,
+  "status": "în așteptare",
+  "cod": "990I-ND64BW",
+  "selectii": "14:00 Hearts – Hibernian: Peste 9.5 cornere (1.50) · 16:00 Coventry City – Chelsea: Coventry peste 0.5 goluri (1.40) · 19:30 Gent – Antwerp: Peste 8.5 cornere (1.51) · 21:00 Crystal Palace – Arsenal: Arsenal peste 1.5 goluri (1.44)",
+  "rezultat": "",
+  "motive": [
+   "Peste 9.5 cornere: pm 0.612, pform 0.749, medie 11.9 cornere; lipsuri la Hearts în atac (Wilson, Vargas), absențe de verificat; p 0.681.",
+   "Coventry peste 0.5 goluri: pm 0.663, pform 0.75; Chelsea are lipsuri (Colwill suspendat, James, Hato, Emegha accidentați), absențe Coventry neverificate; p 0.706.",
+   "Gent–Antwerp peste 8.5 cornere: pm 0.609, pform 0.644, medie 9.8; lipsuri minore (De Vlieger, Burgess, Ngom / Foulon); p 0.627.",
+   "Arsenal peste 1.5 goluri: pm 0.644, pform 0.65, ph 0.6; Saka absent, Palace fără Mateta și Sarr; p 0.637."
+  ],
+  "ids": [
+   16147382,
+   15212934,
+   15212947,
+   15212949
+  ],
+  "sport": "fotbal"
  }
 ]
