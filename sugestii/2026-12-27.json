@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-27",
+ "salvat": "2026-12-27T10:24:19.816Z",
+ "n": 9,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 15212922,
+    "meci": "Santa Clara – Estrela Amadora",
+    "when": "2026-12-27T15:30:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.35,
+    "p": 0.73,
+    "why": "Santa Clara dă 1,4 și primește 0,9 goluri pe meci; Estrela Amadora dă 1,5 și primește 1,8."
+   },
+   {
+    "id": 16147382,
+    "meci": "Hearts – Hibernian",
+    "when": "2026-12-27T12:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.59,
+    "p": 0.654,
+    "why": "Hearts dă 2,8 și primește 1,6 goluri pe meci; Hibernian dă 1,2 și primește 1,7."
+   },
+   {
+    "id": 15212933,
+    "meci": "Anderlecht – Sint-Truiden",
+    "when": "2026-12-27T12:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.54,
+    "p": 0.629,
+    "why": "Anderlecht dă 1,4 și primește 0,8 goluri pe meci; Sint-Truiden dă 2,3 și primește 2."
+   },
+   {
+    "id": 15212934,
+    "meci": "Coventry City – Chelsea",
+    "when": "2026-12-27T14:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.59,
+    "p": 0.627,
+    "why": "Coventry City dă 1,1 și primește 2,1 goluri pe meci; Chelsea dă 1,9 și primește 1,8."
+   },
+   {
+    "id": 15212935,
+    "meci": "Genk – Lommel",
+    "when": "2026-12-27T15:00:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.41,
+    "p": 0.617,
+    "why": "Genk dă 1,8 și primește 1,5 goluri pe meci; Lommel dă 1,3 și primește 1,3."
+   }
+  ],
+  "gg": [
+   {
+    "id": 15212933,
+    "meci": "Anderlecht – Sint-Truiden",
+    "when": "2026-12-27T12:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.51,
+    "p": 0.636,
+    "why": "Anderlecht marchează 1,4 și primește 0,8 pe meci; Sint-Truiden marchează 2,3 și primește 2."
+   },
+   {
+    "id": 15212946,
+    "meci": "Manchester United – Nottingham Forest",
+    "when": "2026-12-27T16:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.57,
+    "p": 0.626,
+    "why": "Manchester United marchează 1,3 și primește 2,2 pe meci; Nottingham Forest marchează 1,1 și primește 1,3."
+   },
+   {
+    "id": 15212934,
+    "meci": "Coventry City – Chelsea",
+    "when": "2026-12-27T14:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.61,
+    "p": 0.625,
+    "why": "Coventry City marchează 1,1 și primește 2,1 pe meci; Chelsea marchează 1,9 și primește 1,8."
+   },
+   {
+    "id": 16147382,
+    "meci": "Hearts – Hibernian",
+    "when": "2026-12-27T12:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "GG (ambele marchează)",
+    "od": 1.64,
+    "p": 0.623,
+    "why": "Hearts marchează 2,8 și primește 1,6 pe meci; Hibernian marchează 1,2 și primește 1,7."
+   },
+   {
+    "id": 15212948,
+    "meci": "Mechelen – Zulte Waregem",
+    "when": "2026-12-27T18:15:00.000Z",
+    "liga": "Pro League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.68,
+    "p": 0.609,
+    "why": "Mechelen marchează 1,1 și primește 2,2 pe meci; Zulte Waregem marchează 1,5 și primește 1,8."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 15212933,
+    "meci": "Anderlecht – Sint-Truiden",
+    "when": "2026-12-27T12:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.41,
+    "p": 0.75,
+    "why": "Media cornerelor: Anderlecht 5,7, Sint-Truiden 6,1, adică 11,8 pe meci."
+   },
+   {
+    "id": 16147382,
+    "meci": "Hearts – Hibernian",
+    "when": "2026-12-27T12:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.5,
+    "p": 0.689,
+    "why": "Media cornerelor: Hearts 6,2, Hibernian 5,7, adică 11,9 pe meci."
+   },
+   {
+    "id": 15212946,
+    "meci": "Manchester United – Nottingham Forest",
+    "when": "2026-12-27T16:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.51,
+    "p": 0.64,
+    "why": "Media cornerelor: Manchester United 6, Nottingham Forest 3,9, adică 9,9 pe meci."
+   },
+   {
+    "id": 15212922,
+    "meci": "Santa Clara – Estrela Amadora",
+    "when": "2026-12-27T15:30:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.39,
+    "p": 0.64,
+    "why": "Media cornerelor: Santa Clara 4,6, Estrela Amadora 3,8, adică 8,4 pe meci."
+   },
+   {
+    "id": 15212947,
+    "meci": "Gent – Antwerp",
+    "when": "2026-12-27T17:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.51,
+    "p": 0.634,
+    "why": "Media cornerelor: Gent 5,1, Antwerp 4,7, adică 9,8 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 15212947,
+    "meci": "Gent – Antwerp",
+    "when": "2026-12-27T17:30:00.000Z",
+    "liga": "Pro League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.46,
+    "p": 0.641,
+    "why": "Gent dă 1,7 și primește 1 goluri pe meci; Antwerp dă 1,5 și primește 1,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15212948,
+    "meci": "Mechelen – Zulte Waregem",
+    "when": "2026-12-27T18:15:00.000Z",
+    "liga": "Pro League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.36,
+    "p": 0.631,
+    "why": "Mechelen dă 1,1 și primește 2,2 goluri pe meci; Zulte Waregem dă 1,5 și primește 1,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15212946,
+    "meci": "Manchester United – Nottingham Forest",
+    "when": "2026-12-27T16:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.49,
+    "p": 0.607,
+    "why": "Manchester United dă 1,3 și primește 2,2 goluri pe meci; Nottingham Forest dă 1,1 și primește 1,3. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15212949,
+    "meci": "Crystal Palace – Arsenal",
+    "when": "2026-12-27T19:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.52,
+    "p": 0.603,
+    "why": "Crystal Palace dă 1,4 și primește 2,4 goluri pe meci; Arsenal dă 1,8 și primește 0,9. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15212935,
+    "meci": "Genk – Lommel",
+    "when": "2026-12-27T15:00:00.000Z",
+    "liga": "Pro League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.78,
+    "p": 0.594,
+    "why": "Genk dă 1,8 și primește 1,5 goluri pe meci; Lommel dă 1,3 și primește 1,3. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
