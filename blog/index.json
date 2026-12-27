@@ -1,5 +1,186 @@
 [
  {
+  "id": "2026-12-27-rezumat",
+  "data": "2026-12-27",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 27 decembrie: 2 câștigate, 1 pierdute",
+  "intro": "Challenge 1.40 câștigat · Cotă 2 câștigat · Cotă 5 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Cotă 5: Gent – Antwerp Gent–Antwerp 3-0 (Peste 8.5 cornere); Crystal Palace – Arsenal Crystal Palace–Arsenal 1-1 (Arsenal peste 1.5 goluri)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 5."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "5 bilete câștigate din 11 validate (45%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.4,
+    "sansa": 70.6,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "16:00",
+      "meci": "Coventry City – Chelsea",
+      "liga": "Premier League",
+      "selectie": "Coventry peste 0.5 goluri",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Coventry City dă 1,2 și primește 2,3 goluri pe meci; Chelsea dă 1,4 și primește 1,7.",
+       "Coventry City marchează 1,2 pe meci, iar Chelsea primește 1,7.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Coventry peste 0.5 goluri: pm 0.663, pform 0.75; Chelsea are lipsuri (Colwill suspendat, James, Hato, Emegha accidentați), absențe Coventry neverificate; p 0.706."
+      ],
+      "rezultat": "Coventry City–Chelsea 1-3",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.86,
+    "sansa": 54.5,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "14:00",
+      "meci": "Hearts – Hibernian",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.5,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 9.5 cornere: pm 0.612, pform 0.749, medie 11.9 cornere; lipsuri la Hearts în atac (Wilson, Vargas), absențe de verificat; p 0.681."
+      ],
+      "p": 68,
+      "pm": 61,
+      "pf": 75,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Hearts–Hibernian 1-0",
+      "cade": false
+     },
+     {
+      "ora": "20:15",
+      "meci": "Mechelen – Zulte Waregem",
+      "liga": "Pro League",
+      "selectie": "Zulte Waregem peste 0.5 goluri",
+      "cota": 1.24,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Mechelen dă 1,6 și primește 2,1 goluri pe meci; Zulte Waregem dă 1,9 și primește 2,0.",
+       "Zulte Waregem marchează 1,9 pe meci, iar Mechelen primește 2,1.",
+       "Meciuri directe analizate: 5.",
+       "Zulte Waregem peste 0.5 goluri: pm 0.749, pform 0.85, ph 0.8; Zulte fără absenți, Mechelen fără Ayodele; p 0.800."
+      ],
+      "p": 80,
+      "pm": 75,
+      "pf": 85,
+      "ph": 80,
+      "val": -1,
+      "rezultat": "Mechelen–Zulte Waregem 2-1",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.57,
+    "sansa": 19.2,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "14:00",
+      "meci": "Hearts – Hibernian",
+      "liga": "Premiership (Scoția)",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.5,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 9.5 cornere: pm 0.612, pform 0.749, medie 11.9 cornere; lipsuri la Hearts în atac (Wilson, Vargas), absențe de verificat; p 0.681."
+      ],
+      "p": 68,
+      "pm": 61,
+      "pf": 75,
+      "ph": null,
+      "val": 1,
+      "rezultat": "Hearts–Hibernian 1-0",
+      "cade": false
+     },
+     {
+      "ora": "16:00",
+      "meci": "Coventry City – Chelsea",
+      "liga": "Premier League",
+      "selectie": "Coventry peste 0.5 goluri",
+      "cota": 1.4,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Coventry City dă 1,2 și primește 2,3 goluri pe meci; Chelsea dă 1,4 și primește 1,7.",
+       "Coventry City marchează 1,2 pe meci, iar Chelsea primește 1,7.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Coventry peste 0.5 goluri: pm 0.663, pform 0.75; Chelsea are lipsuri (Colwill suspendat, James, Hato, Emegha accidentați), absențe Coventry neverificate; p 0.706."
+      ],
+      "rezultat": "Coventry City–Chelsea 1-3",
+      "cade": false
+     },
+     {
+      "ora": "19:30",
+      "meci": "Gent – Antwerp",
+      "liga": "Pro League",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.51,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 9,8 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Gent–Antwerp peste 8.5 cornere: pm 0.609, pform 0.644, medie 9.8; lipsuri minore (De Vlieger, Burgess, Ngom / Foulon); p 0.627."
+      ],
+      "p": 63,
+      "pm": 61,
+      "pf": 64,
+      "ph": null,
+      "val": -4,
+      "rezultat": "Gent–Antwerp 3-0",
+      "cade": true
+     },
+     {
+      "ora": "21:00",
+      "meci": "Crystal Palace – Arsenal",
+      "liga": "Premier League",
+      "selectie": "Arsenal peste 1.5 goluri",
+      "cota": 1.44,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Crystal Palace dă 1,8 și primește 2,0 goluri pe meci; Arsenal dă 1,9 și primește 1,5.",
+       "Arsenal marchează 1,9 pe meci, iar Crystal Palace primește 2,0.",
+       "Meciuri directe analizate: 5.",
+       "Arsenal peste 1.5 goluri: pm 0.644, pform 0.65, ph 0.6; Saka absent, Palace fără Mateta și Sarr; p 0.637."
+      ],
+      "p": 64,
+      "pm": 64,
+      "pf": 65,
+      "ph": 60,
+      "val": -6,
+      "rezultat": "Crystal Palace–Arsenal 1-1",
+      "cade": true
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-26-rezumat",
   "data": "2026-12-26",
   "tip": "rezumat",
