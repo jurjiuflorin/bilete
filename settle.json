@@ -378,5 +378,15 @@
   "status": "câștigat",
   "rezultat": "Coventry City–Chelsea 1-3",
   "at": "2026-12-27T18:40:18.413Z"
+ },
+ "2026-12-27-cota2": {
+  "status": "câștigat",
+  "rezultat": "Hearts–Hibernian 1-0 (11 cornere) · Mechelen–Zulte Waregem 2-1",
+  "at": "2026-12-27T22:44:20.184Z"
+ },
+ "2026-12-27-cota5": {
+  "status": "pierdut",
+  "rezultat": "Hearts–Hibernian 1-0 (11 cornere) · Coventry City–Chelsea 1-3 · Gent–Antwerp 3-0 (6 cornere) · Crystal Palace–Arsenal 1-1",
+  "at": "2026-12-27T22:44:20.774Z"
  }
 }
