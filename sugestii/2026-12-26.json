@@ -12,7 +12,9 @@
     "sel": "Peste 1.5 goluri",
     "od": 1.38,
     "p": 0.722,
-    "why": "Lincoln City dă 1 și primește 1,7 goluri pe meci; West Bromwich Albion dă 1,5 și primește 0,9."
+    "why": "Lincoln City dă 1 și primește 1,7 goluri pe meci; West Bromwich Albion dă 1,5 și primește 0,9.",
+    "rez": "lost",
+    "scor": "0-0"
    },
    {
     "id": 15196719,
@@ -22,7 +24,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.35,
     "p": 0.687,
-    "why": "Club Brugge dă 2,5 și primește 1,1 goluri pe meci; Sporting Charleroi dă 2 și primește 1,4."
+    "why": "Club Brugge dă 2,5 și primește 1,1 goluri pe meci; Sporting Charleroi dă 2 și primește 1,4.",
+    "rez": "won",
+    "scor": "2-2"
    },
    {
     "id": 15196728,
@@ -32,7 +36,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.41,
     "p": 0.676,
-    "why": "Cardiff City dă 1,8 și primește 1,9 goluri pe meci; Millwall dă 1,4 și primește 1,6."
+    "why": "Cardiff City dă 1,8 și primește 1,9 goluri pe meci; Millwall dă 1,4 și primește 1,6.",
+    "rez": "lost",
+    "scor": "0-1"
    },
    {
     "id": 15196737,
@@ -42,7 +48,9 @@
     "sel": "Peste 1.5 goluri",
     "od": 1.5,
     "p": 0.658,
-    "why": "Stoke City dă 1,5 și primește 1,1 goluri pe meci; Wrexham dă 1,2 și primește 1,1."
+    "why": "Stoke City dă 1,5 și primește 1,1 goluri pe meci; Wrexham dă 1,2 și primește 1,1.",
+    "rez": "won",
+    "scor": "1-2"
    },
    {
     "id": 15196744,
@@ -52,7 +60,9 @@
     "sel": "Peste 2.5 goluri",
     "od": 1.57,
     "p": 0.64,
-    "why": "Leuven dă 1,1 și primește 1,4 goluri pe meci; Westerlo dă 2 și primește 2,5."
+    "why": "Leuven dă 1,1 și primește 1,4 goluri pe meci; Westerlo dă 2 și primește 2,5.",
+    "rez": "lost",
+    "scor": "0-0"
    }
   ],
   "gg": [
@@ -64,7 +74,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.39,
     "p": 0.682,
-    "why": "Cardiff City marchează 1,8 și primește 1,9 pe meci; Millwall marchează 1,4 și primește 1,6."
+    "why": "Cardiff City marchează 1,8 și primește 1,9 pe meci; Millwall marchează 1,4 și primește 1,6.",
+    "rez": "lost",
+    "scor": "0-1"
    },
    {
     "id": 15196744,
@@ -74,7 +86,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.51,
     "p": 0.648,
-    "why": "Leuven marchează 1,1 și primește 1,4 pe meci; Westerlo marchează 2 și primește 2,5."
+    "why": "Leuven marchează 1,1 și primește 1,4 pe meci; Westerlo marchează 2 și primește 2,5.",
+    "rez": "lost",
+    "scor": "0-0"
    },
    {
     "id": 15196716,
@@ -84,7 +98,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.49,
     "p": 0.645,
-    "why": "Bolton Wanderers marchează 1,5 și primește 1,8 pe meci; Burnley marchează 1,4 și primește 2."
+    "why": "Bolton Wanderers marchează 1,5 și primește 1,8 pe meci; Burnley marchează 1,4 și primește 2.",
+    "rez": "won",
+    "scor": "2-1"
    },
    {
     "id": 15196719,
@@ -94,7 +110,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.57,
     "p": 0.633,
-    "why": "Club Brugge marchează 2,5 și primește 1,1 pe meci; Sporting Charleroi marchează 2 și primește 1,4."
+    "why": "Club Brugge marchează 2,5 și primește 1,1 pe meci; Sporting Charleroi marchează 2 și primește 1,4.",
+    "rez": "won",
+    "scor": "2-2"
    },
    {
     "id": 15196751,
@@ -104,7 +122,9 @@
     "sel": "GG (ambele marchează)",
     "od": 1.47,
     "p": 0.629,
-    "why": "Newcastle marchează 1,6 și primește 1,3 pe meci; Manchester City marchează 2 și primește 1,3."
+    "why": "Newcastle marchează 1,6 și primește 1,3 pe meci; Manchester City marchează 2 și primește 1,3.",
+    "rez": "won",
+    "scor": "1-2"
    }
   ],
   "cornere": [
@@ -116,7 +136,10 @@
     "sel": "Peste 9.5 cornere",
     "od": 1.4,
     "p": 0.789,
-    "why": "Media cornerelor: Celtic 8,9, Motherwell 5,4, adică 14,3 pe meci."
+    "why": "Media cornerelor: Celtic 8,9, Motherwell 5,4, adică 14,3 pe meci.",
+    "rez": "won",
+    "scor": "1-1",
+    "total": 11
    },
    {
     "id": 15196725,
@@ -126,7 +149,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.38,
     "p": 0.785,
-    "why": "Media cornerelor: Tottenham 7,1, Bournemouth 5,6, adică 12,7 pe meci."
+    "why": "Media cornerelor: Tottenham 7,1, Bournemouth 5,6, adică 12,7 pe meci.",
+    "rez": "won",
+    "scor": "1-0",
+    "total": 9
    },
    {
     "id": 15196741,
@@ -136,7 +162,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.37,
     "p": 0.767,
-    "why": "Media cornerelor: Wolverhampton 7, Swansea City 5, adică 12 pe meci."
+    "why": "Media cornerelor: Wolverhampton 7, Swansea City 5, adică 12 pe meci.",
+    "rez": "lost",
+    "scor": "2-2",
+    "total": 8
    },
    {
     "id": 15196749,
@@ -146,7 +175,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.44,
     "p": 0.743,
-    "why": "Media cornerelor: Standard Liege 5,5, Royale Union SG 6,3, adică 11,8 pe meci."
+    "why": "Media cornerelor: Standard Liege 5,5, Royale Union SG 6,3, adică 11,8 pe meci.",
+    "rez": "won",
+    "scor": "0-3",
+    "total": 15
    },
    {
     "id": 15196751,
@@ -156,7 +188,10 @@
     "sel": "Peste 8.5 cornere",
     "od": 1.41,
     "p": 0.743,
-    "why": "Media cornerelor: Newcastle 5,4, Manchester City 6,2, adică 11,6 pe meci."
+    "why": "Media cornerelor: Newcastle 5,4, Manchester City 6,2, adică 11,6 pe meci.",
+    "rez": "won",
+    "scor": "1-2",
+    "total": 10
    }
   ],
   "sub": [
@@ -168,7 +203,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.45,
     "p": 0.729,
-    "why": "Celtic dă 2,4 și primește 0,9 goluri pe meci; Motherwell dă 1,2 și primește 1,5. Se urmărește doar pentru statistică."
+    "why": "Celtic dă 2,4 și primește 0,9 goluri pe meci; Motherwell dă 1,2 și primește 1,5. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "1-1"
    },
    {
     "id": 15196719,
@@ -178,7 +215,9 @@
     "sel": "Sub 4.5 goluri",
     "od": 1.39,
     "p": 0.704,
-    "why": "Club Brugge dă 2,5 și primește 1,1 goluri pe meci; Sporting Charleroi dă 2 și primește 1,4. Se urmărește doar pentru statistică."
+    "why": "Club Brugge dă 2,5 și primește 1,1 goluri pe meci; Sporting Charleroi dă 2 și primește 1,4. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "2-2"
    },
    {
     "id": 15196723,
@@ -188,7 +227,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.4,
     "p": 0.699,
-    "why": "Fulham dă 0,9 și primește 1,4 goluri pe meci; Brighton dă 2 și primește 0,7. Se urmărește doar pentru statistică."
+    "why": "Fulham dă 0,9 și primește 1,4 goluri pe meci; Brighton dă 2 și primește 0,7. Se urmărește doar pentru statistică.",
+    "rez": "lost",
+    "scor": "0-4"
    },
    {
     "id": 15196726,
@@ -198,7 +239,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.35,
     "p": 0.684,
-    "why": "Blackburn Rovers dă 1,4 și primește 1,5 goluri pe meci; Birmingham City dă 1,7 și primește 1,2. Se urmărește doar pentru statistică."
+    "why": "Blackburn Rovers dă 1,4 și primește 1,5 goluri pe meci; Birmingham City dă 1,7 și primește 1,2. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "0-2"
    },
    {
     "id": 15196715,
@@ -208,7 +251,9 @@
     "sel": "Sub 3.5 goluri",
     "od": 1.42,
     "p": 0.684,
-    "why": "Aston Villa dă 1,8 și primește 1,4 goluri pe meci; Leeds United dă 1,4 și primește 0,8. Se urmărește doar pentru statistică."
+    "why": "Aston Villa dă 1,8 și primește 1,4 goluri pe meci; Leeds United dă 1,4 și primește 0,8. Se urmărește doar pentru statistică.",
+    "rez": "won",
+    "scor": "2-0"
    }
   ]
  }
