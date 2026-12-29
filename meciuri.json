@@ -1,6 +1,6 @@
 {
  "data": "2026-12-29",
- "actualizat": "2026-12-29T06:19:00Z",
+ "actualizat": "2026-12-29T06:20:04Z",
  "meciuri": [
   {
    "data": "2026-12-29",
@@ -10,7 +10,9 @@
    "oaspeti": "Blackburn",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 10,
+   "loc_oaspeti": 15
   },
   {
    "data": "2026-12-29",
@@ -95,7 +97,9 @@
    "oaspeti": "Stoke",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 22,
+   "loc_oaspeti": 4
   },
   {
    "data": "2026-12-29",
@@ -103,9 +107,20 @@
    "liga": "Championship",
    "gazde": "Burnley",
    "oaspeti": "Lincoln",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "absenti_gazde": [
+    "Kyle Walker (fundaș) – absent",
+    "Hatate (mijlocaș) – absent",
+    "Vardy (atacant) – aparent absent",
+    "Satpaev (atacant) – îndoielnic (accidentare)"
+   ],
+   "absenti_oaspeti": [
+    "Oyegoke (fundaș dreapta) – accidentat"
+   ],
+   "nota": "Burnley are cel puțin 7 absenți.",
+   "loc_gazde": 23,
+   "loc_oaspeti": 19,
+   "forma_gazde": "EEIEI",
+   "forma_oaspeti": "IVEEE"
   },
   {
    "data": "2026-12-29",
@@ -115,7 +130,9 @@
    "oaspeti": "Sheffield United",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 21,
+   "loc_oaspeti": 9
   },
   {
    "data": "2026-12-29",
@@ -125,7 +142,9 @@
    "oaspeti": "Bolton",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 1,
+   "loc_oaspeti": 13
   },
   {
    "data": "2026-12-29",
@@ -135,7 +154,9 @@
    "oaspeti": "Portsmouth",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 18,
+   "loc_oaspeti": 14
   },
   {
    "data": "2026-12-29",
@@ -145,7 +166,9 @@
    "oaspeti": "Charlton",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 11,
+   "loc_oaspeti": 17
   },
   {
    "data": "2026-12-29",
@@ -155,7 +178,9 @@
    "oaspeti": "QPR",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 6,
+   "loc_oaspeti": 12
   },
   {
    "data": "2026-12-29",
@@ -165,7 +190,9 @@
    "oaspeti": "Wolverhampton",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 20,
+   "loc_oaspeti": 2
   },
   {
    "data": "2026-12-29",
@@ -175,7 +202,9 @@
    "oaspeti": "Preston",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 3,
+   "loc_oaspeti": 24
   },
   {
    "data": "2026-12-29",
@@ -185,7 +214,9 @@
    "oaspeti": "Cardiff",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "nota": "Absențe neverificate",
+   "loc_gazde": 5,
+   "loc_oaspeti": 16
   },
   {
    "data": "2026-12-29",
@@ -213,9 +244,21 @@
    "liga": "Championship",
    "gazde": "Southampton",
    "oaspeti": "West Ham",
-   "absenti_gazde": [],
-   "absenti_oaspeti": [],
-   "nota": "Absențe neverificate"
+   "absenti_gazde": [
+    "Bree (fundaș) – accidentat (genunchi)",
+    "Downes (mijlocaș) – accidentat (picior)",
+    "Welington (fundaș) – inactiv"
+   ],
+   "absenti_oaspeti": [
+    "Bowen (atacant, jucător-cheie) – accidentat",
+    "Alvarez (mijlocaș) – accidentat (ischiogambieri)",
+    "Areola (portar) – accidentat",
+    "Walker-Peters (fundaș) – accidentat",
+    "Solomon (mijlocaș) – inactiv"
+   ],
+   "nota": "Absențe din surse secundare, de reconfirmat; Southampton are -4 puncte penalizare.",
+   "loc_gazde": 8,
+   "loc_oaspeti": 7
   },
   {
    "data": "2026-12-29",
