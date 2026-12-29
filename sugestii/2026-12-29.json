@@ -1,0 +1,215 @@
+{
+ "data": "2026-12-29",
+ "salvat": "2026-12-29T10:24:23.463Z",
+ "n": 17,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 15244701,
+    "meci": "Millwall – Portsmouth",
+    "when": "2026-12-29T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.35,
+    "p": 0.732,
+    "why": "Millwall dă 1,3 și primește 1,6 goluri pe meci; Portsmouth dă 1,2 și primește 1,2."
+   },
+   {
+    "id": 15212916,
+    "meci": "Casa Pia – Famalicao",
+    "when": "2026-12-29T18:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.37,
+    "p": 0.731,
+    "why": "Casa Pia dă 0,7 și primește 1,7 goluri pe meci; Famalicao dă 1,5 și primește 1,7."
+   },
+   {
+    "id": 15244697,
+    "meci": "Bristol City – Stoke City",
+    "when": "2026-12-29T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.35,
+    "p": 0.727,
+    "why": "Bristol City dă 0,9 și primește 1,8 goluri pe meci; Stoke City dă 1,4 și primește 1,2."
+   },
+   {
+    "id": 15244694,
+    "meci": "Wrexham – Blackburn Rovers",
+    "when": "2026-12-29T18:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.35,
+    "p": 0.718,
+    "why": "Wrexham dă 1,2 și primește 1,1 goluri pe meci; Blackburn Rovers dă 1,3 și primește 1,6."
+   },
+   {
+    "id": 15244707,
+    "meci": "Birmingham City – Cardiff City",
+    "when": "2026-12-29T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.35,
+    "p": 0.67,
+    "why": "Birmingham City dă 1,7 și primește 1,1 goluri pe meci; Cardiff City dă 1,7 și primește 1,8."
+   }
+  ],
+  "gg": [
+   {
+    "id": 15244707,
+    "meci": "Birmingham City – Cardiff City",
+    "when": "2026-12-29T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "GG (ambele marchează)",
+    "od": 1.35,
+    "p": 0.671,
+    "why": "Birmingham City marchează 1,7 și primește 1,1 pe meci; Cardiff City marchează 1,7 și primește 1,8."
+   },
+   {
+    "id": 15244709,
+    "meci": "Southampton – West Ham",
+    "when": "2026-12-29T20:15:00.000Z",
+    "liga": "Championship",
+    "sel": "GG (ambele marchează)",
+    "od": 1.48,
+    "p": 0.639,
+    "why": "Southampton marchează 1,8 și primește 1,3 pe meci; West Ham marchează 2 și primește 1,3."
+   },
+   {
+    "id": 15212931,
+    "meci": "Benfica – Sporting Lisabona",
+    "when": "2026-12-29T20:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "GG (ambele marchează)",
+    "od": 1.58,
+    "p": 0.632,
+    "why": "Benfica marchează 3,1 și primește 0,9 pe meci; Sporting Lisabona marchează 2,3 și primește 1,1."
+   },
+   {
+    "id": 15244700,
+    "meci": "Middlesbrough – Bolton Wanderers",
+    "when": "2026-12-29T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "GG (ambele marchează)",
+    "od": 1.64,
+    "p": 0.595,
+    "why": "Middlesbrough marchează 1,8 și primește 1,1 pe meci; Bolton Wanderers marchează 1,6 și primește 1,8."
+   },
+   {
+    "id": 15244704,
+    "meci": "Swansea City – Queens Park Rangers",
+    "when": "2026-12-29T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "GG (ambele marchează)",
+    "od": 1.54,
+    "p": 0.594,
+    "why": "Swansea City marchează 1,6 și primește 1,3 pe meci; Queens Park Rangers marchează 1,4 și primește 1,2."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 15244696,
+    "meci": "Tottenham – Brighton",
+    "when": "2026-12-29T19:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.43,
+    "p": 0.765,
+    "why": "Media cornerelor: Tottenham 6,9, Brighton 5,5, adică 12,4 pe meci."
+   },
+   {
+    "id": 15244708,
+    "meci": "Everton – Manchester City",
+    "when": "2026-12-29T20:15:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.35,
+    "p": 0.754,
+    "why": "Media cornerelor: Everton 5,4, Manchester City 6,1, adică 11,5 pe meci."
+   },
+   {
+    "id": 15212931,
+    "meci": "Benfica – Sporting Lisabona",
+    "when": "2026-12-29T20:45:00.000Z",
+    "liga": "Liga Portugal",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.53,
+    "p": 0.751,
+    "why": "Media cornerelor: Benfica 7,2, Sporting Lisabona 5,5, adică 12,7 pe meci."
+   },
+   {
+    "id": 15244709,
+    "meci": "Southampton – West Ham",
+    "when": "2026-12-29T20:15:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.47,
+    "p": 0.738,
+    "why": "Media cornerelor: Southampton 6, West Ham 7, adică 13 pe meci."
+   },
+   {
+    "id": 15244704,
+    "meci": "Swansea City – Queens Park Rangers",
+    "when": "2026-12-29T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.43,
+    "p": 0.723,
+    "why": "Media cornerelor: Swansea City 5, Queens Park Rangers 6,2, adică 11,2 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 15244707,
+    "meci": "Birmingham City – Cardiff City",
+    "when": "2026-12-29T20:00:00.000Z",
+    "liga": "Championship",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.39,
+    "p": 0.721,
+    "why": "Birmingham City dă 1,7 și primește 1,1 goluri pe meci; Cardiff City dă 1,7 și primește 1,8. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15244696,
+    "meci": "Tottenham – Brighton",
+    "when": "2026-12-29T19:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.41,
+    "p": 0.716,
+    "why": "Tottenham dă 1,1 și primește 1 goluri pe meci; Brighton dă 2,1 și primește 0,6. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15244706,
+    "meci": "West Bromwich Albion – Preston North End",
+    "when": "2026-12-29T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.43,
+    "p": 0.681,
+    "why": "West Bromwich Albion dă 1,5 și primește 0,9 goluri pe meci; Preston North End dă 1 și primește 1,7. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15244704,
+    "meci": "Swansea City – Queens Park Rangers",
+    "when": "2026-12-29T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.5,
+    "p": 0.655,
+    "why": "Swansea City dă 1,6 și primește 1,3 goluri pe meci; Queens Park Rangers dă 1,4 și primește 1,2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15244702,
+    "meci": "Norwich City – Charlton Athletic",
+    "when": "2026-12-29T19:45:00.000Z",
+    "liga": "Championship",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.51,
+    "p": 0.647,
+    "why": "Norwich City dă 2 și primește 1,5 goluri pe meci; Charlton Athletic dă 1 și primește 1,4. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
