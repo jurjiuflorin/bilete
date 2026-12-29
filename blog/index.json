@@ -1,5 +1,303 @@
 [
  {
+  "id": "2026-12-29-rezumat",
+  "data": "2026-12-29",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 29 decembrie: 4 câștigate, 0 pierdute",
+  "intro": "Challenge 1.40 câștigat · Cotă 2 câștigat · Cotă 5 câștigat · Cotă 10 câștigat",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [
+     "Niciun bilet pierdut."
+    ],
+    "li": []
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 10."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "8 bilete câștigate din 12 validate (67%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.37,
+    "sansa": 75.7,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "20:45",
+      "meci": "Casa Pia – Famalicao",
+      "liga": "Liga Portugal",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.37,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Casa Pia dă 0,8 și primește 1,0 goluri pe meci; Famalicao dă 1,6 și primește 2,1.",
+       "Meciurile Casa Pia au în medie 1,8 goluri, cele ale Famalicao 3,7.",
+       "Meciuri directe analizate: 5.",
+       "Peste 1.5: piață 69,4%, formă 70%, H2H 100%; Famalicao fără 2 titulari (Van Breemen, Meyer), nimic care să reducă golurile."
+      ],
+      "rezultat": "Casa Pia–Famalicao 2-2",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.89,
+    "sansa": 56.8,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "20:45",
+      "meci": "Casa Pia – Famalicao",
+      "liga": "Liga Portugal",
+      "selectie": "Peste 1.5 goluri",
+      "cota": 1.37,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Casa Pia dă 0,8 și primește 1,0 goluri pe meci; Famalicao dă 1,6 și primește 2,1.",
+       "Meciurile Casa Pia au în medie 1,8 goluri, cele ale Famalicao 3,7.",
+       "Meciuri directe analizate: 5.",
+       "Peste 1.5: piață 69,4%, formă 70%, H2H 100%; Famalicao fără 2 titulari (Van Breemen, Meyer), nimic care să reducă golurile."
+      ],
+      "rezultat": "Casa Pia–Famalicao 2-2",
+      "cade": false
+     },
+     {
+      "ora": "22:45",
+      "meci": "Benfica – Sporting Lisabona",
+      "liga": "Liga Portugal",
+      "selectie": "Sporting peste 0.5 goluri",
+      "cota": 1.38,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Benfica dă 3,4 și primește 1,4 goluri pe meci; Sporting Lisabona dă 2,5 și primește 0,8.",
+       "Sporting Lisabona marchează 2,5 pe meci, iar Benfica primește 1,4.",
+       "Meciuri directe analizate: 5.",
+       "Sporting marchează: piață 67,4%, formă 80%, H2H 80%; Benfica cu Rafa Silva și Duran îndoielnici."
+      ],
+      "rezultat": "Benfica–Sporting Lisabona 3-1",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.5,
+    "sansa": 20.6,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Watford – Wolverhampton",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.37,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,8 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cornere: piață 67,1%, formă 75%; Wolves fără Jimenez, Watford fără Ngakia – impact mic asupra cornerelor."
+      ],
+      "p": 71,
+      "pm": 67,
+      "pf": 75,
+      "ph": null,
+      "val": -2,
+      "rezultat": "Watford–Wolverhampton 0-0",
+      "cade": false
+     },
+     {
+      "ora": "21:45",
+      "meci": "Millwall – Portsmouth",
+      "liga": "Championship",
+      "selectie": "Portsmouth peste 0.5 goluri",
+      "cota": 1.5,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Millwall dă 0,8 și primește 1,5 goluri pe meci; Portsmouth dă 1,1 și primește 1,3.",
+       "Portsmouth marchează 1,1 pe meci, iar Millwall primește 1,5.",
+       "Meciuri directe analizate: 5.",
+       "Portsmouth marchează: piață 62%, formă 75%, H2H 80%; lipsesc Brooke-Smith, Ogilvie, Kosznovszky (fără atacanți), Millwall fără Coburn."
+      ],
+      "p": 71,
+      "pm": 62,
+      "pf": 75,
+      "ph": 80,
+      "val": 4,
+      "rezultat": "Millwall–Portsmouth 4-2",
+      "cade": false
+     },
+     {
+      "ora": "21:45",
+      "meci": "West Bromwich Albion – Preston North End",
+      "liga": "Championship",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.46,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,2 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cornere: piață 63,1%, formă 68,1%; absențe doar în apărare (Townsend, Galves, Pereira)."
+      ],
+      "p": 66,
+      "pm": 63,
+      "pf": 68,
+      "ph": null,
+      "val": -3,
+      "rezultat": "West Bromwich Albion–Preston North End 0-6",
+      "cade": false
+     },
+     {
+      "ora": "21:45",
+      "meci": "Middlesbrough – Bolton Wanderers",
+      "liga": "Championship",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.5,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,8 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cornere: piață 61,2%, formă 63,7%; Middlesbrough fără Lankshear (atacant), Bolton complet."
+      ],
+      "p": 63,
+      "pm": 61,
+      "pf": 64,
+      "ph": null,
+      "val": -4,
+      "rezultat": "Middlesbrough–Bolton Wanderers 3-2",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 11.32,
+    "sansa": 8.4,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "21:45",
+      "meci": "Swansea City – Queens Park Rangers",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.43,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,2 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cornere: piață 64,5%, formă 78,5%; absențe (Idah, Yeo, Dunne) nu afectează cornerele."
+      ],
+      "p": 72,
+      "pm": 65,
+      "pf": 79,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Swansea City–Queens Park Rangers 2-2",
+      "cade": false
+     },
+     {
+      "ora": "21:45",
+      "meci": "Watford – Wolverhampton",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.37,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,8 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cornere: piață 67,1%, formă 75%; Wolves fără Jimenez, Watford fără Ngakia – impact mic asupra cornerelor."
+      ],
+      "p": 71,
+      "pm": 67,
+      "pf": 75,
+      "ph": null,
+      "val": -2,
+      "rezultat": "Watford–Wolverhampton 0-0",
+      "cade": false
+     },
+     {
+      "ora": "21:45",
+      "meci": "West Bromwich Albion – Preston North End",
+      "liga": "Championship",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.46,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 11,2 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cornere: piață 63,1%, formă 68,1%; absențe doar în apărare (Townsend, Galves, Pereira)."
+      ],
+      "p": 66,
+      "pm": 63,
+      "pf": 68,
+      "ph": null,
+      "val": -3,
+      "rezultat": "West Bromwich Albion–Preston North End 0-6",
+      "cade": false
+     },
+     {
+      "ora": "21:45",
+      "meci": "Middlesbrough – Bolton Wanderers",
+      "liga": "Championship",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.5,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,8 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cornere: piață 61,2%, formă 63,7%; Middlesbrough fără Lankshear (atacant), Bolton complet."
+      ],
+      "p": 63,
+      "pm": 61,
+      "pf": 64,
+      "ph": null,
+      "val": -4,
+      "rezultat": "Middlesbrough–Bolton Wanderers 3-2",
+      "cade": false
+     },
+     {
+      "ora": "20:00",
+      "meci": "Wrexham – Blackburn Rovers",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.51,
+      "linii": [
+       "Meciuri directe analizate: 4.",
+       "Media cornerelor pe meci: 10,2 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cornere: piață 61,1%, formă 68,9%; Windass lipsește la Wrexham, Cantwell suspendat la Blackburn."
+      ],
+      "p": 65,
+      "pm": 61,
+      "pf": 69,
+      "ph": null,
+      "val": -1,
+      "rezultat": "Wrexham–Blackburn Rovers 0-1",
+      "cade": false
+     },
+     {
+      "ora": "21:45",
+      "meci": "Millwall – Portsmouth",
+      "liga": "Championship",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.55,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Cornere: piață 59,4%, formă 64,9%; fără absențe de seamă la cornere."
+      ],
+      "p": 62,
+      "pm": 59,
+      "pf": 65,
+      "ph": null,
+      "val": -2,
+      "rezultat": "Millwall–Portsmouth 4-2",
+      "cade": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-27-rezumat",
   "data": "2026-12-27",
   "tip": "rezumat",
