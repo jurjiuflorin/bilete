@@ -1,60 +1,242 @@
 {
- "data": "2026-12-28",
- "actualizat": "2026-12-28T06:20:20Z",
+ "data": "2026-12-29",
+ "actualizat": "2026-12-29T06:19:00Z",
  "meciuri": [
   {
-   "data": "2026-12-28",
+   "data": "2026-12-29",
    "ora": "20:00",
-   "liga": "Liga Portugal",
-   "gazde": "Maritimo",
-   "oaspeti": "Braga",
-   "forma_gazde": "IIIVE",
-   "forma_oaspeti": "VIIVV",
-   "loc_gazde": 17,
-   "loc_oaspeti": 6,
-   "absenti_gazde": [],
-   "absenti_oaspeti": [
-    "Lagerbielke (fundaș) – accidentat, revine în ianuarie",
-    "Barišić – accidentat, revine în ianuarie",
-    "Jonas Wind (atacant) – accidentat, revine în ianuarie",
-    "Tomás Marqués – accidentat, revine în ianuarie"
-   ],
-   "marcatori_gazde": "",
-   "marcatori_oaspeti": "Pau Víctor 6",
-   "nota": ""
-  },
-  {
-   "data": "2026-12-28",
-   "ora": "20:45",
-   "liga": "Liga Portugal",
-   "gazde": "Gil Vicente",
-   "oaspeti": "Arouca",
-   "loc_gazde": 5,
-   "loc_oaspeti": 7,
+   "liga": "Championship",
+   "gazde": "Wrexham",
+   "oaspeti": "Blackburn",
    "absenti_gazde": [],
    "absenti_oaspeti": [],
-   "marcatori_gazde": "",
-   "marcatori_oaspeti": "Iván Barbero 8",
    "nota": "Absențe neverificate"
   },
   {
-   "data": "2026-12-28",
-   "ora": "22:45",
+   "data": "2026-12-29",
+   "ora": "20:45",
    "liga": "Liga Portugal",
-   "gazde": "FC Porto",
-   "oaspeti": "Nacional",
-   "loc_gazde": 1,
-   "loc_oaspeti": 11,
+   "gazde": "Casa Pia",
+   "oaspeti": "Famalicao",
+   "forma_gazde": "IEEIE",
+   "forma_oaspeti": "VIVEI",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [
+    "Van Breemen (fundaș) – accidentat (gleznă), revine în ianuarie",
+    "Leny Meyer – accidentat (șold), zi cu zi"
+   ],
+   "marcatori_gazde": "Koutsias, Selvi Clua",
+   "marcatori_oaspeti": ""
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:30",
+   "liga": "Premier League",
+   "gazde": "Hull City",
+   "oaspeti": "Leeds",
+   "forma_gazde": "EVVIE",
+   "forma_oaspeti": "IVEVI",
+   "loc_gazde": 9,
+   "loc_oaspeti": 6,
    "absenti_gazde": [
-    "V. Sousa – accidentat (sursă nedatată)",
-    "S. Gimenez – accidentat (sursă nedatată)"
+    "McBurnie (atacant, golgheter) – accidentat (coapsă)",
+    "Targett (fundaș) – accidentat (gleznă)",
+    "Coyle (fundaș) – accidentat (comoție)",
+    "Morita (mijlocaș) – accidentat (gambă)",
+    "Gourna-Douath (mijlocaș) – suspendat",
+    "Matazo (mijlocaș) – accidentat (genunchi)"
    ],
    "absenti_oaspeti": [
-    "L. Santos – accidentat (sursă nedatată)"
+    "Aaronson (mijlocaș ofensiv) – accidentat (gleznă), de durată",
+    "Mateo Joseph (atacant) – accidentat (genunchi), de durată",
+    "Stach (mijlocaș) – incert (coaste)",
+    "Gudmundsson (fundaș) – îndoielnic (adductor)"
    ],
-   "marcatori_gazde": "Gabri Veiga 7, Borja Sainz 7",
+   "marcatori_gazde": "McBurnie (accidentat)",
+   "marcatori_oaspeti": "Okafor (4 goluri)",
+   "nota": "Hull are probleme la fundașii laterali; Ampadu revine la Leeds după suspendare."
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:30",
+   "liga": "Premier League",
+   "gazde": "Tottenham",
+   "oaspeti": "Brighton",
+   "forma_gazde": "EEIIV",
+   "forma_oaspeti": "EEVVV",
+   "loc_gazde": 11,
+   "loc_oaspeti": 3,
+   "absenti_gazde": [
+    "Xavi Simons – accidentat (genunchi), lungă durată",
+    "Odobert (extremă) – accidentat (genunchi), revine spre sfârșitul lui ianuarie",
+    "Mudryk – accidentat (gleznă/gambă)",
+    "Tosin Adarabioyo (fundaș) – accidentat (gambă)",
+    "Savio – accidentat (mușchi)",
+    "Dubravka (portar) – accidentat",
+    "Marmoush (atacant) – îndoielnic"
+   ],
+   "absenti_oaspeti": [
+    "Dunk (fundaș) – accidentat",
+    "Ferguson (atacant) – accidentat",
+    "Mitoma (extremă) – accidentat",
+    "Yalcouye – accidentat",
+    "Yohanna – accidentat",
+    "Tzimas (atacant) – îndoielnic"
+   ],
+   "marcatori_gazde": "",
    "marcatori_oaspeti": "",
-   "nota": "Absențe doar parțial verificate"
+   "nota": "Maddison revine după accidentare, minute limitate."
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Bristol City",
+   "oaspeti": "Stoke",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Burnley",
+   "oaspeti": "Lincoln",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Derby",
+   "oaspeti": "Sheffield United",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Middlesbrough",
+   "oaspeti": "Bolton",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Millwall",
+   "oaspeti": "Portsmouth",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Norwich",
+   "oaspeti": "Charlton",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Swansea",
+   "oaspeti": "QPR",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "Watford",
+   "oaspeti": "Wolverhampton",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "21:45",
+   "liga": "Championship",
+   "gazde": "West Bromwich",
+   "oaspeti": "Preston",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "22:00",
+   "liga": "Championship",
+   "gazde": "Birmingham",
+   "oaspeti": "Cardiff",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "22:15",
+   "liga": "Premier League",
+   "gazde": "Everton",
+   "oaspeti": "Manchester City",
+   "forma_gazde": "IEIII",
+   "forma_oaspeti": "VEEVV",
+   "loc_gazde": 14,
+   "loc_oaspeti": 2,
+   "absenti_gazde": [
+    "Norgaard (mijlocaș) – accidentat (tendon Ahile), revine în martie-aprilie"
+   ],
+   "absenti_oaspeti": [
+    "Kovacic (mijlocaș) – accidentat (călcâi)"
+   ],
+   "marcatori_gazde": "Barry (7 goluri în ligă)",
+   "marcatori_oaspeti": "Haaland (16 goluri în ligă)",
+   "nota": "Donnarumma ar putea fi odihnit (Rulli favorit); Haaland nu e așteptat să fie rotat."
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "22:15",
+   "liga": "Championship",
+   "gazde": "Southampton",
+   "oaspeti": "West Ham",
+   "absenti_gazde": [],
+   "absenti_oaspeti": [],
+   "nota": "Absențe neverificate"
+  },
+  {
+   "data": "2026-12-29",
+   "ora": "22:45",
+   "liga": "Liga Portugal",
+   "gazde": "Benfica",
+   "oaspeti": "Sporting CP",
+   "forma_gazde": "VVVVV",
+   "forma_oaspeti": "VIVVV",
+   "loc_gazde": 2,
+   "loc_oaspeti": 3,
+   "absenti_gazde": [
+    "Rafa Silva (atacant) – îndoielnic (musculară)",
+    "Jhon Duran (atacant) – îndoielnic (gleznă)"
+   ],
+   "absenti_oaspeti": [
+    "Andersen – la un cartonaș de suspendare"
+   ],
+   "marcatori_gazde": "Pavlidis (18 goluri în ligă)",
+   "marcatori_oaspeti": "Luis Suarez (~9 goluri în ligă)",
+   "nota": "Barreiro revine după accidentare; absențele din derbi pot varia până la meci."
   }
  ]
 }
