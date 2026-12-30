@@ -1,7 +1,13 @@
-turnee potrivite 131 nepotrivite (verifică numele): cehia - extraliga | elvetia - nla | croatia - hmnl | austria - ice league | grecia - a1 | scotia - cupa | grecia - volley league | elvetia - nlb | croatia - premijer liga - gr.a | cehia - 1. liga - gr.a | grecia - cupa superbet | austria - abl | polonia - phl | elvetia - lna | polonia - plk | scotia - cupa challenge | cehia - cupa (f) | polonia - tauron liga | elvetia - cupa | polonia - superliga
-competiții din oferta Superbet NEacoperite (meciuri): anglia - national league 12 | anglia am. - national league - sud 12 | anglia am. - national league - nord 12 | anglia am. - southern league - pd central 11 | spania - primera federacion - gr.1 10 | spania - primera federacion - gr.2 10 | irak - stars league 9 | irlanda de nord - championship - gr.promovare 8 | tara galilor - premier league 8 | tara galilor - cymru south 8 | arabia saudita - second division - gr.b 7 | tara galilor - cymru north 7 | maroc - botola 7 | jamaica - premier league 7 | arabia saudita - second division - gr.a 5 | scotia - league 1 5 | scotia - league 2 5 | hong kong - premier league 4 | camerun - elite one 4 | tanzania - premier league 4 | oman - professional league 4 | iordania - pro league 3 | algeria - ligue 1 3 | israel - liga alef - sud 3 | italia - eccellenza 3 | congo - premier league - gr.a 2 | arabia saudita - 1st division 2 | bangladesh - premier league 2 | rwanda - national league 2 | cambodgia - premier league 2 | israel - liga alef - nord 2 | algeria - ligue 2 2 | zambia - super league - gr.b 2 | spania - segunda federacion - gr.1 2 | mauritania - super d1 2 | gambia - gfa league - divizia 2 2 | spania - segunda federacion - gr.4 1 | portugalia - taca de portugal 1 | egipt - divizia 2 a 1 | israel - liga leumit 1
-zile în feed {"2027-01-01":88,"2027-01-04":28,"2027-01-03":139,"2027-01-02":252,"2027-01-05":18,"2026-12-30":1005,"2026-12-31":323,"2027-01-06":19} chei events ligi potrivite în feed 236
-evenimente 1872 meciuri în ligile alese 201
+turnee potrivite 132 nepotrivite (verifică numele): cehia - extraliga | elvetia - nla | croatia - hmnl | austria - ice league | grecia - a1 | scotia - cupa | grecia - volley league | elvetia - nlb | croatia - premijer liga - gr.a | cehia - 1. liga - gr.a | grecia - cupa superbet | austria - abl | polonia - phl | elvetia - lna | polonia - plk | scotia - cupa challenge | cehia - cupa (f) | polonia - tauron liga | elvetia - cupa | polonia - superliga
+competiții din oferta Superbet NEacoperite (meciuri): anglia - national league 12 | anglia am. - national league - sud 12 | anglia am. - national league - nord 12 | anglia am. - southern league - pd central 11 | anglia am. - southern league - pd sud 11 | spania - primera federacion - gr.1 10 | spania - primera federacion - gr.2 10 | irlanda de nord - championship - gr.promovare 8 | tara galilor - premier league 8 | tara galilor - cymru south 8 | arabia saudita - second division - gr.b 7 | tara galilor - cymru north 7 | arabia saudita - second division - gr.a 5 | scotia - league 1 5 | scotia - league 2 5 | irak - stars league 5 | jamaica - premier league 5 | hong kong - premier league 4 | malaezia - super league 3 | israel - liga alef - sud 3 | maroc - botola 3 | tanzania - premier league 2 | bangladesh - premier league 2 | cambodgia - premier league 2 | algeria - ligue 1 2 | israel - liga alef - nord 2 | spania - segunda federacion - gr.1 2 | oman - professional league 2 | spania - segunda federacion - gr.4 1 | portugalia - taca de portugal 1 | camerun - elite one 1 | egipt - divizia 2 a 1 | iordania - pro league 1 | israel - liga leumit 1 | rwanda - national league 1 | thailanda - thai league 1 1 | arabia saudita - 1st division 1 | mauritania - super d1 1 | costa rica - primera division - apertura 1
+zile în feed {"2027-01-01":123,"2027-01-04":34,"2027-01-03":151,"2027-01-02":287,"2027-01-05":18,"2026-12-31":525,"2027-01-06":25,"2026-12-30":249} chei events ligi potrivite în feed 215
+evenimente 1412 meciuri în ligile alese 191
+HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
+HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
+HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
+HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
+HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
+HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
@@ -261,10 +267,6 @@ ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
 rămase fără cote după reîncercări: 1
-analizate 200 păstrate (≥3/5 la o piață) 200 vulnerabile 109
-arhivă 496 scoruri 291
-Challenge cota 1.37 1 selecții
-Cotă 2 cota 2 3 selecții
-Cotă 5 cota 5.01 4 selecții
-Cotă 10 cota 9.98 8 selecții
+analizate 190 păstrate (≥3/5 la o piață) 190 vulnerabile 99
+arhivă 433 scoruri 227
 bilete generator: 92 câștigate 33 pierdute 55
