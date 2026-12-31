@@ -1,4 +1,4 @@
-evenimente 1058 meciuri azi 0
+evenimente 918 meciuri azi 0
 nicio sugestie (feed indisponibil?)
 exista deja candidati/2026-12-31.json
 index 58 zile
