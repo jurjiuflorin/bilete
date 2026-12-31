@@ -1,7 +1,7 @@
-turnee potrivite 134 nepotrivite (verifică numele): cehia - extraliga | elvetia - nla | croatia - hmnl | austria - ice league | grecia - a1 | scotia - cupa | grecia - volley league | elvetia - nlb | croatia - premijer liga - gr.a | cehia - 1. liga - gr.a | grecia - cupa superbet | austria - abl | polonia - phl | elvetia - lna | polonia - plk | scotia - cupa challenge | cehia - cupa (f) | polonia - tauron liga | elvetia - cupa | polonia - superliga
-competiții din oferta Superbet NEacoperite (meciuri): anglia - national league 12 | anglia am. - national league - sud 12 | anglia am. - national league - nord 12 | anglia am. - southern league - pd central 11 | anglia am. - southern league - pd sud 11 | spania - primera federacion - gr.1 10 | spania - primera federacion - gr.2 10 | irlanda de nord - championship - gr.promovare 8 | tara galilor - cymru south 8 | arabia saudita - second division - gr.b 7 | israel - liga alef - nord 7 | tara galilor - cymru north 7 | tara galilor - premier league 6 | israel - liga alef - sud 6 | israel - liga leumit 5 | arabia saudita - second division - gr.a 5 | scotia - league 1 5 | scotia - league 2 5 | hong kong - premier league 4 | jamaica - premier league 4 | tanzania - premier league 3 | malaezia - super league 3 | irak - stars league 3 | maroc - botola 3 | bangladesh - premier league 2 | cambodgia - premier league 2 | etiopia - premier league 2 | algeria - ligue 1 2 | spania - segunda federacion - gr.1 2 | mauritania - super d1 2 | burkina faso - ligue 2 2 | spania - segunda federacion - gr.4 1 | camerun - elite one 1 | thailanda - thai league 1 1 | oman - professional league 1 | israel - liga bet 1
-zile în feed {"2027-01-01":331,"2027-01-04":51,"2027-01-03":168,"2027-01-02":344,"2027-01-05":32,"2027-01-06":36,"2027-01-07":6,"2026-12-31":742} chei events ligi potrivite în feed 231
-evenimente 1710 meciuri în ligile alese 206
+turnee potrivite 128 nepotrivite (verifică numele): cehia - extraliga | elvetia - nla | croatia - hmnl | austria - ice league | grecia - a1 | scotia - cupa | grecia - volley league | elvetia - nlb | croatia - premijer liga - gr.a | cehia - 1. liga - gr.a | grecia - cupa superbet | austria - abl | polonia - phl | elvetia - lna | polonia - plk | scotia - cupa challenge | cehia - cupa (f) | polonia - tauron liga | elvetia - cupa | polonia - superliga
+competiții din oferta Superbet NEacoperite (meciuri): anglia - national league 12 | anglia am. - national league - sud 12 | anglia am. - national league - nord 12 | anglia am. - southern league - pd central 11 | anglia am. - southern league - pd sud 11 | spania - primera federacion - gr.1 10 | spania - primera federacion - gr.2 10 | tara galilor - cymru south 8 | arabia saudita - second division - gr.b 7 | tara galilor - cymru north 7 | irlanda de nord - championship - gr.promovare 6 | israel - liga leumit 5 | arabia saudita - second division - gr.a 5 | tara galilor - premier league 5 | israel - liga alef - nord 5 | scotia - league 1 5 | scotia - league 2 5 | hong kong - premier league 4 | eau - 1st division 4 | portugalia - liga 3 - gr.a 4 | portugalia - liga 3 - gr.b 4 | tunisia - liga i 4 | bangladesh - premier league 3 | malaezia - super league 3 | mali - premier division 3 | maroc - botola 3 | tanzania - premier league 2 | cambodgia - premier league 2 | etiopia - premier league 2 | qatar - stars league 2 | algeria - ligue 1 2 | israel - liga alef - sud 2 | spania - segunda federacion - gr.1 2 | india - i-league 1 | spania - segunda federacion - gr.4 1 | portugalia - taca de portugal 1 | camerun - elite one 1 | thailanda - thai league 1 1 | irak - stars league 1 | myanmar - national league 1
+zile în feed {"2027-01-01":534,"2027-01-04":52,"2027-01-03":195,"2027-01-02":430,"2027-01-05":38,"2027-01-06":46,"2027-01-07":14,"2026-12-31":218} chei events ligi potrivite în feed 244
+evenimente 1527 meciuri în ligile alese 204
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
@@ -60,14 +60,6 @@ HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBet
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
-ERR TypeError: fetch failed
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
 HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBetbuilderMarketsForMa
@@ -253,7 +245,7 @@ HTTP 406 https://production-superbet-bmb.freetls.fastly.net/betbuilder/v3/getBet
 ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
-trecerea 2 pentru 82 meciuri fără cote/statistici
+trecerea 2 pentru 79 meciuri fără cote/statistici
 ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
@@ -266,10 +258,10 @@ ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
 ERR SyntaxError: Unexpected end of JSON input
 rămase fără cote după reîncercări: 1
-analizate 205 păstrate (≥3/5 la o piață) 205 vulnerabile 108
-arhivă 446 scoruri 239
+analizate 203 păstrate (≥3/5 la o piață) 203 vulnerabile 106
+arhivă 431 scoruri 227
 Challenge nu se poate azi: no_challenge
-Cotă 2 nu se poate azi: target_odds_unreachable
-Cotă 5 nu se poate azi: target_odds_unreachable
-Cotă 10 nu se poate azi: target_odds_unreachable
+Cotă 2 nu se poate azi: not_enough_matches
+Cotă 5 nu se poate azi: not_enough_matches
+Cotă 10 nu se poate azi: not_enough_matches
 bilete generator: 92 câștigate 35 pierdute 57
