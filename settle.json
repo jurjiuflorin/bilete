@@ -398,5 +398,15 @@
   "status": "pierdut",
   "rezultat": "St. Johnstone–Hearts 0-0 · Hibernian–St. Mirren 1-0 · Rangers–Dundee FC 3-0 (14 cornere) · Kilmarnock–Falkirk 2-1 · Aberdeen–Motherwell 1-1 (11 cornere)",
   "at": "2026-12-30T21:45:28.892Z"
+ },
+ "2027-01-01-challenge": {
+  "status": "câștigat",
+  "rezultat": "Watford–Queens Park Rangers 0-1",
+  "at": "2027-01-01T20:13:06.842Z"
+ },
+ "2027-01-01-cota2": {
+  "status": "pierdut",
+  "rezultat": "Burnley–Sheffield United 4-2 · West Bromwich Albion–Stoke City 1-0 (8 cornere)",
+  "at": "2027-01-01T20:13:07.258Z"
  }
 }
