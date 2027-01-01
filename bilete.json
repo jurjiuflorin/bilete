@@ -7112,5 +7112,95 @@
    16202318,
    16202315
   ]
+ },
+ {
+  "id": "2027-01-01-challenge",
+  "data": "2027-01-01",
+  "tip": "Challenge 1.40",
+  "cota": 1.41,
+  "sansa": 0.748,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "17:00 Watford – Queens Park Rangers: X2 (1.41)",
+  "rezultat": "",
+  "motive": [
+   "X2: piață 67.0%, formă 80%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15293834
+  ],
+  "ciclu": 14,
+  "pas": 6
+ },
+ {
+  "id": "2027-01-01-cota2",
+  "data": "2027-01-01",
+  "tip": "Cotă 2",
+  "cota": 1.9,
+  "sansa": 0.5744,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "19:30 Burnley – Sheffield United: Peste 1.5 (1.31) · 17:00 West Bromwich Albion – Stoke City: Peste 8.5 cornere (1.45)",
+  "rezultat": "",
+  "motive": [
+   "Peste 1.5: piață 72.5%, formă 85%, H2H 100%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 8.5 cornere: piață 63.5%, formă 75%; absențele din meciuri.json nu reduc piața în mod decisiv."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15293837,
+   15293835
+  ]
+ },
+ {
+  "id": "2027-01-01-cota5",
+  "data": "2027-01-01",
+  "tip": "Cotă 5",
+  "cota": 4.89,
+  "sansa": 0.2017,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "17:00 Derby County – Blackburn Rovers: Blackburn Rovers peste 0.5 goluri (1.35) · 17:00 Birmingham City – Portsmouth: Peste 8.5 cornere (1.54) · 17:00 Wrexham – Bolton Wanderers: Peste 8.5 cornere (1.48) · 22:00 Leeds United – Everton: Everton peste 0.5 goluri (1.59)",
+  "rezultat": "",
+  "motive": [
+   "Blackburn Rovers peste 0.5 goluri: piață 69.0%, formă 75%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 8.5 cornere: piață 59.9%, formă 74%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 8.5 cornere: piață 62.3%, formă 67%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Everton peste 0.5 goluri: piață 58.6%, formă 60%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15293829,
+   15293827,
+   15293836,
+   15293838
+  ]
+ },
+ {
+  "id": "2027-01-01-cota10",
+  "data": "2027-01-01",
+  "tip": "Cotă 10",
+  "cota": 9.04,
+  "sansa": 0.0975,
+  "status": "în așteptare",
+  "cod": "",
+  "selectii": "19:30 Burnley – Sheffield United: 1X (1.63) · 22:00 Leeds United – Everton: Peste 8.5 cornere (1.53) · 17:00 Norwich City – Lincoln City: Lincoln City peste 0.5 goluri (1.50) · 17:00 Birmingham City – Portsmouth: Portsmouth peste 0.5 goluri (1.58) · 17:00 Middlesbrough – Preston North End: Peste 9.5 cornere (1.53)",
+  "rezultat": "",
+  "motive": [
+   "1X: piață 58.1%, formă 65%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 8.5 cornere: piață 60.8%, formă 66%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Lincoln City peste 0.5 goluri: piață 62.0%, formă 65%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Portsmouth peste 0.5 goluri: piață 59.0%, formă 65%, H2H 60%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 9.5 cornere: piață 60.1%, formă 62%; absențele din meciuri.json nu reduc piața în mod decisiv."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15293837,
+   15293838,
+   15293831,
+   15293827,
+   15293830
+  ]
  }
 ]
