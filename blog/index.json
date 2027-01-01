@@ -1,5 +1,303 @@
 [
  {
+  "id": "2027-01-01-rezumat",
+  "data": "2027-01-01",
+  "tip": "rezumat",
+  "titlu": "Rezumatul zilei de 1 ianuarie: 2 câștigate, 2 pierdute",
+  "intro": "Challenge 1.40 câștigat · Cotă 2 pierdut · Cotă 5 câștigat · Cotă 10 pierdut",
+  "sectiuni": [
+   {
+    "h": "Ce a picat",
+    "p": [],
+    "li": [
+     "Cotă 2: West Bromwich Albion – Stoke City West Bromwich Albion–Stoke City 1-0 (Peste 8.5 cornere)",
+     "Cotă 10: Norwich City – Lincoln City Norwich City–Lincoln City 3-0 (Lincoln City peste 0.5 goluri)"
+    ]
+   },
+   {
+    "h": "Verificări",
+    "p": [
+     "Evenimente cu estimare: 12."
+    ]
+   },
+   {
+    "h": "Ultimele 7 zile",
+    "p": [
+     "12 bilete câștigate din 21 validate (57%)."
+    ]
+   }
+  ],
+  "bilete": [
+   {
+    "tip": "Challenge 1.40",
+    "cota": 1.41,
+    "sansa": 74.8,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Watford – Queens Park Rangers",
+      "liga": "Championship",
+      "selectie": "X2",
+      "cota": 1.41,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Watford dă 1,3 și primește 1,9 goluri pe meci; Queens Park Rangers dă 1,2 și primește 1,2.",
+       "Diferența de goluri pe meci: Watford -0,6, Queens Park Rangers 0,0.",
+       "Meciuri directe analizate: 5.",
+       "X2: piață 67.0%, formă 80%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 75,
+      "pm": 67,
+      "pf": 80,
+      "ph": 80,
+      "val": 4,
+      "rezultat": "Watford–Queens Park Rangers 0-1",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 2",
+    "cota": 1.9,
+    "sansa": 57.4,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Burnley – Sheffield United",
+      "liga": "Championship",
+      "selectie": "Peste 1.5",
+      "cota": 1.31,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Burnley dă 1,4 și primește 1,9 goluri pe meci; Sheffield United dă 1,6 și primește 1,1.",
+       "Meciurile Burnley au în medie 3,3 goluri, cele ale Sheffield United 2,7.",
+       "Meciuri directe analizate: 5.",
+       "Peste 1.5: piață 72.5%, formă 85%, H2H 100%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 83,
+      "pm": 73,
+      "pf": 85,
+      "ph": 100,
+      "val": 7,
+      "rezultat": "Burnley–Sheffield United 4-2",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "West Bromwich Albion – Stoke City",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.45,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,8 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 8.5 cornere: piață 63.5%, formă 75%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 69,
+      "pm": 64,
+      "pf": 75,
+      "ph": null,
+      "val": 0,
+      "rezultat": "West Bromwich Albion–Stoke City 1-0",
+      "cade": true
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 5",
+    "cota": 4.89,
+    "sansa": 20.2,
+    "status": "câștigat",
+    "evenimente": [
+     {
+      "ora": "17:00",
+      "meci": "Derby County – Blackburn Rovers",
+      "liga": "Championship",
+      "selectie": "Blackburn Rovers peste 0.5 goluri",
+      "cota": 1.35,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Derby County dă 1,2 și primește 1,1 goluri pe meci; Blackburn Rovers dă 1,2 și primește 1,4.",
+       "Blackburn Rovers marchează 1,2 pe meci, iar Derby County primește 1,1.",
+       "Meciuri directe analizate: 5.",
+       "Blackburn Rovers peste 0.5 goluri: piață 69.0%, formă 75%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 74,
+      "pm": 69,
+      "pf": 75,
+      "ph": 80,
+      "val": 0,
+      "rezultat": "Derby County–Blackburn Rovers 1-1",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "Birmingham City – Portsmouth",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.54,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,7 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 8.5 cornere: piață 59.9%, formă 74%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 67,
+      "pm": 60,
+      "pf": 74,
+      "ph": null,
+      "val": 2,
+      "rezultat": "Birmingham City–Portsmouth 2-1",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "Wrexham – Bolton Wanderers",
+      "liga": "Championship",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.48,
+      "linii": [
+       "Meciuri directe analizate: 4.",
+       "Media cornerelor pe meci: 10,0 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 8.5 cornere: piață 62.3%, formă 67%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 65,
+      "pm": 62,
+      "pf": 67,
+      "ph": null,
+      "val": -3,
+      "rezultat": "Wrexham–Bolton Wanderers 1-2",
+      "cade": false
+     },
+     {
+      "ora": "22:00",
+      "meci": "Leeds United – Everton",
+      "liga": "Premier League",
+      "selectie": "Everton peste 0.5 goluri",
+      "cota": 1.59,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Leeds United dă 1,8 și primește 0,8 goluri pe meci; Everton dă 1,3 și primește 1,6.",
+       "Everton marchează 1,3 pe meci, iar Leeds United primește 0,8.",
+       "Meciuri directe analizate: 5.",
+       "Everton peste 0.5 goluri: piață 58.6%, formă 60%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 63,
+      "pm": 59,
+      "pf": 60,
+      "ph": 80,
+      "val": 1,
+      "rezultat": "Leeds United–Everton 3-1",
+      "cade": false
+     }
+    ]
+   },
+   {
+    "tip": "Cotă 10",
+    "cota": 9.04,
+    "sansa": 9.8,
+    "status": "pierdut",
+    "evenimente": [
+     {
+      "ora": "19:30",
+      "meci": "Burnley – Sheffield United",
+      "liga": "Championship",
+      "selectie": "1X",
+      "cota": 1.63,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Burnley dă 1,4 și primește 1,9 goluri pe meci; Sheffield United dă 1,6 și primește 1,1.",
+       "Diferența de goluri pe meci: Burnley -0,5, Sheffield United 0,5.",
+       "Meciuri directe analizate: 5.",
+       "1X: piață 58.1%, formă 65%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 65,
+      "pm": 58,
+      "pf": 65,
+      "ph": 80,
+      "val": 4,
+      "rezultat": "Burnley–Sheffield United 4-2",
+      "cade": false
+     },
+     {
+      "ora": "22:00",
+      "meci": "Leeds United – Everton",
+      "liga": "Premier League",
+      "selectie": "Peste 8.5 cornere",
+      "cota": 1.53,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 9,9 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 8.5 cornere: piață 60.8%, formă 66%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 63,
+      "pm": 61,
+      "pf": 66,
+      "ph": null,
+      "val": -2,
+      "rezultat": "Leeds United–Everton 3-1",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "Norwich City – Lincoln City",
+      "liga": "Championship",
+      "selectie": "Lincoln City peste 0.5 goluri",
+      "cota": 1.5,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Norwich City dă 1,9 și primește 1,0 goluri pe meci; Lincoln City dă 0,8 și primește 1,4.",
+       "Lincoln City marchează 0,8 pe meci, iar Norwich City primește 1,0.",
+       "Prea puține meciuri directe (sub 3) ca să conteze în estimare.",
+       "Lincoln City peste 0.5 goluri: piață 62.0%, formă 65%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 63,
+      "pm": 62,
+      "pf": 65,
+      "ph": null,
+      "val": -3,
+      "rezultat": "Norwich City–Lincoln City 3-0",
+      "cade": true
+     },
+     {
+      "ora": "17:00",
+      "meci": "Birmingham City – Portsmouth",
+      "liga": "Championship",
+      "selectie": "Portsmouth peste 0.5 goluri",
+      "cota": 1.58,
+      "linii": [
+       "Ultimele 10 meciuri (toate competițiile): Birmingham City dă 1,6 și primește 1,7 goluri pe meci; Portsmouth dă 1,0 și primește 1,6.",
+       "Portsmouth marchează 1,0 pe meci, iar Birmingham City primește 1,7.",
+       "Meciuri directe analizate: 5.",
+       "Portsmouth peste 0.5 goluri: piață 59.0%, formă 65%, H2H 60%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 62,
+      "pm": 59,
+      "pf": 65,
+      "ph": 60,
+      "val": -2,
+      "rezultat": "Birmingham City–Portsmouth 2-1",
+      "cade": false
+     },
+     {
+      "ora": "17:00",
+      "meci": "Middlesbrough – Preston North End",
+      "liga": "Championship",
+      "selectie": "Peste 9.5 cornere",
+      "cota": 1.53,
+      "linii": [
+       "Meciuri directe analizate: 5.",
+       "Media cornerelor pe meci: 10,6 cu cele două echipe împreună (din statistica Superbet pe sezon).",
+       "Peste 9.5 cornere: piață 60.1%, formă 62%; absențele din meciuri.json nu reduc piața în mod decisiv."
+      ],
+      "p": 61,
+      "pm": 60,
+      "pf": 62,
+      "ph": null,
+      "val": -5,
+      "rezultat": "Middlesbrough–Preston North End 7-1",
+      "cade": false
+     }
+    ]
+   }
+  ]
+ },
+ {
   "id": "2026-12-30-rezumat",
   "data": "2026-12-30",
   "tip": "rezumat",
