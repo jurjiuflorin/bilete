@@ -1,11 +1,3 @@
-evenimente 1088 meciuri azi 13
-scris sugestii/2027-01-01.json { goluri: 5, gg: 5, cornere: 5, sub: 5 }
-evenimente 1401 meciuri 38
-candidati 297 din 38 meciuri
-scris candidati/2027-01-01.json plan {
-  challenge: '1.41 / 0.748',
-  cota2: '1.9 / 0.574',
-  cota5: '4.89 / 0.202',
-  cota10: '9.04 / 0.098'
-} variante { challenge: 4, cota2: 3, pariu: 0, cota5: 3, cota10: 3 } 4
+exista deja sugestii/2027-01-01.json
+exista deja candidati/2027-01-01.json
 index 59 zile
