@@ -1,16 +1,261 @@
 {
- "data": "2026-12-31",
- "actualizat": "2026-12-31T06:17:02Z",
+ "data": "2027-01-01",
+ "actualizat": "2027-01-01T06:19:15Z",
  "meciuri": [
   {
-   "data": "2026-12-31",
-   "ora": "13:00",
-   "liga": "Taça de Portugal",
-   "gazde": "Felgueiras",
-   "oaspeti": "Estrela da Amadora",
-   "absenti_gazde": [],
+   "data": "2027-01-01",
+   "ora": "14:30",
+   "liga": "Championship",
+   "gazde": "Millwall",
+   "oaspeti": "Wolves",
+   "forma_gazde": "EEEVV",
+   "loc_oaspeti": 3,
+   "marcatori_oaspeti": "Armstrong (golgheterul echipei)",
+   "absenti_gazde": [
+    "Doughty (accidentat, ieșit în meciul cu Portsmouth)",
+    "Osei-Tutu (accidentat, ieșit în meciul cu Portsmouth)",
+    "Sturge (problemă minoră la coapsă, incert)"
+   ],
+   "absenti_oaspeti": [
+    "Armstrong (golgheter) – suspendat",
+    "Jimenez (atacant) – accidentat",
+    "Djiga – accidentat",
+    "Krejci – accidentat"
+   ],
+   "nota": "Previzualizare Sports Mole din 30.12; absențe verificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Birmingham",
+   "oaspeti": "Portsmouth",
+   "forma_gazde": "EVIVI",
+   "forma_oaspeti": "VIIEI",
+   "loc_gazde": 5,
+   "loc_oaspeti": 17,
+   "absenti_gazde": [
+    "Laird (fundaș) – genunchi",
+    "Leonard – Achile, în recuperare"
+   ],
+   "absenti_oaspeti": [
+    "Schmid (portar titular) – accidentat, probabil lipsește",
+    "Iyad Mohamed – gambă, risc",
+    "Pack – boală, incert",
+    "Milovanovic, Bishop, Waddingham, Brooke-Smith, Anderson, Murphy – accidentați"
+   ],
+   "nota": "Previzualizare Sports Mole din 30.12; absențe verificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Norwich",
+   "oaspeti": "Lincoln City",
+   "forma_gazde": "EEVEV",
+   "forma_oaspeti": "VEEEI",
+   "loc_gazde": 8,
+   "absenti_gazde": [
+    "McLean (mijlocaș) – suspendat (ultimul meci)",
+    "Ben Slimane – accidentat",
+    "Schwartau – accidentat",
+    "Toure – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Darikwa – accidentat",
+    "Elerewe – accidentat",
+    "Oyegoke – accidentat",
+    "McGrandles (mijlocaș) – accidentat"
+   ],
+   "nota": "Previzualizare Sports Mole din 30.12; absențe verificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Bristol City",
+   "oaspeti": "West Ham",
+   "absenti_gazde": [
+    "Tolaj (atacant) – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Bowen (atacant) – problemă musculară",
+    "Alvarez (mijlocaș) – problemă musculară",
+    "Areola (portar) – problemă musculară",
+    "Austboe (atacant) – problemă musculară"
+   ],
+   "nota": "Absențe preluate dintr-o listă agregată (sportsgambler, 31.12), neconfirmate de previzualizări; formă și clasament neverificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Derby",
+   "oaspeti": "Blackburn",
+   "absenti_gazde": [
+    "Forsyth (fundaș) – genunchi",
+    "Ward (fundaș) – spate",
+    "Langaas (fundaș) – zona inghinală",
+    "Ozoh – problemă musculară"
+   ],
+   "absenti_oaspeti": [
+    "Beyuku (fundaș) – suspendat (roșu direct), revenire 01.01",
+    "Toth (portar) – antebraț, revenire 08.01",
+    "Wharton (fundaș) – problemă musculară",
+    "Forshaw (mijlocaș) – problemă musculară",
+    "Joergensen (atacant) – problemă musculară",
+    "Alebiosu (fundaș) – cap"
+   ],
+   "nota": "Absențe preluate dintr-o listă agregată (sportsgambler, 31.12), neconfirmate de previzualizări; formă și clasament neverificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Middlesbrough",
+   "oaspeti": "Preston",
+   "absenti_gazde": [
+    "Lankshear (atacant) – ischiogambieri, revenire 05.01",
+    "Pukstas (mijlocaș) – ischiogambieri"
+   ],
+   "absenti_oaspeti": [
+    "Lindsay (fundaș) – accidentat"
+   ],
+   "nota": "Absențe preluate dintr-o listă agregată (sportsgambler, 31.12), neconfirmate de previzualizări; formă și clasament neverificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Southampton",
+   "oaspeti": "Cardiff",
+   "absenti_gazde": [
+    "Archer (atacant) – ischiogambieri",
+    "Downes (mijlocaș) – antebraț, revenire 16.02",
+    "Jander (mijlocaș) – problemă musculară",
+    "Welington (fundaș) – problemă musculară, revenire 07.01"
+   ],
+   "absenti_oaspeti": [
+    "Chambers (fundaș) – genunchi",
+    "Fish (fundaș) – problemă musculară"
+   ],
+   "nota": "Absențe preluate dintr-o listă agregată (sportsgambler, 31.12), neconfirmate de previzualizări; formă și clasament neverificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Swansea",
+   "oaspeti": "Charlton",
+   "absenti_gazde": [
+    "Idah (atacant) – gleznă, revenire 28.01",
+    "Fulton (mijlocaș) – gambă",
+    "Yeo (mijlocaș) – problemă musculară",
+    "Parente (fundaș) – problemă musculară",
+    "Burgess (fundaș) – gleznă"
+   ],
+   "absenti_oaspeti": [
+    "Knibbs (atacant) – genunchi",
+    "Chalobah (mijlocaș) – problemă musculară",
+    "Mannion (portar) – problemă musculară",
+    "Mitchell (fundaș) – genunchi, sezon încheiat"
+   ],
+   "nota": "Absențe preluate dintr-o listă agregată (sportsgambler, 31.12), neconfirmate de previzualizări; formă și clasament neverificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Watford",
+   "oaspeti": "QPR",
+   "absenti_gazde": [
+    "Ngakia (fundaș) – problemă musculară, revenire 07.01",
+    "Bola (fundaș) – gleznă, revenire 04.02",
+    "Maamma (atacant) – accidentat"
+   ],
+   "absenti_oaspeti": [
+    "Dunne (fundaș) – problemă musculară",
+    "Clarke-Salter (fundaș) – revenire 25.01",
+    "Cirkin (fundaș) – gleznă, revenire 15.01",
+    "Poku (mijlocaș) – revenire 15.01",
+    "Mbengue (fundaș) – ischiogambieri"
+   ],
+   "nota": "Absențe preluate dintr-o listă agregată (sportsgambler, 31.12), neconfirmate de previzualizări; formă și clasament neverificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "West Brom",
+   "oaspeti": "Stoke",
+   "absenti_gazde": [
+    "Collyer (mijlocaș) – ischiogambieri, revenire 06.01",
+    "Pereira (fundaș) – ischiogambieri, revenire 05.01",
+    "Townsend (fundaș) – problemă musculară",
+    "Galves (fundaș) – ligamente încrucișate"
+   ],
+   "absenti_oaspeti": [
+    "Lowe (atacant) – picior",
+    "Cisse (atacant) – problemă musculară"
+   ],
+   "nota": "Absențe preluate dintr-o listă agregată (sportsgambler, 31.12), neconfirmate de previzualizări; formă și clasament neverificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "17:00",
+   "liga": "Championship",
+   "gazde": "Wrexham",
+   "oaspeti": "Bolton",
+   "absenti_gazde": [
+    "O'Hare (mijlocaș) – gleznă, revenire 16.02",
+    "Windass (mijlocaș) – gleznă",
+    "Smith (atacant) – ischiogambieri",
+    "Revan (fundaș) – ischiogambieri"
+   ],
    "absenti_oaspeti": [],
-   "nota": "Absențe neverificate. Ora 11:00 GMT conform Betfred, convertită în ora României."
+   "nota": "Absențe preluate dintr-o listă agregată (sportsgambler, 31.12), neconfirmate de previzualizări; formă și clasament neverificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "19:30",
+   "liga": "Championship",
+   "gazde": "Burnley",
+   "oaspeti": "Sheffield United",
+   "absenti_gazde": [
+    "Hatate (mijlocaș) – problemă musculară, revenire 07.01",
+    "Mejbri (mijlocaș) – ischiogambieri, revenire 05.01",
+    "Walker (fundaș) – problemă musculară",
+    "Ekdal (fundaș) – problemă musculară",
+    "Tresor (mijlocaș) – problemă musculară",
+    "Barnes (atacant) – problemă musculară"
+   ],
+   "absenti_oaspeti": [
+    "Doherty (fundaș) – problemă musculară",
+    "Chong (mijlocaș) – problemă musculară",
+    "Seriki (fundaș) – ligamente încrucișate"
+   ],
+   "nota": "Absențe preluate dintr-o listă agregată (sportsgambler, 31.12), neconfirmate de previzualizări; formă și clasament neverificate. Ora convertită din ora Angliei."
+  },
+  {
+   "data": "2027-01-01",
+   "ora": "22:00",
+   "liga": "Premier League",
+   "gazde": "Leeds",
+   "oaspeti": "Everton",
+   "forma_gazde": "VEVIV",
+   "forma_oaspeti": "IVIIE",
+   "loc_gazde": 4,
+   "loc_oaspeti": 13,
+   "marcatori_gazde": "Calvert-Lewin (11 goluri în PL)",
+   "marcatori_oaspeti": "Barry (13 goluri în toate competițiile)",
+   "absenti_gazde": [
+    "Joseph (atacant) – genunchi",
+    "Aaronson (mijlocaș ofensiv) – gleznă"
+   ],
+   "absenti_oaspeti": [
+    "Norgaard (mijlocaș) – gambă"
+   ],
+   "nota": "Previzualizare Sports Mole din 30.12; Grealish și Barry revin la Everton. Ora convertită din ora Angliei."
   }
  ]
 }
