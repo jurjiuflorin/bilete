@@ -1,0 +1,215 @@
+{
+ "data": "2027-01-02",
+ "salvat": "2027-01-02T10:24:11.256Z",
+ "n": 26,
+ "sugestii": {
+  "goluri": [
+   {
+    "id": 15324364,
+    "meci": "Levante – Valencia",
+    "when": "2027-01-02T15:15:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.35,
+    "p": 0.734,
+    "why": "Levante dă 1,3 și primește 1,8 goluri pe meci; Valencia dă 0,9 și primește 1,5."
+   },
+   {
+    "id": 15308947,
+    "meci": "Lorient – Auxerre",
+    "when": "2027-01-02T20:00:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.36,
+    "p": 0.723,
+    "why": "Lorient dă 1 și primește 0,8 goluri pe meci; Auxerre dă 1,1 și primește 2,1."
+   },
+   {
+    "id": 15308923,
+    "meci": "Cagliari – Genoa",
+    "when": "2027-01-02T11:30:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.46,
+    "p": 0.682,
+    "why": "Cagliari dă 0,7 și primește 1,4 goluri pe meci; Genoa dă 0,9 și primește 1,7."
+   },
+   {
+    "id": 15308931,
+    "meci": "Sunderland – Hull City",
+    "when": "2027-01-02T15:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 1.5 goluri",
+    "od": 1.48,
+    "p": 0.678,
+    "why": "Sunderland dă 0,9 și primește 1,5 goluri pe meci; Hull City dă 1,3 și primește 1,2."
+   },
+   {
+    "id": 16247992,
+    "meci": "Hearts – Kilmarnock",
+    "when": "2027-01-02T15:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Peste 2.5 goluri",
+    "od": 1.46,
+    "p": 0.676,
+    "why": "Hearts dă 2,5 și primește 1,4 goluri pe meci; Kilmarnock dă 1,3 și primește 2."
+   }
+  ],
+  "gg": [
+   {
+    "id": 15308951,
+    "meci": "Troyes – Rennes",
+    "when": "2027-01-02T20:00:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "GG (ambele marchează)",
+    "od": 1.47,
+    "p": 0.669,
+    "why": "Troyes marchează 0,9 și primește 1,7 pe meci; Rennes marchează 2,3 și primește 2,1."
+   },
+   {
+    "id": 15308925,
+    "meci": "Fiorentina – Lazio",
+    "when": "2027-01-02T14:00:00.000Z",
+    "liga": "Serie A",
+    "sel": "GG (ambele marchează)",
+    "od": 1.46,
+    "p": 0.637,
+    "why": "Fiorentina marchează 1,3 și primește 2,1 pe meci; Lazio marchează 2,5 și primește 0,9."
+   },
+   {
+    "id": 15324369,
+    "meci": "Real Sociedad – Osasuna",
+    "when": "2027-01-02T17:30:00.000Z",
+    "liga": "LaLiga",
+    "sel": "GG (ambele marchează)",
+    "od": 1.62,
+    "p": 0.626,
+    "why": "Real Sociedad marchează 1,6 și primește 2,1 pe meci; Osasuna marchează 1 și primește 1,9."
+   },
+   {
+    "id": 15308942,
+    "meci": "Bournemouth – Aston Villa",
+    "when": "2027-01-02T17:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "GG (ambele marchează)",
+    "od": 1.52,
+    "p": 0.621,
+    "why": "Bournemouth marchează 1,3 și primește 1,3 pe meci; Aston Villa marchează 1,8 și primește 1,6."
+   },
+   {
+    "id": 15308944,
+    "meci": "Brest – Olympique Marseille",
+    "when": "2027-01-02T16:00:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "GG (ambele marchează)",
+    "od": 1.56,
+    "p": 0.614,
+    "why": "Brest marchează 1,6 și primește 1,2 pe meci; Olympique Marseille marchează 2,1 și primește 1,3."
+   }
+  ],
+  "cornere": [
+   {
+    "id": 15308941,
+    "meci": "AS Roma – Frosinone",
+    "when": "2027-01-02T17:00:00.000Z",
+    "liga": "Serie A",
+    "sel": "Peste 9.5 cornere",
+    "od": 1.42,
+    "p": 0.777,
+    "why": "Media cornerelor: AS Roma 7, Frosinone 7, adică 14 pe meci."
+   },
+   {
+    "id": 15308951,
+    "meci": "Troyes – Rennes",
+    "when": "2027-01-02T20:00:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.47,
+    "p": 0.753,
+    "why": "Media cornerelor: Troyes 5,9, Rennes 6,4, adică 12,3 pe meci."
+   },
+   {
+    "id": 15324367,
+    "meci": "Rayo Vallecano – Atletico Madrid",
+    "when": "2027-01-02T13:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.41,
+    "p": 0.735,
+    "why": "Media cornerelor: Rayo Vallecano 5,8, Atletico Madrid 5,6, adică 11,4 pe meci."
+   },
+   {
+    "id": 15308948,
+    "meci": "Monaco – Nice",
+    "when": "2027-01-02T20:00:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "Peste 7.5 cornere",
+    "od": 1.36,
+    "p": 0.707,
+    "why": "Media cornerelor: Monaco 4,2, Nice 5,2, adică 9,4 pe meci."
+   },
+   {
+    "id": 15308924,
+    "meci": "Brighton – Manchester United",
+    "when": "2027-01-02T12:30:00.000Z",
+    "liga": "Premier League",
+    "sel": "Peste 8.5 cornere",
+    "od": 1.51,
+    "p": 0.705,
+    "why": "Media cornerelor: Brighton 5,4, Manchester United 5,8, adică 11,2 pe meci."
+   }
+  ],
+  "sub": [
+   {
+    "id": 15308941,
+    "meci": "AS Roma – Frosinone",
+    "when": "2027-01-02T17:00:00.000Z",
+    "liga": "Serie A",
+    "sel": "Sub 5.5 goluri",
+    "od": 1.35,
+    "p": 0.75,
+    "why": "AS Roma dă 2,6 și primește 1,1 goluri pe meci; Frosinone dă 2,3 și primește 2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15308929,
+    "meci": "Liverpool – Coventry City",
+    "when": "2027-01-02T15:00:00.000Z",
+    "liga": "Premier League",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.43,
+    "p": 0.725,
+    "why": "Liverpool dă 1,6 și primește 1,1 goluri pe meci; Coventry City dă 1,1 și primește 2,2. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 16247991,
+    "meci": "Falkirk – Hibernian",
+    "when": "2027-01-02T15:00:00.000Z",
+    "liga": "Premiership (Scoția)",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.41,
+    "p": 0.703,
+    "why": "Falkirk dă 1,3 și primește 1,1 goluri pe meci; Hibernian dă 1,1 și primește 1,6. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15324363,
+    "meci": "Espanyol – Barcelona",
+    "when": "2027-01-02T20:00:00.000Z",
+    "liga": "LaLiga",
+    "sel": "Sub 4.5 goluri",
+    "od": 1.53,
+    "p": 0.68,
+    "why": "Espanyol dă 1,1 și primește 1 goluri pe meci; Barcelona dă 3,9 și primește 1. Se urmărește doar pentru statistică."
+   },
+   {
+    "id": 15308948,
+    "meci": "Monaco – Nice",
+    "when": "2027-01-02T20:00:00.000Z",
+    "liga": "Ligue 1",
+    "sel": "Sub 3.5 goluri",
+    "od": 1.42,
+    "p": 0.67,
+    "why": "Monaco dă 1,5 și primește 1,3 goluri pe meci; Nice dă 1,6 și primește 1,4. Se urmărește doar pentru statistică."
+   }
+  ]
+ }
+}
