@@ -7202,5 +7202,117 @@
    15293827,
    15293830
   ]
+ },
+ {
+  "id": "2027-01-02-challenge",
+  "data": "2027-01-02",
+  "tip": "Challenge 1.40",
+  "cota": 1.35,
+  "sansa": 0.754,
+  "status": "în așteptare",
+  "cod": "9903-NHDYNC",
+  "selectii": "22:00 Monaco – Nice: Nice peste 0.5 goluri (1.35)",
+  "rezultat": "",
+  "motive": [
+   "Nice peste 0.5 goluri: piață 68.6%, formă 80%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15308948
+  ],
+  "ciclu": 14,
+  "pas": 7
+ },
+ {
+  "id": "2027-01-02-cota2",
+  "data": "2027-01-02",
+  "tip": "Cotă 2",
+  "cota": 2.08,
+  "sansa": 0.508,
+  "status": "în așteptare",
+  "cod": "9912-KKOYN8",
+  "selectii": "16:00 Fiorentina – Lazio: Fiorentina peste 0.5 goluri (1.26) · 16:00 Torino FC – Venezia: Torino FC peste 0.5 goluri (1.25) · 17:15 Levante – Valencia: Valencia peste 0.5 goluri (1.32)",
+  "rezultat": "",
+  "motive": [
+   "Fiorentina peste 0.5 goluri: piață 73.8%, formă 80%, H2H 100%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Torino FC peste 0.5 goluri: piață 74.2%, formă 75%, H2H 100%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Valencia peste 0.5 goluri: piață 70.5%, formă 85%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15308925,
+   15308926,
+   15324364
+  ]
+ },
+ {
+  "id": "2027-01-02-pariu",
+  "data": "2027-01-02",
+  "tip": "Pariul zilei",
+  "cota": 1.78,
+  "sansa": 0.673,
+  "status": "în așteptare",
+  "cod": "9901-KWWP3R",
+  "selectii": "17:00 Falkirk – Hibernian: Peste 2.5 (1.78)",
+  "rezultat": "",
+  "motive": [
+   "Peste 2.5: piață 53.2%, formă 65%, H2H 100%; absențele din meciuri.json nu reduc piața în mod decisiv."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   16247991
+  ]
+ },
+ {
+  "id": "2027-01-02-cota5",
+  "data": "2027-01-02",
+  "tip": "Cotă 5",
+  "cota": 4.55,
+  "sansa": 0.2513,
+  "status": "în așteptare",
+  "cod": "9915-KKI8GJ",
+  "selectii": "17:00 Motherwell – St. Johnstone: St. Johnstone peste 0.5 goluri (1.38) · 15:00 Rayo Vallecano – Atletico Madrid: Peste 8.5 cornere (1.41) · 19:30 Bournemouth – Aston Villa: Peste 8.5 cornere (1.46) · 19:30 Real Sociedad – Osasuna: Peste 2.5 (1.60)",
+  "rezultat": "",
+  "motive": [
+   "St. Johnstone peste 0.5 goluri: piață 67.4%, formă 80%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 8.5 cornere: piață 65.9%, formă 80%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 8.5 cornere: piață 63.6%, formă 72%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 2.5: piață 59.2%, formă 70%, H2H 80%; absențele din meciuri.json nu reduc piața în mod decisiv."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   16247993,
+   15324367,
+   15308942,
+   15324369
+  ]
+ },
+ {
+  "id": "2027-01-02-cota10",
+  "data": "2027-01-02",
+  "tip": "Cotă 10",
+  "cota": 9.27,
+  "sansa": 0.0868,
+  "status": "în așteptare",
+  "cod": "990U-NHU11G",
+  "selectii": "17:15 Levante – Valencia: Peste 1.5 (1.35) · 14:30 Dundee FC – Dundee United: X2 (1.37) · 17:00 Nottingham Forest – Fulham: Peste 7.5 cornere (1.41) · 17:00 Hearts – Kilmarnock: Peste 9.5 cornere (1.49) · 22:30 Sporting Lisabona – Santa Clara: Peste 8.5 cornere (1.52) · 22:00 Espanyol – Barcelona: Espanyol peste 0.5 goluri (1.57)",
+  "rezultat": "",
+  "motive": [
+   "Peste 1.5: piață 70.0%, formă 80%, H2H 60%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "X2: piață 68.7%, formă 70%, H2H 60%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 7.5 cornere: piață 66.1%, formă 68%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 9.5 cornere: piață 61.9%, formă 69%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Peste 8.5 cornere: piață 60.4%, formă 68%; absențele din meciuri.json nu reduc piața în mod decisiv.",
+   "Espanyol peste 0.5 goluri: piață 59.1%, formă 70%, H2H 60%; absențele din meciuri.json nu reduc piața în mod decisiv."
+  ],
+  "sport": "fotbal",
+  "ids": [
+   15324364,
+   16246340,
+   15308930,
+   16247992,
+   15436503,
+   15324363
+  ]
  }
 ]
